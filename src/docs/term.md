@@ -1,3 +1,4 @@
+<!-- TODO: zh 重做时以 en/docs/glossary.md 为基准，统一术语表结构；glossary 专攻缩写（语法/词缀/referential），term 专攻语言概念。 -->
 ---
 title: 术语表
 ---
@@ -30,13 +31,14 @@ title: 术语表
 * 声调 tone
 * 语音组合法 phonotactics
 * 音系 phonology
-* 辅音 + 元音形式 consonant-form and vowel-form
+* 辅音形式 consonant-form
+* 元音形式 vowel-form
 * 声门塞音 glottal stop
 * 增音性元音 Epenthetic Vowel
 * 浊音 voiced
 * 清音 voiceless
 * 通音 continuant
-* 舌尖 - 龈颤音 apico-alveolar trill
+* 舌尖龈颤音 apico-alveolar trill
 * 元音间 intervocalic
 * 塞擦音 affricate
 * 爆发音 plosive
@@ -52,7 +54,7 @@ title: 术语表
   * 扬音符 acute accent
   * 扬抑符 circumflex accent
   * 抑音符 grave accent
-* written juncture 书面音渡
+* 书面音渡 written juncture
 
 @tab 构词相关
 
@@ -81,8 +83,8 @@ title: 术语表
   * 联链 Concatenation/Concatenated Chain
   * 联态 Concatenation Status
     * 无联型 No Concatenation
-    * 甲型联接 Type-1 Concatenation
-    * 乙型联接 Type-2 Concatenation
+    * 甲型联接 <Term code="t1" /> Type-1 Concatenation
+    * 乙型联接 <Term code="t2" /> Type-2 Concatenation
 * 未联的 unconcatenated
 * 联态的 concatenated
 * 联构词 concatenated formative
@@ -115,7 +117,7 @@ title: 术语表
 * 矩阵 matrix
 * 二合元音 diphthong
 * 双音节组合 disyllabic conjunct
-* 双元音组合 : bivocalic conjunct
+* 双元音组合 bivocalic conjunct
 * 为语音组合法所禁止的 phonotactically impermissible
 * 不悦耳的 euphonically undesirable
 * 形态结构 morphological structure
@@ -124,9 +126,9 @@ title: 术语表
 @tab 词类
 
 1. 构形词 Formatives
-   * 主构词 Parent Formative
-   * 独构词 Standalone Formative
-   * 联构词 Concatenated Formatives
+  * 主构词 Parent Formative
+  * 独构词 Standalone Formative
+  * 联构词 Concatenated Formatives
 2. 小词 Adjuncts
   * 词缀小词 Affixual Adjuncts
     * 单缀小词 Single-Affix Adjunct
@@ -134,10 +136,10 @@ title: 术语表
   * 模小词 Modular Adjuncts
   * 言域小词 Register Adjuncts
   * 补小词 Suppletive Adjuncts
-    * 载小词 <abbr>CAR</abbr> Carrier Adjunct
-    * 引小词 <abbr>QUO</abbr> Quotative Adjunct
-    * 名小词 <abbr>NAM</abbr> Naming Adjunct
-    * 短语小词 <abbr>PHR</abbr> Phrasal Adjunct
+    * 载小词 <Term code="car" /> Carrier Adjunct
+    * 引小词 <Term code="quo" /> Quotative Adjunct
+    * 名小词 <Term code="nam" /> Naming Adjunct
+    * 短语小词 <Term code="phr" /> Phrasal Adjunct
   * 观感小词 Bias Adjuncts
   * 语析小词 Parsing Adjuncts
 
@@ -145,383 +147,383 @@ title: 术语表
   * 单指代词 Single-Referent Referential
   * 双指代词 Dual-Referent Referential
   * 带格叠加的组合指代词 Combination Referential with Case-Stacking
-  * 指代范畴
-    * 一称个指 <abbr>1m</abbr> Monadic Speaker Referential
-    * 二称个指 <abbr>2m</abbr> Monadic Addressee Referential
-    * 二称众指 <abbr>2p</abbr> Polyadic Addressee Referential
-    * 三称有生个指 <abbr>ma</abbr> Monadic Animate 3rd Party Referential
-    * 三称有生众指 <abbr>pa</abbr> Polyadic Animate 3rd Party Referential
-    * 三称无生个指 <abbr>mi</abbr> Monadic Inanimate 3rd Party Referential
-    * 三称无生众指 <abbr>pi</abbr> Polyadic Inanimate 3rd Party Referential
-    * 三称或生众指 <abbr>Mx</abbr> Mixed Animate/ Inanimate 3rd Party Referential
-    * 回指 <abbr>Rdp</abbr> Reduplicative Referential
-    * 远指 <abbr>Obv</abbr> Obviative Referential
-    * 暂指 <abbr>PVS</abbr> Provisional Referential
+  * 指代范畴 Referential Category
+    * 一称个指 <Referential id="1m" /> Monadic Speaker Referential
+    * 二称个指 <Referential id="2m" /> Monadic Addressee Referential
+    * 二称众指 <Referential id="2p" /> Polyadic Addressee Referential
+    * 三称有生个指 <Referential id="ma" /> Monadic Animate 3rd Party Referential
+    * 三称有生众指 <Referential id="pa" /> Polyadic Animate 3rd Party Referential
+    * 三称无生个指 <Referential id="mi" /> Monadic Inanimate 3rd Party Referential
+    * 三称无生众指 <Referential id="pi" /> Polyadic Inanimate 3rd Party Referential
+    * 三称或生众指 <Referential id="Mx" /> Mixed Animate/ Inanimate 3rd Party Referential
+    * 回指 <Referential id="Rdp" /> Reduplicative Referential
+    * 远指 <Referential id="Obv" /> Obviative Referential
+    * 暂指 <Referential id="PVS" /> Provisional Referential
 
 @tab:active 语法范畴
 
 详述 Specifications
 
-* 基本述 <abbr>BSC</abbr> Basic Specification
-* 内容述 <abbr>CTE</abbr> Contential Specification
-* 构成述 <abbr>CSV</abbr> Constitutive Specification
-* 对象述 <abbr>OBJ</abbr> Objective Specification
+* 基本述 <Term code="bsc" /> Basic Specification
+* 内容述 <Term code="cte" /> Contential Specification
+* 构成述 <Term code="csv" /> Constitutive Specification
+* 对象述 <Term code="obj" /> Objective Specification
 
 功能 Functions
 
-* 静态功能 <abbr>STA</abbr> Static/Stative Function
-* 动态功能 <abbr>DYN</abbr> Dynamic Function
+* 静态功能 <Term code="sta" /> Static/Stative Function
+* 动态功能 <Term code="dyn" /> Dynamic Function
 
 版本 Versions
 
-* 进程版 <abbr>PRC</abbr> Processual Version
-* 完成版 <abbr>CPT</abbr> Completive Version
+* 进程版 <Term code="prc" /> Processual Version
+* 完成版 <Term code="cpt" /> Completive Version
 
 构型 Configurations
 
 * 构数 Plexities
-  * 单构 <abbr>U-</abbr> Uniplex
-  * 双构 <abbr>D-</abbr> Duplex
-  * 复构 <abbr>M-</abbr> Multiplex
+  * 单构 <Term code="u-" /> Uniplex
+  * 双构 <Term code="d-" /> Duplex
+  * 复构 <Term code="m-" /> Multiplex
 * 似度 Similarities
-  * 相似 <abbr>-S-</abbr> Similar
-  * 各异 <abbr>-D-</abbr> Different/Dissimilar
-  * 含混 <abbr>-F-</abbr> Fuzzy
+  * 相似 <Term code="-s-" /> Similar
+  * 各异 <Term code="-d-" /> Different/Dissimilar
+  * 含混 <Term code="-f-" /> Fuzzy
 * 分性 Separabilities
-  * 相离 <abbr>-S</abbr> Separate
-  * 相连 <abbr>-C</abbr> Connected
-  * 相合 <abbr>-F</abbr> Fused
+  * 相离 <Term code="-s" /> Separate
+  * 相连 <Term code="-c" /> Connected
+  * 相合 <Term code="-f" /> Fused
 
 三种子范畴组合成：
 
-* 单构型 <abbr>UPX</abbr> Uniplex Configuration
-* 复似离 <abbr>MSS</abbr> Multiplex-Similar-Separate Configuration
-* 复似连 <abbr>MSC</abbr> Multiplex-Similar-Connected Configuration
-* 复似合 <abbr>MSF</abbr> Multiplex-Similar-Fused Configuration
-* 复异离 <abbr>MDS</abbr> Multiplex-Dissimilar-Separate Configuration
-* 复异连 <abbr>MDC</abbr> Multiplex-Dissimilar-Connected Configuration
-* 复异合 <abbr>MDF</abbr> Multiplex-Dissimilar-Fused Configuration
-* 复混离 <abbr>MFS</abbr> Multiplex-Fuzzy-Separate Configuration
-* 复混连 <abbr>MFC</abbr> Multiplex-Fuzzy-Connected Configuration
-* 复混合 <abbr>MFF</abbr> Multiplex-Fuzzy-Fused Configuration
-* 双构型 <abbr>DPX</abbr> Duplex Configuration
-* 双似离 <abbr>DSS</abbr> Duplex-Similar-Separate Configuration
-* 双似连 <abbr>DSC</abbr> Duplex-Similar-Connected Configuration
-* 双似合 <abbr>DSF</abbr> Duplex-Similar-Fused Configuration
-* 双异离 <abbr>DDS</abbr> Duplex-Dissimilar-Separate Configuration
-* 双异连 <abbr>DDC</abbr> Duplex-Dissimilar-Connected Configuration
-* 双异合 <abbr>DDF</abbr> Duplex-Dissimilar-Fused Configuration
-* 双混离 <abbr>DFS</abbr> Duplex-Fuzzy-Separate Configuration
-* 双混连 <abbr>DFC</abbr> Duplex-Fuzzy-Connected Configuration
-* 双混合 <abbr>DFF</abbr> Duplex-Fuzzy-Fused Configuration
+* 单构型 <Term code="upx" /> Uniplex Configuration
+* 复似离 <Term code="mss" /> Multiplex-Similar-Separate Configuration
+* 复似连 <Term code="msc" /> Multiplex-Similar-Connected Configuration
+* 复似合 <Term code="msf" /> Multiplex-Similar-Fused Configuration
+* 复异离 <Term code="mds" /> Multiplex-Dissimilar-Separate Configuration
+* 复异连 <Term code="mdc" /> Multiplex-Dissimilar-Connected Configuration
+* 复异合 <Term code="mdf" /> Multiplex-Dissimilar-Fused Configuration
+* 复混离 <Term code="mfs" /> Multiplex-Fuzzy-Separate Configuration
+* 复混连 <Term code="mfc" /> Multiplex-Fuzzy-Connected Configuration
+* 复混合 <Term code="mff" /> Multiplex-Fuzzy-Fused Configuration
+* 双构型 <Term code="dpx" /> Duplex Configuration
+* 双似离 <Term code="dss" /> Duplex-Similar-Separate Configuration
+* 双似连 <Term code="dsc" /> Duplex-Similar-Connected Configuration
+* 双似合 <Term code="dsf" /> Duplex-Similar-Fused Configuration
+* 双异离 <Term code="dds" /> Duplex-Dissimilar-Separate Configuration
+* 双异连 <Term code="ddc" /> Duplex-Dissimilar-Connected Configuration
+* 双异合 <Term code="ddf" /> Duplex-Dissimilar-Fused Configuration
+* 双混离 <Term code="dfs" /> Duplex-Fuzzy-Separate Configuration
+* 双混连 <Term code="dfc" /> Duplex-Fuzzy-Connected Configuration
+* 双混合 <Term code="dff" /> Duplex-Fuzzy-Fused Configuration
 
 系属 Affiliations
 
-* 自然属 <abbr>CSL</abbr> Consolidative Affiliation
-* 一致属 <abbr>ASO</abbr> Associative Affiliation
-* 协同属 <abbr>COA</abbr> Coalescent Affiliation
-* 分化属 <abbr>VAR</abbr> Variative Affiliation
+* 自然属 <Term code="csl" /> Consolidative Affiliation
+* 一致属 <Term code="aso" /> Associative Affiliation
+* 协同属 <Term code="coa" /> Coalescent Affiliation
+* 分化属 <Term code="var" /> Variative Affiliation
 
 限域 Extensions
 
-* 全限域 <abbr>DEL</abbr> Delimitive Extension
-* 近限域 <abbr>PRX</abbr> Proximal Extension
-* 起始域 <abbr>ICP</abbr> Inceptive Extension
-* 终止域 <abbr>ATV</abbr> Attenuative Extension
-* 渐长域 <abbr>GRA</abbr> Graduative Extension
-* 渐消域 <abbr>DPL</abbr> Depletive Extension
+* 全限域 <Term code="del" /> Delimitive Extension
+* 近限域 <Term code="prx" /> Proximal Extension
+* 起始域 <Term code="icp" /> Inceptive Extension
+* 终止域 <Term code="atv" /> Attenuative Extension
+* 渐长域 <Term code="gra" /> Graduative Extension
+* 渐消域 <Term code="dpl" /> Depletive Extension
 
 视界 Perspectives
 
-* 个例界 <abbr>M</abbr> Monadic Perspective
-* 类聚界 <abbr>G</abbr> Agglomerative Perspective
-* 宇宙界 <abbr>N</abbr> Nomic Perspective
-* 无形界 <abbr>A</abbr> Abstract Perspective
+* 个例界 <Term code="m" /> Monadic Perspective
+* 类聚界 <Term code="g" /> Agglomerative Perspective
+* 宇宙界 <Term code="n" /> Nomic Perspective
+* 无形界 <Term code="a" /> Abstract Perspective
 
 本质 Essences
 
-* 正常本质 <abbr>NRM</abbr> Normal Essence
-* 假想本质 <abbr>RPV</abbr> Representative Essence
+* 正常本质 <Term code="nrm" /> Normal Essence
+* 假想本质 <Term code="rpv" /> Representative Essence
 
 时体 Aspects
 
-* 回顾体 <abbr>RTR</abbr> Retrospective Aspect
-* 展望体 <abbr>PRS</abbr> Prospective Aspect
-* 习惯体 <abbr>HAB</abbr> Habitual Aspect
-* 进行体 <abbr>PRG</abbr> Progressive Aspect
-* 将近体 <abbr>IMM</abbr> Imminent Aspect
-* 刚才体 <abbr>PCS</abbr> Precessive Aspect
-* 规律体 <abbr>REG</abbr> Regulative Aspect
-* 已然体 <abbr>SMM</abbr> Summative Aspect
-* 预期体 <abbr>ATP</abbr> Anticipatory Aspect
-* 接续体 <abbr>RSM</abbr> Resumptive Aspect
-* 停止体 <abbr>CSS</abbr> Cessative Aspect
-* 暂停体 <abbr>PAU</abbr> Pausal Aspect
-* 重返体 <abbr>RGR</abbr> Regressive Aspect
-* 专一体 <abbr>PCL</abbr> Preclusive Aspect
-* 继续体 <abbr>CNT</abbr> Continuative Aspect
-* 持续体 <abbr>ICS</abbr> Incessative Aspect
-* 曾经体 <abbr>EXP</abbr> Experiential Aspect
-* 中断体 <abbr>IRP</abbr> Interruptive Aspect
-* 首发体 <abbr>PMP</abbr> Preemptive Aspect
-* 最终体 <abbr>CLM</abbr> Climactic Aspect
-* 久延体 <abbr>DLT</abbr> Dilatory Aspect
-* 暂时体 <abbr>TMP</abbr> Temporary Aspect
-* 耗时体 <abbr>XPD</abbr> Expenditive Aspect
-* 及时体 <abbr>LIM</abbr> Limitative Aspect
-* 匆忙体 <abbr>EPD</abbr> Expeditive Aspect
-* 延长体 <abbr>PTC</abbr> Protractive Aspect
-* 预备体 <abbr>PPR</abbr> Preparatory Aspect
-* 显发体 <abbr>DCL</abbr> Disclusive Aspect
-* 结果体 <abbr>CCL</abbr> Conclusive Aspect
-* 结局体 <abbr>CUL</abbr> Culminative Aspect
-* 某刻体 <abbr>IMD</abbr> Intermediative Aspect
-* 减退体 <abbr>TRD</abbr> Tardative Aspect
-* 过渡体 <abbr>TNS</abbr> Transitional Aspect
-* 回施体 <abbr>ITC</abbr> Intercommutative Aspect
-* 去往体 <abbr>MTV</abbr> Motive Aspect
-* 依序体 <abbr>SQN</abbr> Sequential Aspect
+* 回顾体 <Term code="rtr" /> Retrospective Aspect
+* 展望体 <Term code="prs" /> Prospective Aspect
+* 习惯体 <Term code="hab" /> Habitual Aspect
+* 进行体 <Term code="prg" /> Progressive Aspect
+* 将近体 <Term code="imm" /> Imminent Aspect
+* 刚才体 <Term code="pcs" /> Precessive Aspect
+* 规律体 <Term code="reg" /> Regulative Aspect
+* 已然体 <Term code="smm" /> Summative Aspect
+* 预期体 <Term code="atp" /> Anticipatory Aspect
+* 接续体 <Term code="rsm" /> Resumptive Aspect
+* 停止体 <Term code="css" /> Cessative Aspect
+* 暂停体 <Term code="pau" /> Pausal Aspect
+* 重返体 <Term code="rgr" /> Regressive Aspect
+* 专一体 <Term code="pcl" /> Preclusive Aspect
+* 继续体 <Term code="cnt" /> Continuative Aspect
+* 持续体 <Term code="ics" /> Incessative Aspect
+* 曾经体 <Term code="exp" /> Experiential Aspect
+* 中断体 <Term code="irp" /> Interruptive Aspect
+* 首发体 <Term code="pmp" /> Preemptive Aspect
+* 最终体 <Term code="clm" /> Climactic Aspect
+* 久延体 <Term code="dlt" /> Dilatory Aspect
+* 暂时体 <Term code="tmp" /> Temporary Aspect
+* 耗时体 <Term code="xpd" /> Expenditive Aspect
+* 及时体 <Term code="lim" /> Limitative Aspect
+* 匆忙体 <Term code="epd" /> Expeditive Aspect
+* 延长体 <Term code="ptc" /> Protractive Aspect
+* 预备体 <Term code="ppr" /> Preparatory Aspect
+* 显发体 <Term code="dcl" /> Disclusive Aspect
+* 结果体 <Term code="ccl" /> Conclusive Aspect
+* 结局体 <Term code="cul" /> Culminative Aspect
+* 某刻体 <Term code="imd" /> Intermediative Aspect
+* 减退体 <Term code="trd" /> Tardative Aspect
+* 过渡体 <Term code="tns" /> Transitional Aspect
+* 回施体 <Term code="itc" /> Intercommutative Aspect
+* 去往体 <Term code="mtv" /> Motive Aspect
+* 依序体 <Term code="sqn" /> Sequential Aspect
 
 效果 Effects
 
-* 利我效 <abbr>1:BEN</abbr> Beneficial to Speaker Effect
-* 利尔效 <abbr>2:BEN</abbr> Beneficial to Addressee Effect
-* 利他效 <abbr>3:BEN</abbr> Beneficial to Third Party Effect
-* 利己效 <abbr>SLF:BEN</abbr> Beneficial to Self Effect
-* 未知效 <abbr>UNK</abbr> Unknown Benefit Effect
-* 害己效 <abbr>SLF:DET</abbr> Detrimental to Self Effect
-* 害他效 <abbr>3:DET</abbr> Detrimental to Third Party Effect
-* 害尔效 <abbr>2:DET</abbr> Detrimental to Addressee Effect
-* 害我效 <abbr>1:DET</abbr> Detrimental to Speaker Effect
+* 利我效 <Term code="1:ben" /> Beneficial to Speaker Effect
+* 利尔效 <Term code="2:ben" /> Beneficial to Addressee Effect
+* 利他效 <Term code="3:ben" /> Beneficial to Third Party Effect
+* 利己效 <Term code="slf:ben" /> Beneficial to Self Effect
+* 未知效 <Term code="unk" /> Unknown Benefit Effect
+* 害己效 <Term code="slf:det" /> Detrimental to Self Effect
+* 害他效 <Term code="3:det" /> Detrimental to Third Party Effect
+* 害尔效 <Term code="2:det" /> Detrimental to Addressee Effect
+* 害我效 <Term code="1:det" /> Detrimental to Speaker Effect
 
 级别 Levels
 
 每个都区分相对级别 Relative Level 和绝对级别 Absolute Level
 
-* 最小级 <abbr>MIN</abbr> Minimal Level
-* 低等级 <abbr>SBE</abbr> Subequative Level
-* 最低级 <abbr>IFR</abbr> Inferior Level
-* 较低级 <abbr>DFT</abbr> Deficient Level
-* 相等级 <abbr>EQU</abbr> Equative Level
-* 较高级 <abbr>SUR</abbr> Surpassive Level
-* 最高级 <abbr>SPL</abbr> Superlative Level
-* 高等级 <abbr>SPQ</abbr> Superequative Level
-* 最大级 <abbr>MAX</abbr> Maximal Level
+* 最小级 <Term code="min" /> Minimal Level
+* 低等级 <Term code="sbe" /> Subequative Level
+* 最低级 <Term code="ifr" /> Inferior Level
+* 较低级 <Term code="dft" /> Deficient Level
+* 相等级 <Term code="equ" /> Equative Level
+* 较高级 <Term code="sur" /> Surpassive Level
+* 最高级 <Term code="spl" /> Superlative Level
+* 高等级 <Term code="spq" /> Superequative Level
+* 最大级 <Term code="max" /> Maximal Level
 
 相位 Phases
 
-* 点瞬相 <abbr>PCT</abbr> Punctual Phase
-* 点复相 <abbr>ITR</abbr> Iterative Phase
-* 重复相 <abbr>REP</abbr> Repetitive Phase
-* 间歇相 <abbr>ITM</abbr> Intermittent Phase
-* 反复相 <abbr>RCT</abbr> Recurrent Phase
-* 频繁相 <abbr>FRE</abbr> Frequentative Phase
-* 断续相 <abbr>FRG</abbr> Fragmentative Phase
-* 摇摆相 <abbr>VAC</abbr> Vacillative Phase
-* 随机相 <abbr>FLC</abbr> Fluctuative Phase
+* 点瞬相 <Term code="pct" /> Punctual Phase
+* 点复相 <Term code="itr" /> Iterative Phase
+* 重复相 <Term code="rep" /> Repetitive Phase
+* 间歇相 <Term code="itm" /> Intermittent Phase
+* 反复相 <Term code="rct" /> Recurrent Phase
+* 频繁相 <Term code="fre" /> Frequentative Phase
+* 断续相 <Term code="frg" /> Fragmentative Phase
+* 摇摆相 <Term code="vac" /> Vacillative Phase
+* 随机相 <Term code="flc" /> Fluctuative Phase
 
 配价 Valences
 
-* 独动价 <abbr>MNO</abbr> Monoactive Valence
-* 共动价 <abbr>PRL</abbr> Parallel Valence
-* 各动价 <abbr>CRO</abbr> Corollary Valence
-* 互动价 <abbr>RCP</abbr> Reciprocal Valence
-* 补动价 <abbr>CPL</abbr> Complementary Valence
-* 复动价 <abbr>DUP</abbr> Duplicative Valence
-* 示动价 <abbr>DEM</abbr> Demonstrative Valence
-* 接动价 <abbr>CNG</abbr> Contingent Valence
-* 参动价 <abbr>PTI</abbr> Participative Valence
+* 独动价 <Term code="mno" /> Monoactive Valence
+* 共动价 <Term code="prl" /> Parallel Valence
+* 各动价 <Term code="cro" /> Corollary Valence
+* 互动价 <Term code="rcp" /> Reciprocal Valence
+* 补动价 <Term code="cpl" /> Complementary Valence
+* 复动价 <Term code="dup" /> Duplicative Valence
+* 示动价 <Term code="dem" /> Demonstrative Valence
+* 接动价 <Term code="cng" /> Contingent Valence
+* 参动价 <Term code="pti" /> Participative Valence
 
 语境 Contexts
 
-* 存在语境 <abbr>EXS</abbr> Existential Context
-* 意味语境 <abbr>FNC</abbr> Functional Context
-* 喻意语境 <abbr>RPS</abbr> Representational Context
-* 融合语境 <abbr>AMG</abbr> Amalgamative Context
+* 存在语境 <Term code="exs" /> Existential Context
+* 意味语境 <Term code="fnc" /> Functional Context
+* 喻意语境 <Term code="rps" /> Representational Context
+* 融合语境 <Term code="amg" /> Amalgamative Context
 
 格 Cases & 格式 Formats
 
 * 论元格 Transrelative Cases
-  * 主事格 <abbr>THM</abbr> Thematic Case
-  * 工具格 <abbr>INS</abbr> Instrumental Case
-  * 受事格 <abbr>ABS</abbr> Absolutive Case
-  * 感事格 <abbr>AFF</abbr> Affective Case
-  * 刺激格 <abbr>STM</abbr> Stimulative Case
-  * 使然格 <abbr>EFF</abbr> Effectuative Case
-  * 施事格 <abbr>ERG</abbr> Ergative Case
-  * 领事格 <abbr>DAT</abbr> Dative Case
-  * 自发格 <abbr>IND</abbr> Inducive Case
+  * 主事格 <Term code="thm" /> Thematic Case
+  * 工具格 <Term code="ins" /> Instrumental Case
+  * 受事格 <Term code="abs" /> Absolutive Case
+  * 感事格 <Term code="aff" /> Affective Case
+  * 刺激格 <Term code="stm" /> Stimulative Case
+  * 使然格 <Term code="eff" /> Effectuative Case
+  * 施事格 <Term code="erg" /> Ergative Case
+  * 领事格 <Term code="dat" /> Dative Case
+  * 自发格 <Term code="ind" /> Inducive Case
 * 邻置格 Appositive Cases
-  * 暂有格 <abbr>POS</abbr> Possessive Case
-  * 物主格 <abbr>PRP</abbr> Proprietive Case
-  * 生有格 <abbr>GEN</abbr> Genitive Case
-  * 体验格 <abbr>ATT</abbr> Attributive Case
-  * 作者格 <abbr>PDC</abbr> Productive Case
-  * 诠释格 <abbr>ITP</abbr> Interpretative Case
-  * 来源格 <abbr>OGN</abbr> Originative Case
-  * 相依格 <abbr>IDP</abbr> Interdependent Case
-  * 部分格 <abbr>PAR</abbr> Partitive Case
+  * 暂有格 <Term code="pos" /> Possessive Case
+  * 物主格 <Term code="prp" /> Proprietive Case
+  * 生有格 <Term code="gen" /> Genitive Case
+  * 体验格 <Term code="att" /> Attributive Case
+  * 作者格 <Term code="pdc" /> Productive Case
+  * 诠释格 <Term code="itp" /> Interpretative Case
+  * 来源格 <Term code="ogn" /> Originative Case
+  * 相依格 <Term code="idp" /> Interdependent Case
+  * 部分格 <Term code="par" /> Partitive Case
 * 关联格 Associative Cases
-  * 应用格 <abbr>APL</abbr> Applicative Case
-  * 意图格 <abbr>PUR</abbr> Purposive Case
-  * 蒙受格 <abbr>TRA</abbr> Transmissive Case
-  * 重视格 <abbr>DFR</abbr> Deferential Case
-  * 对立格 <abbr>CRS</abbr> Contrastive Case
-  * 代表格 <abbr>TSP</abbr> Transpositive Case
-  * 交换格 <abbr>CMM</abbr> Commutative Case
-  * 对比格 <abbr>CMP</abbr> Comparative Case
-  * 观念格 <abbr>CSD</abbr> Considerative Case
+  * 应用格 <Term code="apl" /> Applicative Case
+  * 意图格 <Term code="pur" /> Purposive Case
+  * 蒙受格 <Term code="tra" /> Transmissive Case
+  * 重视格 <Term code="dfr" /> Deferential Case
+  * 对立格 <Term code="crs" /> Contrastive Case
+  * 代表格 <Term code="tsp" /> Transpositive Case
+  * 交换格 <Term code="cmm" /> Commutative Case
+  * 对比格 <Term code="cmp" /> Comparative Case
+  * 观念格 <Term code="csd" /> Considerative Case
 * 状语格 Adverbial Cases
-  * 方式格 <abbr>FUN</abbr> Functive Case
-  * 转化格 <abbr>TFM</abbr> Transformative Case
-  * 分类格 <abbr>CLA</abbr> Classificative Case
-  * 结果格 <abbr>RSL</abbr> Resultative Case
-  * 消耗格 <abbr>CSM</abbr> Consumptive Case
-  * 让步格 <abbr>CON</abbr> Concessive Case
-  * 避免格 <abbr>AVR</abbr> Aversive Case
-  * 若非格 <abbr>CVS</abbr> Conversive Case
-  * 处境格 <abbr>SIT</abbr> Situative Case
+  * 方式格 <Term code="fun" /> Functive Case
+  * 转化格 <Term code="tfm" /> Transformative Case
+  * 分类格 <Term code="cla" /> Classificative Case
+  * 结果格 <Term code="rsl" /> Resultative Case
+  * 消耗格 <Term code="csm" /> Consumptive Case
+  * 让步格 <Term code="con" /> Concessive Case
+  * 避免格 <Term code="avr" /> Aversive Case
+  * 若非格 <Term code="cvs" /> Conversive Case
+  * 处境格 <Term code="sit" /> Situative Case
 * 连属格 Relational Cases
-  * 关于格 <abbr>PRN</abbr> Pertinential Case
-  * 描述格 <abbr>DSP</abbr> Descriptive Case
-  * 相关格 <abbr>COR</abbr> Correlative Case
-  * 成分格 <abbr>CPS</abbr> Compositive Case
-  * 伴随格 <abbr>COM</abbr> Comitative Case
-  * 持用格 <abbr>UTL</abbr> Utilitative Case
-  * 基于格 <abbr>PRD</abbr> Predicative Case
-  * 关系格 <abbr>RLT</abbr> Relative Case
+  * 关于格 <Term code="prn" /> Pertinential Case
+  * 描述格 <Term code="dsp" /> Descriptive Case
+  * 相关格 <Term code="cor" /> Correlative Case
+  * 成分格 <Term code="cps" /> Compositive Case
+  * 伴随格 <Term code="com" /> Comitative Case
+  * 持用格 <Term code="utl" /> Utilitative Case
+  * 基于格 <Term code="prd" /> Predicative Case
+  * 关系格 <Term code="rlt" /> Relative Case
 * 系联格 Affinitive Cases
-  * 意能格 <abbr>ACT</abbr> Activative Case
-  * 如同格 <abbr>ASI</abbr> Assimilative Case
-  * 作为格 <abbr>ESS</abbr> Essive Case
-  * 目标格 <abbr>TRM</abbr> Terminative Case
-  * 每逢格 <abbr>SEL</abbr> Selective Case
-  * 根据格 <abbr>CFM</abbr> Conformative Case
-  * 依赖格 <abbr>DEP</abbr> Dependent Case
-  * 呼格 <abbr>VOC</abbr> Vocative Case
+  * 意能格 <Term code="act" /> Activative Case
+  * 如同格 <Term code="asi" /> Assimilative Case
+  * 作为格 <Term code="ess" /> Essive Case
+  * 目标格 <Term code="trm" /> Terminative Case
+  * 每逢格 <Term code="sel" /> Selective Case
+  * 根据格 <Term code="cfm" /> Conformative Case
+  * 依赖格 <Term code="dep" /> Dependent Case
+  * 呼格 <Term code="voc" /> Vocative Case
 * 时空格 Spatio-Temporal Cases
-  * 位格 <abbr>LOC</abbr> Locative Case
-  * 当场格 <abbr>ATD</abbr> Attendant Case
-  * 向格 <abbr>ALL</abbr> Allative Case
-  * 离格 <abbr>ABL</abbr> Ablative Case
-  * 定向格 <abbr>ORI</abbr> Orientative Case
-  * 相对格 <abbr>IRL</abbr> Interrelative Case
-  * 起止格 <abbr>INV</abbr> Intrative Case
-  * 路径格 <abbr>NAV</abbr> Navigative Case
-  * 时段格 <abbr>CNR</abbr> Concursive Case
-  * 比例格 <abbr>ASS</abbr> Assessive Case
-  * 时期格 <abbr>PER</abbr> Periodic Case
-  * 时长格 <abbr>PRO</abbr> Prolapsive Case
-  * 之前格 <abbr>PCV</abbr> Precursive Case
-  * 之后格 <abbr>PCR</abbr> Postcursive Case
-  * 经过格 <abbr>ELP</abbr> Elapsive Case
-  * 到时格 <abbr>PLM</abbr> Prolimitive Case
+  * 位格 <Term code="loc" /> Locative Case
+  * 当场格 <Term code="atd" /> Attendant Case
+  * 向格 <Term code="all" /> Allative Case
+  * 离格 <Term code="abl" /> Ablative Case
+  * 定向格 <Term code="ori" /> Orientative Case
+  * 相对格 <Term code="irl" /> Interrelative Case
+  * 起止格 <Term code="inv" /> Intrative Case
+  * 路径格 <Term code="nav" /> Navigative Case
+  * 时段格 <Term code="cnr" /> Concursive Case
+  * 比例格 <Term code="ass" /> Assessive Case
+  * 时期格 <Term code="per" /> Periodic Case
+  * 时长格 <Term code="pro" /> Prolapsive Case
+  * 之前格 <Term code="pcv" /> Precursive Case
+  * 之后格 <Term code="pcr" /> Postcursive Case
+  * 经过格 <Term code="elp" /> Elapsive Case
+  * 到时格 <Term code="plm" /> Prolimitive Case
 
 格辖 Case-Scope
 
-* 自然辖 <abbr>CCN</abbr> Natural Case-Scope
-* 先行辖 <abbr>CCA</abbr> Antecedent Case-Scope
-* 从属辖 <abbr>CCS</abbr> Subaltern Case-Scope
-* 修饰辖 <abbr>CCS</abbr> Qualifier Case-Scope
-* 前行辖 <abbr>CCS</abbr> Precedent Case-Scope
-* 接连辖 <abbr>CCV</abbr> Successive Case-Scope
+* 自然辖 <Term code="ccn" /> Natural Case-Scope
+* 先行辖 <Term code="cca" /> Antecedent Case-Scope
+* 从属辖 <Term code="ccs" /> Subaltern Case-Scope
+* 修饰辖 <Term code="ccq" /> Qualifier Case-Scope
+* 前行辖 <Term code="ccp" /> Precedent Case-Scope
+* 接连辖 <Term code="ccv" /> Successive Case-Scope
 
 语式 Moods
 
-* 事实式 <abbr>FAC</abbr> Factual Mood
-* 虚拟式 <abbr>SUB</abbr> Subjunctive Mood
-* 假定式 <abbr>ASM</abbr> Assumptive Mood
-* 推测式 <abbr>SPC</abbr> Speculative Mood
-* 违实式 <abbr>COU</abbr> Counterfactive Mood
-* 假设式 <abbr>HYP</abbr> Hypothetical Mood
+* 事实式 <Term code="fac" /> Factual Mood
+* 虚拟式 <Term code="sub" /> Subjunctive Mood
+* 假定式 <Term code="asm" /> Assumptive Mood
+* 推测式 <Term code="spc" /> Speculative Mood
+* 违实式 <Term code="cou" /> Counterfactive Mood
+* 假设式 <Term code="hyp" /> Hypothetical Mood
 
 言据 Validations
 
-* 观察据 <abbr>OBS</abbr> Observational Validation
-* 回忆据 <abbr>REC</abbr> Recollective Validation
-* 声称据 <abbr>PUP</abbr> Purportive Validation
-* 报告据 <abbr>RPR</abbr> Reportive Validation
-* 未定据 <abbr>USP</abbr> Unspecified Validation
-* 想象据 <abbr>IMA</abbr> Imaginary Validation
-* 公认据 <abbr>CVN</abbr> Conventional Validation
-* 直觉据 <abbr>ITU</abbr> Intuitive Validation
-* 推论据 <abbr>INF</abbr> Inferential Validation
+* 观察据 <Term code="obs" /> Observational Validation
+* 回忆据 <Term code="rec" /> Recollective Validation
+* 声称据 <Term code="pup" /> Purportive Validation
+* 报告据 <Term code="rpr" /> Reportive Validation
+* 未定据 <Term code="usp" /> Unspecified Validation
+* 想象据 <Term code="ima" /> Imaginary Validation
+* 公认据 <Term code="cvn" /> Conventional Validation
+* 直觉据 <Term code="itu" /> Intuitive Validation
+* 推论据 <Term code="inf" /> Inferential Validation
 
 语为 Illocutions
 
-* 表述语为 <abbr>ASR</abbr> Assertive Illocution
-* 意使语为 <abbr>DIR</abbr> Directive Illocution
-* 宣示语为 <abbr>DEC</abbr> Declarative Illocution
-* 询问语为 <abbr>IRG</abbr> Interrogative Illocution
-* 确认语为 <abbr>VRF</abbr> Verificative Illocution
-* 劝示语为 <abbr>ADM</abbr> Admonitive Illocution
-* 祈愿语为 <abbr>POT</abbr> Potentiative Illocution
-* 但愿语为 <abbr>HOR</abbr> Hortative Illocution
-* 假设语为 <abbr>CNJ</abbr> Conjectural Illocution
+* 表述语为 <Term code="asr" /> Assertive Illocution
+* 意使语为 <Term code="dir" /> Directive Illocution
+* 宣示语为 <Term code="dec" /> Declarative Illocution
+* 询问语为 <Term code="irg" /> Interrogative Illocution
+* 确认语为 <Term code="ver" /> Verificative Illocution
+* 劝示语为 <Term code="adm" /> Admonitive Illocution
+* 祈愿语为 <Term code="pot" /> Potentiative Illocution
+* 但愿语为 <Term code="hor" /> Hortative Illocution
+* 假设语为 <Term code="cnj" /> Conjectural Illocution
 
 观感 Bias
 
-* 幸运观 <abbr>ACC</abbr> Accidental Bias
-* 原型观 <abbr>ACH</abbr> Archetypal Bias
-* 承认观 <abbr>ADS</abbr> Admissive Bias
-* 宣布观 <abbr>ANN</abbr> Annunciative Bias
-* 期盼观 <abbr>ANP</abbr> Anticipative Bias
-* 赞同观 <abbr>APB</abbr> Approbative Bias
-* 担忧观 <abbr>APH</abbr> Apprehensive Bias
-* 任意观 <abbr>ARB</abbr> Arbitrary Bias
-* 敬畏观 <abbr>ATE</abbr> Attentive Bias
-* 好笑观 <abbr>CMD</abbr> Comedic Bias
-* 断言观 <abbr>CNV</abbr> Contensive Bias
-* 偶运观 <abbr>COI</abbr> Coincidental Bias
-* 败坏观 <abbr>CRP</abbr> Corruptive Bias
-* 纠正观 <abbr>CRR</abbr> Corrective Bias
-* 鄙视观 <abbr>CTP</abbr> Contemptive Bias
-* 思惑观 <abbr>CTV</abbr> Contemplative Bias
-* 不安观 <abbr>DCC</abbr> Disconcertive Bias
-* 沮丧观 <abbr>DEJ</abbr> Dejective Bias
-* 无奈观 <abbr>DES</abbr> Desperative Bias
-* 羞怯观 <abbr>DFD</abbr> Diffident Bias
-* 轻淡观 <abbr>DIS</abbr> Dismissive Bias
-* 愉悦观 <abbr>DLC</abbr> Delectative Bias
-* 疼痛观 <abbr>DOL</abbr> Dolorous Bias
-* 反感观 <abbr>DPB</abbr> Disapprobative Bias
-* 嘲讽观 <abbr>DRS</abbr> Derisive Bias
-* 怀疑观 <abbr>DUB</abbr> Dubitative Bias
-* 狂喜观 <abbr>EUH</abbr> Euphoric Bias
-* 委婉观 <abbr>EUP</abbr> Euphemistic Bias
-* 恼嘲观 <abbr>EXA</abbr> Exasperative Bias
-* 紧迫观 <abbr>EXG</abbr> Exigent Bias
-* 顺受观 <abbr>FOR</abbr> Fortuitous Bias
-* 着迷观 <abbr>FSC</abbr> Fascinative Bias
-* 满意观 <abbr>GRT</abbr> Gratificative Bias
-* 愠怒观 <abbr>IDG</abbr> Indignative Bias
-* 迷恋观 <abbr>IFT</abbr> Infatuative Bias
-* 当然观 <abbr>IPL</abbr> Implicative Bias
-* 催促观 <abbr>IPT</abbr> Impatient Bias
-* 讽刺观 <abbr>IRO</abbr> Ironic Bias
-* 乏味观 <abbr>ISP</abbr> Insipid Bias
-* 不满观 <abbr>IVD</abbr> Invidious Bias
-* 强制观 <abbr>MND</abbr> Mandatory Bias
-* 明示观 <abbr>MNF</abbr> Manifestive Bias
-* 夸张观 <abbr>OPT</abbr> Optimal Bias
-* 悲观观 <abbr>PES</abbr> Pessimistic Bias
-* 奇异观 <abbr>PPT</abbr> Propitious Bias
-* 困惘观 <abbr>PPX</abbr> Perplexive Bias
-* 提议观 <abbr>PPV</abbr> Propositive Bias
-* 平淡观 <abbr>PSC</abbr> Prosaic Bias
-* 推定观 <abbr>PSM</abbr> Presumptive Bias
-* 意外观 <abbr>RAC</abbr> Reactive Bias
-* 表观观 <abbr>RFL</abbr> Reflective Bias
-* 弃绝观 <abbr>RSG</abbr> Resignative Bias
-* 厌恶观 <abbr>RPU</abbr> Repulsive Bias
-* 发现观 <abbr>RVL</abbr> Revelative Bias
-* 满足观 <abbr>SAT</abbr> Satiative Bias
-* 建议观 <abbr>SGS</abbr> Suggestive Bias
-* 质疑观 <abbr>SKP</abbr> Skeptical Bias
-* 请催观 <abbr>SOL</abbr> Solicitative Bias
-* 恍然观 <abbr>STU</abbr> Stupefactive Bias
-* 惊恐观 <abbr>TRP</abbr> Trepidative Bias
-* 恼火观 <abbr>VEX</abbr> Vexative Bias
+* 幸运观 <Term code="acc" /> Accidental Bias
+* 原型观 <Term code="ach" /> Archetypal Bias
+* 承认观 <Term code="ads" /> Admissive Bias
+* 宣布观 <Term code="ann" /> Annunciative Bias
+* 期盼观 <Term code="anp" /> Anticipative Bias
+* 赞同观 <Term code="apb" /> Approbative Bias
+* 担忧观 <Term code="aph" /> Apprehensive Bias
+* 任意观 <Term code="arb" /> Arbitrary Bias
+* 敬畏观 <Term code="ate" /> Attentive Bias
+* 好笑观 <Term code="cmd" /> Comedic Bias
+* 断言观 <Term code="cnv" /> Contensive Bias
+* 偶运观 <Term code="coi" /> Coincidental Bias
+* 败坏观 <Term code="crp" /> Corruptive Bias
+* 纠正观 <Term code="crr" /> Corrective Bias
+* 鄙视观 <Term code="ctp" /> Contemptive Bias
+* 思惑观 <Term code="ctv" /> Contemplative Bias
+* 不安观 <Term code="dcc" /> Disconcertive Bias
+* 沮丧观 <Term code="dej" /> Dejective Bias
+* 无奈观 <Term code="des" /> Desperative Bias
+* 羞怯观 <Term code="dfd" /> Diffident Bias
+* 轻淡观 <Term code="dis" /> Dismissive Bias
+* 愉悦观 <Term code="dlc" /> Delectative Bias
+* 疼痛观 <Term code="dol" /> Dolorous Bias
+* 反感观 <Term code="dpb" /> Disapprobative Bias
+* 嘲讽观 <Term code="drs" /> Derisive Bias
+* 怀疑观 <Term code="dub" /> Dubitative Bias
+* 狂喜观 <Term code="euh" /> Euphoric Bias
+* 委婉观 <Term code="eup" /> Euphemistic Bias
+* 恼嘲观 <Term code="exa" /> Exasperative Bias
+* 紧迫观 <Term code="exg" /> Exigent Bias
+* 顺受观 <Term code="for" /> Fortuitous Bias
+* 着迷观 <Term code="fsc" /> Fascinative Bias
+* 满意观 <Term code="grt" /> Gratificative Bias
+* 愠怒观 <Term code="idg" /> Indignative Bias
+* 迷恋观 <Term code="ift" /> Infatuative Bias
+* 当然观 <Term code="ipl" /> Implicative Bias
+* 催促观 <Term code="ipt" /> Impatient Bias
+* 讽刺观 <Term code="iro" /> Ironic Bias
+* 乏味观 <Term code="isp" /> Insipid Bias
+* 不满观 <Term code="ivd" /> Invidious Bias
+* 强制观 <Term code="man" /> Mandatory Bias
+* 明示观 <Term code="mnf" /> Manifestive Bias
+* 夸张观 <Term code="opt" /> Optimal Bias
+* 悲观观 <Term code="pes" /> Pessimistic Bias
+* 奇异观 <Term code="ppt" /> Propitious Bias
+* 困惘观 <Term code="ppx" /> Perplexive Bias
+* 提议观 <Term code="ppv" /> Propositive Bias
+* 平淡观 <Term code="psc" /> Prosaic Bias
+* 推定观 <Term code="psm" /> Presumptive Bias
+* 意外观 <Term code="rac" /> Reactive Bias
+* 表观观 <Term code="rfl" /> Reflective Bias
+* 弃绝观 <Term code="rsg" /> Resignative Bias
+* 厌恶观 <Term code="rpu" /> Repulsive Bias
+* 发现观 <Term code="rvl" /> Revelative Bias
+* 满足观 <Term code="sat" /> Satiative Bias
+* 建议观 <Term code="sgs" /> Suggestive Bias
+* 质疑观 <Term code="skp" /> Skeptical Bias
+* 请催观 <Term code="sol" /> Solicitative Bias
+* 恍然观 <Term code="stu" /> Stupefactive Bias
+* 惊恐观 <Term code="trp" /> Trepidative Bias
+* 恼火观 <Term code="vex" /> Vexative Bias
 
 关系 Relations
 
@@ -538,12 +540,12 @@ title: 术语表
 
 言域 Registers
 
-* 叙事域 <abbr>NRR</abbr> Narrative Register
-* 直言域 <abbr>DSV</abbr> Discursive Register
-* 附注域 <abbr>PNT</abbr> Parenthetical Register
-* 详述域 <abbr>SPF</abbr> Specificative Register
-* 举例域 <abbr>EXM</abbr> Exemplificative Register
-* 思索域 <abbr>COG</abbr> Cogitant Register
-* 载止域 <abbr>END</abbr> Carrier-End Register
+* 叙事域 <Term code="nrr" /> Narrative Register
+* 直言域 <Term code="dsv" /> Discursive Register
+* 附注域 <Term code="pnt" /> Parenthetical Register
+* 详述域 <Term code="spf" /> Specificative Register
+* 举例域 <Term code="exm" /> Exemplificative Register
+* 思索域 <Term code="cgt" /> Cogitant Register
+* 载止域 <Term code="end" /> Carrier-End Register
 
 :::

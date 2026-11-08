@@ -2,9 +2,9 @@
 // 1. 基础 Theme & 颜色配置
 // ==========================================
 $theme-color: #7f47dd;
-$vp-c-accent: #a07dde;
-$vp-c-accent-bg: #a07dde;
-$vp-c-accent-hover: #a07dde;
+$vp-c-accent: #7f47dd;
+$vp-c-accent-bg: #7f47dd;
+$vp-c-accent-hover: #6d3fb5;
 $vp-c-accent-soft: #62626218;
 
 // ==========================================
@@ -24,7 +24,7 @@ $del-color: (
 
 $ins-color: (
   light: #d4fcbc,
-  dark: #63934d,
+  dark: #1f3d1f,
 );
 
 // 改名：由 $orange 语义化为 $warning-color

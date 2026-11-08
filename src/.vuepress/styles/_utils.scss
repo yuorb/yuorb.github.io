@@ -1,0 +1,52 @@
+.xiaozhong { p { text-align: center; } ul { margin: auto; width: 30%; } }
+.container { display: flex; } .col { flex: 1; }
+
+dl.gloss {
+  display: inline-block; margin: 0 0.5em 0 0;
+  dt { font-weight: bold; font-family: var(--basefonts); font-size: larger; }
+  dd { margin-left: 0 !important; font-size: smaller; font-family: var(--font-family-mono); font-feature-settings: "halt"; }
+}
+.gloss-line--bold { font-weight: 700; }
+.glend { font-family: var(--examfont); margin-bottom: .75em; q { margin: 0; } }
+.expln { margin-bottom: .75em; font-family: var(--basefonts); }
+.indent { .expln { font-size: larger; } }
+.parnt { display: inline; color: var(--ic-text-subtle); vertical-align: baseline !important; &::before { content: '（'; } &::after { content: '）'; } }
+
+.vp-tab-nav { font-family: var(--font-family) !important; }
+.reveal { --r-main-font: var(--font-family) !important; --r-heading-font: var(--font-family-heading) !important; .slides { text-align: start !important; } }
+
+.vue-custom-tooltip {
+  --vue-custom-tooltip-background: var(--theme-color); background: var(--theme-color); color: white; padding: 0.02em 0.22em; border-radius: 3px; margin: 0 0.1em; line-height: normal; vertical-align: 0.03em; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+  .parnt { color: rgba(255, 255, 255, 0.5); }
+}
+
+.indent, .listo, .tablo { margin: auto; width: 90%; }
+.listo { display: flex; flex-direction: column; flex-wrap: wrap; justify-content: center; align-items: flex-start; }
+.tablo { display: flex; flex-direction: row; justify-content: space-evenly; flex-wrap: wrap; text-align: center; }
+.abc { ol, ul { list-style: lower-alpha; } }
+.mannaka { margin: auto; display: grid; text-align: center; }
+.center { text-align: center !important; }
+.inverted { filter: invert(100%) hue-rotate(180deg); }
+.shige { margin: auto; width: 80%; display: flex; justify-content: space-between; }
+.lr { display: flex; justify-content: space-between; margin-bottom: .75em; }
+.left { text-align: left; font-family: var(--basefonts); }
+.right { text-align: right; font-family: var(--basefonts); }
+.gray { color: var(--text-gray); } .blue { color: var(--text-blue); } caption { margin-bottom: 10px; }
+
+a[data-copy] { cursor: pointer; }
+.custom-copy-toast {
+  position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(1rem); z-index: 9999; padding: 0.5rem 1.25rem; background: var(--ic-bg-container); color: var(--ic-text); border: 1px solid var(--ic-border); box-shadow: var(--ic-shadow); font-family: var(--font-family); font-size: 0.875rem; font-weight: 500; border-radius: 2rem; opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  &.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+/* 废弃术语 */
+abbr.dead { text-decoration: none; cursor: help; color: inherit; }
+abbr.dead::before { content: "₍"; color: #888888; margin-right: 0.05em; }
+abbr.dead::after { content: "₎†"; color: #888888; margin-left: 0.05em; }
+html.dark abbr.dead::before, html.dark abbr.dead::after { color: #aaaaaa; }
+
+/* 构形词教学高亮配色 */
+.hl-cr { background-color: var(--warning-color); color: var(--white, #fff); padding: 0 0.2em; border-radius: 2px; }
+.hl-ca { background-color: var(--vp-c-accent); color: var(--white, #fff); padding: 0 0.2em; border-radius: 2px; }
+.hl-cs { background-color: #80b822; color: var(--white, #fff); padding: 0 0.2em; border-radius: 2px; }
+.text-cs { color: #80b822; }

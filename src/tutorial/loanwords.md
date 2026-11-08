@@ -191,78 +191,26 @@ iongr: /jʊ̃˞/ :yu\{Ṽ\}ˤ: （中派 /ɥʊ̃˞/）:ywu\{Ṽ\}ˤ:
 #### 例子
 
 <div class="shige">
-<dl class="gloss">
-    <dt>春</dt>
-    <dd>tʃ̺ʰuən˥</dd>
-    <dd>t͡ʂʰwən˥</dd>
-</dl>
-<dl class="gloss">
-    <dt>江</dt>
-    <dd>tɕiaŋ˥</dd>
-    <dd>t͡ɕjɑŋ˥</dd>
-</dl>
-<dl class="gloss">
-    <dt>潮</dt>
-    <dd>tʃ̺ʰau˧˥</dd>
-    <dd>t͡ʂʰɑʊ˧˥</dd>
-</dl>
-<dl class="gloss">
-    <dt>水</dt>
-    <dd>ʃ̺uei˨˩˧</dd>
-    <dd>ʂweɪ˨˩˦</dd>
-</dl>
-<dl class="gloss">
-    <dt>連</dt>
-    <dd>lien˧˥</dd>
-    <dd>ljɛn˧˥</dd>
-</dl>
-<dl class="gloss">
-    <dt>海</dt>
-    <dd>xai˨˩˧</dd>
-    <dd>xaɪ˨˩˦</dd>
-</dl>
-<dl class="gloss">
-    <dt>平</dt>
-    <dd>pʰiŋ˧˥</dd>
-    <dd>pʰiŋ˧˥</dd>
-</dl>，
+<GlossTable>
+  <GlossEntry word="春" gloss="tʃ̺ʰuən˥" meaning="t͡ʂʰwən˥" />
+  <GlossEntry word="江" gloss="tɕiaŋ˥" meaning="t͡ɕjɑŋ˥" />
+  <GlossEntry word="潮" gloss="tʃ̺ʰau˧˥" meaning="t͡ʂʰɑʊ˧˥" />
+  <GlossEntry word="水" gloss="ʃ̺uei˨˩˧" meaning="ʂweɪ˨˩˦" />
+  <GlossEntry word="連" gloss="lien˧˥" meaning="ljɛn˧˥" />
+  <GlossEntry word="海" gloss="xai˨˩˧" meaning="xaɪ˨˩˦" />
+  <GlossEntry word="平" gloss="pʰiŋ˧˥" meaning="pʰiŋ˧˥" />
+</GlossTable>，
 </div>
 <div class="shige">
-<dl class="gloss">
-    <dt>海</dt>
-    <dd>xai˨˩˧</dd>
-    <dd>xaɪ˨˩˦</dd>
-</dl>
-<dl class="gloss">
-    <dt>上</dt>
-    <dd>ʃ̺aŋ˥˩</dd>
-    <dd>ʂɑŋ˥˩</dd>
-</dl>
-<dl class="gloss">
-    <dt>明</dt>
-    <dd>miŋ˧˥</dd>
-    <dd>miŋ˧˥</dd>
-</dl>
-<dl class="gloss">
-    <dt>月</dt>
-    <dd>ye˥˩</dd>
-    <dd>ɥɛ˥˩</dd>
-</dl>
-<dl class="gloss">
-    <dt>共</dt>
-    <dd>kuŋ˥˩</dd>
-    <dd>kʊŋ˥˩</dd>
-</dl>
-<dl class="gloss">
-    <dt>潮</dt>
-    <dd>tʃ̺ʰau˧˥</dd>
-    <dd>t͡ʂʰɑʊ˧˥</dd>
-</dl>
-<dl class="gloss">
-    <dt>生</dt>
-    <dd>ʃ̺əŋ˥</dd>
-    <dd>ʂɤŋ</dd>
-</dl>。
+<GlossTable>
+  <GlossEntry word="海" gloss="xai˨˩˧" meaning="xaɪ˨˩˦" />
+  <GlossEntry word="上" gloss="ʃ̺aŋ˥˩" meaning="ʂɑŋ˥˩" />
+  <GlossEntry word="明" gloss="miŋ˧˥" meaning="miŋ˧˥" />
+  <GlossEntry word="月" gloss="ye˥˩" meaning="ɥɛ˥˩" />
+  <GlossEntry word="共" gloss="kuŋ˥˩" meaning="kʊŋ˥˩" />
+  <GlossEntry word="潮" gloss="tʃ̺ʰau˧˥" meaning="t͡ʂʰɑʊ˧˥" />
+  <GlossEntry word="生" gloss="ʃ̺əŋ˥" meaning="ʂɤŋ" />
+</GlossTable>。
 </div>
 
 ::: center
@@ -496,92 +444,82 @@ IPA 上下分别来自 **Standard Chinese (Beijing) 宽**和**UntPhesoca 宽**�
 #### 例子
 
 <div class="shige">
-<dl class="gloss">
-    <dt>春</dt>
+<GlossTable>
+  <GlossRow word="春">
     <dd>tjhwin</dd>
     <dd>[tɕʰwin]</dd>
     <dd>/tɕʰwɨn/</dd>
-</dl>
-<dl class="gloss">
-    <dt>江</dt>
+  </GlossRow>
+  <GlossRow word="江">
     <dd>koeung</dd>
     <dd>[qoˤɴ]</dd>
     <dd>/qɹəɴ/</dd>
-</dl>
-<dl class="gloss">
-    <dt>潮</dt>
+  </GlossRow>
+  <GlossRow word="潮">
     <dd>driew</dd>
     <dd>[ɖew]</dd>
     <dd>/dɹəw/</dd>
-</dl>
-<dl class="gloss">
-    <dt>水</dt>
+  </GlossRow>
+  <GlossRow word="水">
     <dd>sjwiq</dd>
     <dd>[ɕwiˀ]</dd>
     <dd>/ɕwɨjʔ/</dd>
-</dl>
-<dl class="gloss">
-    <dt>連</dt>
+  </GlossRow>
+  <GlossRow word="連">
     <dd>lien</dd>
     <dd>[len]</dd>
     <dd>/lən/</dd>
-</dl>
-<dl class="gloss">
-    <dt>海</dt>
+  </GlossRow>
+  <GlossRow word="海">
     <dd>heojq</dd>
     <dd>[χəjˀ]</dd>
     <dd>/χəjʔ/</dd>
-</dl>
-<dl class="gloss">
-    <dt>平</dt>
+  </GlossRow>
+  <GlossRow word="平">
     <dd>byaeng</dd>
     <dd>[bɹaŋ]</dd>
     <dd>/bɹaŋ/</dd>
-</dl>，
+  </GlossRow>
+</GlossTable>，
 </div>
 <div class="shige">
-<dl class="gloss">
-    <dt>海</dt>
+<GlossTable>
+  <GlossRow word="海">
     <dd>heojq</dd>
     <dd>[χəjˀ]</dd>
     <dd>/χəjʔ/</dd>
-</dl>
-<dl class="gloss">
-    <dt>上</dt>
+  </GlossRow>
+  <GlossRow word="上">
     <dd>djyangq</dd>
     <dd>[dʑaɴˀ]</dd>
     <dd>/dʑaɴʔ/</dd>
-</dl>
-<dl class="gloss">
-    <dt>明</dt>
+  </GlossRow>
+  <GlossRow word="明">
     <dd>myaeng</dd>
     <dd>[mɹaŋ]</dd>
     <dd>/mɹaŋ/</dd>
-</dl>
-<dl class="gloss">
-    <dt>月</dt>
+  </GlossRow>
+  <GlossRow word="月">
     <dd>nguot</dd>
     <dd>[ŋwət]</dd>
     <dd>/ŋwət/</dd>
-</dl>
-<dl class="gloss">
-    <dt>共</dt>
+  </GlossRow>
+  <GlossRow word="共">
     <dd>guongh</dd>
     <dd>[ɡoɴʰ]</dd>
     <dd>/ɡəɴh/</dd>
-</dl>
-<dl class="gloss">
-    <dt>潮</dt>
+  </GlossRow>
+  <GlossRow word="潮">
     <dd>driew</dd>
     <dd>[ɖew]</dd>
     <dd>/dɹəw/</dd>
-</dl>
-<dl class="gloss">
-    <dt>生</dt>
+  </GlossRow>
+  <GlossRow word="生">
     <dd>sryaeng</dd>
     <dd>[ʂaŋ]</dd>
     <dd>/ʂaŋ/</dd>
-</dl>。
+  </GlossRow>
+</GlossTable>。
 </div>
 
 ::: center

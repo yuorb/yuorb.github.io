@@ -30,11 +30,11 @@ A formative exhibiting penultimate stress is classified as a Nominal Formative (
 
 Nominal and Framed Verbal Formatives frequently serve as arguments to a Verbal Formative within the same clause, facilitated by Case and Case-Scope mechanisms. However, they also have the capacity to stand alone as complete sentences, devoid of an UnV.
 
-Referentials and Suppletive Adjuncts serve the same syntactic function as (Nominal) Formatives; Although, they can only convey <abbr>CCN</abbr> case-scope (or <abbr>CCP/CCV</abbr> when in any Appositive/Associative/Relational case). Should their Slot lack the capacity to convey the necessary morphological information, it is recommended to utilize alternative Formatives or to apply Affix(ual Adjunct)s to meet the requirements.
+Referentials and Suppletive Adjuncts serve the same syntactic function as (Nominal) Formatives; Although, they can only convey <Term code="ccn" /> case-scope (or <Term code="CCP/CCV" /> when in any Appositive/Associative/Relational case). Should their Slot lack the capacity to convey the necessary morphological information, it is recommended to utilize alternative Formatives or to apply Affix(ual Adjunct)s to meet the requirements.
 
 The Unframed Verbal Formative and the Framed Verbal Formative are both types of Verbal Formative that can be utilized in constructing a clause.
 
-A Verbal Formative (VeF) governs <abbr>CCA/CCS</abbr>-marked Formatives within the same clause. In the absence of <abbr>CCA/CCS</abbr>-marked Formatives, it governs <abbr>CCN</abbr>-marked Formatives. If there are adjacent Formatives marked with <abbr>CCP/CCV</abbr>, VeF also governs them. Note that the Case-Scope of a FrV interacts with the outside, not with the inside of the frame.
+A Verbal Formative (VeF) governs <Term code="CCA/CCS" />-marked Formatives within the same clause. In the absence of <Term code="CCA/CCS" />-marked Formatives, it governs <Term code="ccn" />-marked Formatives. If there are adjacent Formatives marked with <Term code="CCP/CCV" />, VeF also governs them. Note that the Case-Scope of a FrV interacts with the outside, not with the inside of the frame.
 
 A term *Declined PoS* (DeP) refers to a PoS embodying `Vc`, namely, Nominal, Framed Verbal Formative, Referential and Suppletive Adjunct. Note that an UnV with Case-Stacking Affix is not regarded as a DeP.
 
@@ -190,22 +190,22 @@ flowchart TB
 
 Case-Scope constitutes a syntactic category of a DeP.
 
-* A <abbr>CCA</abbr>-marked DeP governs every <abbr>CCN</abbr>-marked DeP within the same clause.
-* A <abbr>CCS</abbr>-marked DeP governs every <abbr>CCQ</abbr>-marked DeP within the same clause.
-* A <abbr>CCP/CCV</abbr>-marked DeP modifies the adjacent formative.
+* A <Term code="cca" />-marked DeP governs every <Term code="ccn" />-marked DeP within the same clause.
+* A <Term code="ccs" />-marked DeP governs every <Term code="ccq" />-marked DeP within the same clause.
+* A <Term code="CCP/CCV" />-marked DeP modifies the adjacent formative.
 
-Zero Case-Scope represents a distinctive instance of Case-Scope, wherein its presence suggests solely <abbr>CCN/CCP/CCV</abbr>, contingent upon the Case with which a DeP is marked. Typically, if a DeP marked with zero Case-Scope is assigned any Appositive/Associative/Relational case, it assumes <abbr>CCP/CCV</abbr> Case-Scope; conversely, if not, it assumes <abbr>CCN</abbr> Case-Scope.
+Zero Case-Scope represents a distinctive instance of Case-Scope, wherein its presence suggests solely <Term code="CCN/CCP/CCV" />, contingent upon the Case with which a DeP is marked. Typically, if a DeP marked with zero Case-Scope is assigned any Appositive/Associative/Relational case, it assumes <Term code="CCP/CCV" /> Case-Scope; conversely, if not, it assumes <Term code="ccn" /> Case-Scope.
 
-The interplay between Zero Case-Scope and Case-Stacking Affix(es) unfolds thus: The application of a Case-Stacking Affix facilitates the addition of another case onto a formative, allowing it to bear multiple Case markings. When one of these Cases is of the Appositive/Associative/Relational variety while the other is not, it denotes that the formative carries both <abbr>CCN</abbr> and <abbr>CCP/CCV</abbr> Case-Scopes. However, when a DeP is marked with non-Zero Case-Scope and Case-Stacking Affix(es), it retains only a singular Case-Scope.
+The interplay between Zero Case-Scope and Case-Stacking Affix(es) unfolds thus: The application of a Case-Stacking Affix facilitates the addition of another case onto a formative, allowing it to bear multiple Case markings. When one of these Cases is of the Appositive/Associative/Relational variety while the other is not, it denotes that the formative carries both <Term code="ccn" /> and <Term code="CCP/CCV" /> Case-Scopes. However, when a DeP is marked with non-Zero Case-Scope and Case-Stacking Affix(es), it retains only a singular Case-Scope.
 
-Notably, No Case-Scope diverges from Zero Case-Scope. It denotes a specialized instance of UnV, indicating the absence of Case-Scope, thereby permitting an UnV to govern any formative designated with any Case-Scope (excluding <abbr>CCQ</abbr>, which necessitates a formative marked with <abbr>CCS</abbr>) within the same clause.
+Notably, No Case-Scope diverges from Zero Case-Scope. It denotes a specialized instance of UnV, indicating the absence of Case-Scope, thereby permitting an UnV to govern any formative designated with any Case-Scope (excluding <Term code="ccq" />, which necessitates a formative marked with <Term code="ccs" />) within the same clause.
 
 The following situations are worth noting
 
-* A <abbr>CCP/CCV</abbr>-marked DeP outside a frame can potentially modify both the initial formative (FrV) and the terminal DeP (the end of frame) within the frame. In this case, it should be considered dependent on a DeP within the frame but syntactically exterior to it.
-* A <abbr>CCP/CCV</abbr> chain (aka P0) is a modifying group of multiple DeP’s marked with <abbr>CCP/CCV</abbr>.
+* A <Term code="CCP/CCV" />-marked DeP outside a frame can potentially modify both the initial formative (FrV) and the terminal DeP (the end of frame) within the frame. In this case, it should be considered dependent on a DeP within the frame but syntactically exterior to it.
+* A <Term code="CCP/CCV" /> chain (aka P0) is a modifying group of multiple DeP’s marked with <Term code="CCP/CCV" />.
 * A pairing of [CCP] [CCV] denotes an incongruous combination wherein two DeP’s mutually modify and govern each other.
-* FrV is not compatible with <abbr>CCP</abbr>, unless the frame itself concludes with the same FrV. However, it is not obligatory for the FrV to be both the initial and final element of a frame, as this condition is equivalent to a NoF.
+* FrV is not compatible with <Term code="ccp" />, unless the frame itself concludes with the same FrV. However, it is not obligatory for the FrV to be both the initial and final element of a frame, as this condition is equivalent to a NoF.
 
 ### Phrase vs Frame
 
@@ -213,7 +213,7 @@ These two terms are used to distinguish syntactic units composed of NoF and FrV.
 
 A phrase refer to a syntactic unit consisting of a NoF as the head.
 
-Phrase 0 deviates from conventional phrases, serving as a succession of modifiers, with its head being a non-<abbr>CCP/CCV</abbr> formative.
+Phrase 0 deviates from conventional phrases, serving as a succession of modifiers, with its head being a non-<Term code="CCP/CCV" /> formative.
 
 A frame signifies a clause constructed by a FrV.
 
@@ -287,9 +287,9 @@ flowchart TB
 
 ## Register and Sentence-Initial Bias
 
-Register Adjuncts have the ability to govern any designated noun, single Formative, phrase, clause, or sentence, including Register clauses. Register Initial Adjunct and Final Adjunct encapsulate the governed content. A Register clause frequently imparts semantic insights to an adjoining formative (verbal or nominal); however, it should not be assumed that these words hold scope over the Register clause. Given that a Register clause functions as a parenthetical and self-contained sentence, its removal does not disrupt the overall message conveyed by the original sentence. These clauses have the flexibility to be situated at any point within a sentence, and may even function as standalone sentences. A typical illustration of this is the <abbr>NRR</abbr> Register, which, being the default  Register, is frequently disregarded; thus, it is prudent to presume that any sentence, including sentences enclosed by Non-<abbr>NNR</abbr>, is <abbr>NNR</abbr>-marked. It is advisable to consider every sentence as being governed by the <abbr>NNR</abbr> Register. As <abbr>NNR</abbr> is signified by the zero marker, a <abbr>NNR</abbr> clause is inherently autonomous, not subject to subordination by other Register clauses, yet capable of exerting influence over each one individually.
+Register Adjuncts have the ability to govern any designated noun, single Formative, phrase, clause, or sentence, including Register clauses. Register Initial Adjunct and Final Adjunct encapsulate the governed content. A Register clause frequently imparts semantic insights to an adjoining formative (verbal or nominal); however, it should not be assumed that these words hold scope over the Register clause. Given that a Register clause functions as a parenthetical and self-contained sentence, its removal does not disrupt the overall message conveyed by the original sentence. These clauses have the flexibility to be situated at any point within a sentence, and may even function as standalone sentences. A typical illustration of this is the <Term code="nrr" /> Register, which, being the default  Register, is frequently disregarded; thus, it is prudent to presume that any sentence, including sentences enclosed by Non-<Term code="nnr" />, is <Term code="nnr" />-marked. It is advisable to consider every sentence as being governed by the <Term code="nnr" /> Register. As <Term code="nnr" /> is signified by the zero marker, a <Term code="nnr" /> clause is inherently autonomous, not subject to subordination by other Register clauses, yet capable of exerting influence over each one individually.
 
-A Sentence-Initial Bias governs the entirety of the sentence, except for the <abbr>NRR</abbr> Register. Bias(es) can form a sentence, but should still be <abbr>NNR</abbr>-marked.
+A Sentence-Initial Bias governs the entirety of the sentence, except for the <Term code="nrr" /> Register. Bias(es) can form a sentence, but should still be <Term code="nnr" />-marked.
 
 <div class="indent">
 <dl class="gloss">
@@ -454,41 +454,41 @@ The application of Type-1 and -2 affixes to a Formative encompasses all precedin
 
 The morphosyntactic behavior of Type-3 affix is to modify the preceding affix, unless it is the first affix in an affixual slot.
 
-We can make the following analogy: a T3 affix is similar to a DeP marked <abbr>CCP/CCV</abbr>, whose head is the adjacent affix. We can also generate a T3 affix chain similar to P0.
+We can make the following analogy: a T3 affix is similar to a DeP marked <Term code="CCP/CCV" />, whose head is the adjacent affix. We can also generate a T3 affix chain similar to P0.
 
 While this concept is readily comprehensible, the utilization of Type-3 affix(es) remains contentious due to inconsistencies in their definitions.
 
 As evidenced, disparities in English definitions of affixes are present in the Affix document:
 
-1. Attributives, including adjectives, adjectival phrases, adverbs, adverbial phrases, prepositional phrases, etc., for instance, the <abbr>EXN</abbr> affix.
-2. Heads, including nouns, noun phrases, verbs, verb phrases, etc., exemplified by the <abbr>NPE</abbr> affix.
+1. Attributives, including adjectives, adjectival phrases, adverbs, adverbial phrases, prepositional phrases, etc., for instance, the <Term code="exn" /> affix.
+2. Heads, including nouns, noun phrases, verbs, verb phrases, etc., exemplified by the <Term code="npe" /> affix.
 3. Grammatical descriptions or others.
 
 Given their potential impact on the scoping of Type-3 affix(es), it is imperative to elucidate these variations.
 
 An affix may undergo transformation into a Cs-root, thereby generating a formative derived from said Cs-root.
 
-* <abbr>EXN/3</abbr>: to a small degree
-* <abbr>NPE/1</abbr>: the extent/degree of X; the degree to which X is present
+* <Term code="EXN/3" />: to a small degree
+* <Term code="NPE/1" />: the extent/degree of X; the degree to which X is present
 
-Consequently, the <abbr>EXN/3</abbr> affix can transform into a VeF, signifying ‘for there to be something to a small degree’, while the <abbr>NPE/1</abbr> affix can do so, denoting ‘for there to be the extent/degree of something’.
+Consequently, the <Term code="EXN/3" /> affix can transform into a VeF, signifying ‘for there to be something to a small degree’, while the <Term code="NPE/1" /> affix can do so, denoting ‘for there to be the extent/degree of something’.
 
-“cat”-<abbr>AFT/2</abbr>: a cute cat = *a cute one/being of cat* = *a cat of cuteness/being cute* = *a cat which manifests cuteness*
+“cat”-<Term code="AFT/2" />: a cute cat = *a cute one/being of cat* = *a cat of cuteness/being cute* = *a cat which manifests cuteness*
 
-1. “cat”-<abbr>AFT/2</abbr>-<abbr>EXN/3</abbr>: (an existence of) a cute cat to a small degree
-2. “cat”-<abbr>AFT/2</abbr>-<abbr>EXN/3₃</abbr>: a cat which manifests cuteness to a small degree
-3. “cat”-<abbr>AFT/2</abbr>-<abbr>NPE/1</abbr>: the degree to which a cute cat is present
-4. “cat”-<abbr>AFT/2</abbr>-<abbr>NPE/1₃</abbr>: a cat which manifests cuteness to a degree (of being present)
+1. “cat”-<Term code="AFT/2" />-<Term code="EXN/3" />: (an existence of) a cute cat to a small degree
+2. “cat”-<Term code="AFT/2" />-<Term code="EXN/3₃" />: a cat which manifests cuteness to a small degree
+3. “cat”-<Term code="AFT/2" />-<Term code="NPE/1" />: the degree to which a cute cat is present
+4. “cat”-<Term code="AFT/2" />-<Term code="NPE/1₃" />: a cat which manifests cuteness to a degree (of being present)
 
 For head-defined affixes, a general method of designating the head as a modifier is to put an expression such as ‘in terms of ...,’ ‘in relation to ...,’ ‘of ...,’ ‘in association with ...,’ and others prior to the head. E.g.
 
-1. “cat”-<abbr>AFT/2</abbr>-<abbr>MAK/7</abbr>: the making of cute cat.
-2. “cat”-<abbr>AFT/2</abbr>-<abbr>MAK/7₃</abbr>: a cat which manifests cuteness in association with the making/construction of something.
+1. “cat”-<Term code="AFT/2" />-<Term code="MAK/7" />: the making of cute cat.
+2. “cat”-<Term code="AFT/2" />-<Term code="MAK/7₃" />: a cat which manifests cuteness in association with the making/construction of something.
 
 Inteplay of attributive-defined affix and head-defined affix:
 
-1. “cat”-<abbr>MAK/7</abbr>-<abbr>AFT/2</abbr>: the cat-making which manifests cuteness
-2. “cat”-<abbr>MAK/7</abbr>-<abbr>AFT/2₃</abbr>: the making, which manifests cuteness, of a cat
+1. “cat”-<Term code="MAK/7" />-<Term code="AFT/2" />: the cat-making which manifests cuteness
+2. “cat”-<Term code="MAK/7" />-<Term code="AFT/2₃" />: the making, which manifests cuteness, of a cat
 
 The above use also applies to Type-3 Case-Accessor Affixes.
 

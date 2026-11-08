@@ -1,0 +1,5231 @@
+{
+  "new": {
+    "name": "NEW",
+    "description": {
+      "en": "Newness/Revision",
+      "zh": "新/更新类型"
+    },
+    "form": "-sp",
+    "associated_root": true,
+    "degrees": {
+      "1": {
+        "en": "new = original + new, i.e., never before seen",
+        "zh": "新 = 原生+前所未见（如新发明、新生命）"
+      },
+      "2": {
+        "en": "new = never before seen within current context, e.g., a new student",
+        "zh": "新 = 语境中前所未见（如新大陆、新人、新学生）"
+      },
+      "3": {
+        "en": "new = role, i.e., never functioning/existing this capacity/manner before",
+        "zh": "新 = 角色，即未实行/运用过的能力/方式（如新唱法）"
+      },
+      "4": {
+        "en": "new/other = replacement + new",
+        "zh": "新/其他 = 代替（如新主人）"
+      },
+      "5": {
+        "en": "new/other = additional instance + new",
+        "zh": "新/其他 = 附加实例 + 新（如新章节）"
+      },
+      "6": {
+        "en": "new/other = revision + additional",
+        "zh": "新/其他 = 更新+附加（如新版软件）"
+      },
+      "7": {
+        "en": "new/other = revision + replacement",
+        "zh": "新/其他 = 更新+代替（如新版 Ithkuil）"
+      },
+      "8": {
+        "en": "new/other / different = different, not seen/used before within currentcontext; status as addition or replacement is unknown or inapplicable",
+        "zh": "新/其他/不同 = 不同，语境中未见过/用过的；未知/不适用的附加/替代的情况"
+      },
+      "9": {
+        "en": "new/other / different=different+new; status as addition or replacement is unknown or inapplicable",
+        "zh": "新/其他/不同 = 不同+新；未知/不适用的附加/替代的情况"
+      }
+    }
+  },
+  "fam": {
+    "name": "FAM",
+    "description": {
+      "en": "Degree of Familiarity",
+      "zh": "熟悉度"
+    },
+    "form": "-rļ",
+    "degrees": {
+      "1": {
+        "en": "unknowable / alien; unable to even try X-ing",
+        "zh": "不可知 / 外来；甚至无法尝试 X"
+      },
+      "2": {
+        "en": "totally unfamiliar, utterly strange; totally unaccustomed to X-ing",
+        "zh": "完全不熟、彻底陌生；完全不惯于 X"
+      },
+      "3": {
+        "en": "unfamiliar, strange; unaccustomed to X-ing",
+        "zh": "不熟、陌生；不惯于 X"
+      },
+      "4": {
+        "en": "somewhat unfamiliar; somewhat unaccustomed to X-ing",
+        "zh": "有点不熟；稍微不惯于 X"
+      },
+      "5": {
+        "en": "just becoming familiar, just getting to know; just getting used to X-ing",
+        "zh": "勉强熟悉；勉强知道；将就惯于 X"
+      },
+      "6": {
+        "en": "somewhat familiar; somewhat accustomed to X-ing",
+        "zh": "有点熟悉 / 稍微惯于 X"
+      },
+      "7": {
+        "en": "familiar/known; accustomed to X-ing",
+        "zh": "熟悉/知道；惯于 X"
+      },
+      "8": {
+        "en": "well-known / utterly familiar with / ingrained; inherently accustomed or used to X-ing",
+        "zh": "熟知 / 完全熟悉 / 深入人心；内在地惯于 X"
+      },
+      "9": {
+        "en": "intimate with; intimately involved with / intimately accustomed to X-ing",
+        "zh": "精通；详尽地专注于 / 详尽地惯于 X"
+      }
+    }
+  },
+  "fls": {
+    "name": "FLS",
+    "description": {
+      "en": "Degree of Fluctuation/Stability",
+      "zh": "波动/稳定度"
+    },
+    "form": "-mh",
+    "degrees": {
+      "1": {
+        "en": "too unstable / too random",
+        "zh": "过于不稳定/过于随机"
+      },
+      "2": {
+        "en": "unstable / highly variable/random fluctuation or instability",
+        "zh": "不稳定/高度变化/随机波动或不稳定"
+      },
+      "3": {
+        "en": "moderately variable/random fluctuation or instability",
+        "zh": "中等变化/随机波动或不稳定"
+      },
+      "4": {
+        "en": "increasing fluctuation or destabilization in pattern",
+        "zh": "模式中的波动或不稳定性增加"
+      },
+      "5": {
+        "en": "tending toward fluctuations and periods of instability",
+        "zh": "倾向于波动和不稳定期"
+      },
+      "6": {
+        "en": "decreasing fluctuation or instability in pattern = increasing stability",
+        "zh": "模式中的波动或不稳定性减少 = 稳定性增加"
+      },
+      "7": {
+        "en": "moderately stable and lacking in fluctuations",
+        "zh": "中等稳定且缺乏波动"
+      },
+      "8": {
+        "en": "complete lack of fluctuation or instability; highly stable, steadfast",
+        "zh": "完全没有波动或不稳定性；高度稳定、坚定不移"
+      },
+      "9": {
+        "en": "too stable",
+        "zh": "过于稳定"
+      }
+    },
+    "associated_root": true
+  },
+  "rpn": {
+    "name": "RPN",
+    "description": {
+      "en": "Pattern of Spatio-Temporal Repetition or Distribution of Set Members",
+      "zh": "集合成员时空重复或分布样式"
+    },
+    "form": "-çţ",
+    "degrees": {
+      "1": {
+        "en": "slow-paced repetition at regular intervals",
+        "zh": "节奏慢且间隔规律之重复"
+      },
+      "2": {
+        "en": "slow-paced repetition at irregular intervals",
+        "zh": "节奏慢且间隔不规律之重复"
+      },
+      "3": {
+        "en": "slow-paced repetition at mixed intervals",
+        "zh": "节奏慢且间隔混杂之重复"
+      },
+      "4": {
+        "en": "mid-paced repetition at irregular intervals",
+        "zh": "节奏适中且间隔规律之重复"
+      },
+      "5": {
+        "en": "mid-paced repetition at regular intervals",
+        "zh": "节奏适中且间隔不规律之重复"
+      },
+      "6": {
+        "en": "mid-paced repetition at mixed intervals",
+        "zh": "节奏适中且间隔混杂之重复"
+      },
+      "7": {
+        "en": "fast-paced repetition at mixed intervals",
+        "zh": "节奏快且间隔规律之重复"
+      },
+      "8": {
+        "en": "fast-paced repetition at irregular intervals",
+        "zh": "节奏快且间隔不规律之重复"
+      },
+      "9": {
+        "en": "fast-paced repetition at regular intervals",
+        "zh": "节奏快且间隔混杂之重复"
+      }
+    }
+  },
+  "agn": {
+    "name": "AGN",
+    "description": {
+      "en": "Degree of Agency, Intent or Effectiveness",
+      "zh": "作用、意图或有效性的程度"
+    },
+    "form": "-nř",
+    "degrees": {
+      "1": {
+        "en": "with the anticipated max. resulting effect possible",
+        "zh": "最大程度产生预期可能效果"
+      },
+      "2": {
+        "en": "with the anticipated resulting effect to a high degree",
+        "zh": "在很大程度上产生预期效果"
+      },
+      "3": {
+        "en": "with the anticipated resulting effect to a moderate degree",
+        "zh": "在适度程度上产生预期效果"
+      },
+      "4": {
+        "en": "with the anticipated resulting effect but only to a marginal, superficial or barely noticeable degree",
+        "zh": "产生预期效果但其程度不明显"
+      },
+      "5": {
+        "en": "with no noticeable effect or resulting change",
+        "zh": "无明显效果或变化"
+      },
+      "6": {
+        "en": "with only marginal, superficial, or barely noticeable effect or resulting change unanticipated",
+        "zh": "产生预料外的效果但其程度不明显"
+      },
+      "7": {
+        "en": "with moderate effect or resulting change — unanticipated",
+        "zh": "在适度程度上产生预料外的效果"
+      },
+      "8": {
+        "en": "with the resulting effect to a high degree — unanticipated",
+        "zh": "在很大程度上产生预料外的效果"
+      },
+      "9": {
+        "en": "with the max. resulting effect possible — unanticipated",
+        "zh": "最大产生预料外的可能效果"
+      }
+    }
+  },
+  "sqt": {
+    "name": "SQT",
+    "description": {
+      "en": "Sequence Relative To Present Context",
+      "zh": "相对当下语境的次序"
+    },
+    "form": "-lţ",
+    "degrees": {
+      "1": {
+        "en": "the former; primarily",
+        "zh": "前者；起首(的/地)"
+      },
+      "2": {
+        "en": "two before preceding",
+        "zh": "先者的上两个"
+      },
+      "3": {
+        "en": "one before preceding",
+        "zh": "先者的上一个"
+      },
+      "4": {
+        "en": "immediately beforehand / the preceding / first (of two)",
+        "zh": "先者"
+      },
+      "5": {
+        "en": "current / at hand; now / currently / at the moment [in sequence of events]",
+        "zh": "目前；当下 (的/地)（在事件次序中）"
+      },
+      "6": {
+        "en": "next / following; then / next",
+        "zh": "随者"
+      },
+      "7": {
+        "en": "one after next",
+        "zh": "随者的下一个"
+      },
+      "8": {
+        "en": "second one after next",
+        "zh": "随者的下两个"
+      },
+      "9": {
+        "en": "the latter; secondarily",
+        "zh": "后者；其次(的/地)"
+      }
+    }
+  },
+  "tme": {
+    "name": "TME",
+    "description": {
+      "en": "Degree of Timeliness",
+      "zh": "及时度"
+    },
+    "form": "-km",
+    "degrees": {
+      "1": {
+        "en": "too early / too soon",
+        "zh": "早过头"
+      },
+      "2": {
+        "en": "(quite) early",
+        "zh": "很早"
+      },
+      "3": {
+        "en": "a little early / a bit soon",
+        "zh": "有点早"
+      },
+      "4": {
+        "en": "almost late / not a moment too soon / none too soon",
+        "zh": "不早了；晚一点就刚好；没有太早；差点就晚了"
+      },
+      "5": {
+        "en": "just in time / sharp / on the dot",
+        "zh": "及时；正好；刚刚好"
+      },
+      "6": {
+        "en": "slightly late but not enough to make a difference",
+        "zh": "稍微晚点，但不至于造成影响"
+      },
+      "7": {
+        "en": "a little late",
+        "zh": "有点迟；有点晚"
+      },
+      "8": {
+        "en": "late / just missed it",
+        "zh": "迟了；晚了；刚错过"
+      },
+      "9": {
+        "en": "too late / you missed it",
+        "zh": "太迟了；没戏了"
+      }
+    },
+    "notes": {
+      "en": "Formerly abbreviated LAT.",
+      "zh": ""
+    },
+    "associated_root": true
+  },
+  "aaa": {
+    "name": "AAA",
+    "description": {
+      "en": "Areal/Cultural Association - East Asia",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aac": {
+    "name": "AAC",
+    "description": {
+      "en": "Areal/Cultural Association - Central Asia",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aae": {
+    "name": "AAE",
+    "description": {
+      "en": "Areal/Cultural Association - Southern & Eastern Europe",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aaf": {
+    "name": "AAF",
+    "description": {
+      "en": "Areal/Cultural Association - Sub-Saharan Africa",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aah": {
+    "name": "AAH",
+    "description": {
+      "en": "Areal/Cultural Association - Northern Africa & Horn of Africa",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aai": {
+    "name": "AAI",
+    "description": {
+      "en": "Areal/Cultural Association - Southeast Asia / East Indies",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aam": {
+    "name": "AAM",
+    "description": {
+      "en": "Areal/Cultural Association - Middle-East",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aan": {
+    "name": "AAN",
+    "description": {
+      "en": "Areal/Cultural Association - Northern & Western Europe",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aao": {
+    "name": "AAO",
+    "description": {
+      "en": "Areal/Cultural Association - Other Areas",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aas": {
+    "name": "AAS",
+    "description": {
+      "en": "Areal/Cultural Association - South Asia",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aaw": {
+    "name": "AAW",
+    "description": {
+      "en": "Areal/Cultural Association - Western Hemisphere",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "acq": {
+    "name": "ACQ",
+    "description": {
+      "en": "Acquisition",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "acs": {
+    "name": "ACS",
+    "description": {
+      "en": "Access Point",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "adi": {
+    "name": "ADI",
+    "description": {
+      "en": "Adverse Disease/Disorder/Illness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "adt": {
+    "name": "ADT",
+    "description": {
+      "en": "Adverbial Additives",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "afm": {
+    "name": "AFM",
+    "description": {
+      "en": "Degree of Affirmation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "afr": {
+    "name": "AFR",
+    "description": {
+      "en": "Degree of Assumed Familiarity/Recognition",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aft": {
+    "name": "AFT",
+    "description": {
+      "en": "Degree of Affect",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "amc": {
+    "name": "AMC",
+    "description": {
+      "en": "Number of Atoms in a Molecular Compound",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "amd": {
+    "name": "AMD",
+    "description": {
+      "en": "Ante-Meridiem Times of Day",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ams": {
+    "name": "AMS",
+    "description": {
+      "en": "Additional Material States/Forms (malleable solid)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ang": {
+    "name": "ANG",
+    "description": {
+      "en": "Angular Measurement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ant": {
+    "name": "ANT",
+    "description": {
+      "en": "Degree Of Anticipation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ap1": {
+    "name": "AP1",
+    "description": {
+      "en": "Aspects I",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ap2": {
+    "name": "AP2",
+    "description": {
+      "en": "Aspects II",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ap3": {
+    "name": "AP3",
+    "description": {
+      "en": "Aspects III",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ap4": {
+    "name": "AP4",
+    "description": {
+      "en": "Aspects IV",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "app": {
+    "name": "APP",
+    "description": {
+      "en": "Appraisal of Outcome/Effect",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "apr": {
+    "name": "APR",
+    "description": {
+      "en": "Degree of Contextual Appropriateness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "apv": {
+    "name": "APV",
+    "description": {
+      "en": "Alternate Points of View",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ar1": {
+    "name": "AR1",
+    "description": {
+      "en": "Position Of One’s Arms 1",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ar2": {
+    "name": "AR2",
+    "description": {
+      "en": "Position Of One’s Arms 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "arm": {
+    "name": "ARM",
+    "description": {
+      "en": "Areal Measurement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aro": {
+    "name": "ARO",
+    "description": {
+      "en": "Adverse Role",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "asp": {
+    "name": "ASP",
+    "description": {
+      "en": "Attributes of Sub-Atomic Particles",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "asq": {
+    "name": "ASQ",
+    "description": {
+      "en": "Aspectual Sequencing",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ati": {
+    "name": "ATI",
+    "description": {
+      "en": "Anticipatory modalities",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "atn": {
+    "name": "ATN",
+    "description": {
+      "en": "Degree of Attention or Determination",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aur": {
+    "name": "AUR",
+    "description": {
+      "en": "Aural Associations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "aut": {
+    "name": "AUT",
+    "description": {
+      "en": "Authorization",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "avp": {
+    "name": "AVP",
+    "description": {
+      "en": "Misc. Adverbial Phrases",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "avs": {
+    "name": "AVS",
+    "description": {
+      "en": "Aversive (“short-cut” negations of other modalities)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "bao": {
+    "name": "BAO",
+    "description": {
+      "en": "Basic Arithmetical Operations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "bas": {
+    "name": "BAS",
+    "description": {
+      "en": "Basis",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "bdm": {
+    "name": "BDM",
+    "description": {
+      "en": "IN SITU BODILY MOVEMENTS",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "beh": {
+    "name": "BEH",
+    "description": {
+      "en": "Degree of Subjective Effect or Behavioral Appropriateness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "bmp": {
+    "name": "BMP",
+    "description": {
+      "en": "Building, Structure, or Meeting Place",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "bod": {
+    "name": "BOD",
+    "description": {
+      "en": "Position Of One’s Core Body (i.e., head and torso, not including limbs)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "bre": {
+    "name": "BRE",
+    "description": {
+      "en": "Biogeographic Realm/Ecozone",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "by1": {
+    "name": "BY1",
+    "description": {
+      "en": "Bodily Instrumentality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "by2": {
+    "name": "BY2",
+    "description": {
+      "en": "Bodily Instrumentality 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "by3": {
+    "name": "BY3",
+    "description": {
+      "en": "Bodily Instrumentality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "by4": {
+    "name": "BY4",
+    "description": {
+      "en": "Bodily Instrumentality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cam": {
+    "name": "CAM",
+    "description": {
+      "en": "Customization & Modifications",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cap": {
+    "name": "CAP",
+    "description": {
+      "en": "Degree of Potential or Capability",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cfd": {
+    "name": "CFD",
+    "description": {
+      "en": "Degree of Forthrightness, Confidence or Humility",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cfq": {
+    "name": "CFQ",
+    "description": {
+      "en": "“Colors” and “Flavors” of Quarks",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cgl": {
+    "name": "CGL",
+    "description": {
+      "en": "Motive/Reason for Conglomeration of Gestalt Entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "chc": {
+    "name": "CHC",
+    "description": {
+      "en": "Degree of Choice By Externally-Induced Agent",
+      "zh": "受外部引发的施事者的自择程度"
+    },
+    "form": "-rz",
+    "degrees": {
+      "1": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - can do nothing to stop it, initiation is inevitable",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——无能为力，发起不可避免"
+      },
+      "2": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - chooses to acquiesce due to being okay with, or indifferent as to outcome",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——默许，因为认可结果或对结果不关心"
+      },
+      "3": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - tries to prevent/avoid but fails",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——试图制止/避免但失败"
+      },
+      "4": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - tries to avoid and partially succeeds/mitigates impact",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——试图制止/避免，并部分或在一定程度上减轻影响"
+      },
+      "5": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - tries to prevent/avoid and succeeds",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——试图制止/避免并成功"
+      },
+      "6": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - inadvertently helps/enables outcome",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——无意中促成结果"
+      },
+      "7": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - acquiesces/helps/enables outcome against own interest w/o thinking",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——不加思索违背自身利益促成结果"
+      },
+      "8": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - intentionally acquiesces/helps/enables outcome consciously against own interest",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——违背自身利益有意促成结果"
+      },
+      "9": {
+        "en": "party made/induced by another party/force/situation to initiate an state/act/event - intentionally acquiesces/helps/enables outcome for own benefit",
+        "zh": "一方受另一方/不可抗力/情况导致发起一个状态/行为/事件——出于自身利益有意促成结果"
+      }
+    },
+    "notes": {
+      "en": "[operates like the existing IMP affix above except that the party is the Agent of an externally-induced or externally-enabled [i.e., EFFECTUATIVE] act, rather than the Patient of an agential act]",
+      "zh": "[类似 IMP 词缀，但参与方是外部引发或外部促成的（即使然性）行为中的施事者而非施事性行为中的受事者]"
+    }
+  },
+  "ck1": {
+    "name": "CK1",
+    "description": {
+      "en": "Cooking Methods 1",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ck2": {
+    "name": "CK2",
+    "description": {
+      "en": "Cooking Methods 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ck3": {
+    "name": "CK3",
+    "description": {
+      "en": "Cooking Methods 3",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cld": {
+    "name": "CLD",
+    "description": {
+      "en": "Color Dimensions",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "clg": {
+    "name": "CLG",
+    "form": "-ḑc",
+    "description": {
+      "en": "Cultural or Geo-Demographic Association",
+      "zh": "文化或地理人口关联"
+    },
+    "degrees": {
+      "1": {
+        "en": "the spoken/written language associated with X",
+        "zh": "与 X 相关的口语/书面语言"
+      },
+      "2": {
+        "en": "a historical event associated with X",
+        "zh": "与 X 相关的历史事件"
+      },
+      "3": {
+        "en": "the people/culture/society associated with X",
+        "zh": "与 X 相关的人民/文化/社会"
+      },
+      "4": {
+        "en": "the sense of socio-cultural identity/solidarity associated with X",
+        "zh": "与 X 相关的社会文化身份/团结感"
+      },
+      "5": {
+        "en": "a behavioral/personality trait or aesthetic style or physical characteristic associated with X",
+        "zh": "与 X 相关的行为/个性特征或审美风格或物理特征"
+      },
+      "6": {
+        "en": "a practice/ritual associated with X",
+        "zh": "与 X 相关的实践/仪式"
+      },
+      "7": {
+        "en": "a belief associated with X",
+        "zh": "与 X 相关的信仰"
+      },
+      "8": {
+        "en": "an item/artifact/object/costume/artwork or tangible accomplishment associated with X",
+        "zh": "与 X 相关的物品/工艺品/对象/服饰/艺术品或有形成就"
+      },
+      "9": {
+        "en": "the physical country/land/geographical domain associated with X",
+        "zh": "与 X 相关的实际国家/土地/地理领域"
+      }
+    },
+    "notes": {
+      "en": "(primarily used with carrier stems)",
+      "zh": "（主要用于载词干）"
+    }
+  },
+  "cls": {
+    "name": "CLS",
+    "description": {
+      "en": "Classification",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cmf": {
+    "name": "CMF",
+    "description": {
+      "en": "Communication Format",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cnc": {
+    "name": "CNC",
+    "description": {
+      "en": "Degree of Concern or Consideration",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cnm": {
+    "name": "CNM",
+    "description": {
+      "en": "Type of Container/Packaging",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cnq": {
+    "name": "CNQ",
+    "description": {
+      "en": "Degree of Consequentiality, Finality or Irrevocability",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cns": {
+    "name": "CNS",
+    "description": {
+      "en": "Degree of Consent",
+      "zh": "同意度"
+    },
+    "form": "-řs",
+    "degrees": {
+      "1": {
+        "en": "deliberately against the expressed wishes/will of the affected party",
+        "zh": "故意违背受影响方所表达的意愿"
+      },
+      "2": {
+        "en": "without the affected party’s knowledge and against their implied/presumed wishes/will",
+        "zh": "在受影响方不知情的情况下，违背其所暗示/推定的意愿"
+      },
+      "3": {
+        "en": "without the consent or knowledge of the affected party [their expressed or implied wishes/will being unknown or undetermined]",
+        "zh": "未经受影响方同意或知情[他们表达或暗示的意愿未知或不确定]"
+      },
+      "4": {
+        "en": "with the affected party’s knowledge but without their consent",
+        "zh": "在受影响方知情的情况下，但未经其同意"
+      },
+      "5": {
+        "en": "with the affected party’s consent obtained under pressure, threat, coercion",
+        "zh": "在得到受影响方在压力、威胁、胁迫下作出的同意下"
+      },
+      "6": {
+        "en": "with the affected party’s reluctant consent",
+        "zh": "在受影响方不情愿的同意下"
+      },
+      "7": {
+        "en": "with the affected party’s full consent, willingly",
+        "zh": "在受影响方的完全同意下；自愿"
+      },
+      "8": {
+        "en": "with the affected party’s enthusiastic approval and support",
+        "zh": "在受影响方的热烈认可和支持下"
+      },
+      "9": {
+        "en": "by request of the affected party",
+        "zh": "应受影响方的请求"
+      }
+    },
+    "associated_root": true
+  },
+  "cnt": {
+    "name": "CNT",
+    "description": {
+      "en": "Degree of Centrality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cnw": {
+    "name": "CNW",
+    "description": {
+      "en": "Conway Polyhedral Mathematical Operations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "col": {
+    "name": "COL",
+    "description": {
+      "en": "Color Attributes",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "coo": {
+    "name": "COO",
+    "description": {
+      "en": "Coordinative/Additive",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cos": {
+    "name": "COS",
+    "description": {
+      "en": "Comparison Specifications",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cpc": {
+    "name": "CPC",
+    "description": {
+      "en": "Capacitative modalities",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cpi": {
+    "name": "CPI",
+    "description": {
+      "en": "Polyatomic Cations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cpp": {
+    "name": "CPP",
+    "description": {
+      "en": "Capacity As Patient",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "crc": {
+    "name": "CRC",
+    "description": {
+      "en": "Circular Motion/Path of an Object",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "crd": {
+    "name": "CRD",
+    "description": {
+      "en": "Degree of Crowdedness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cre": {
+    "name": "CRE",
+    "description": {
+      "en": "Capacity for a Relationship with an Entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cri": {
+    "name": "CRI",
+    "description": {
+      "en": "Cycle or circular motion in place",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "crl": {
+    "name": "CRL",
+    "description": {
+      "en": "Degree of Physical Control",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "crv": {
+    "name": "CRV",
+    "description": {
+      "en": "Cycle or circular motion over linear vector",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "csn": {
+    "name": "CSN",
+    "description": {
+      "en": "Cancellation - Suspension - Nullification - Maintenance",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ctc": {
+    "name": "CTC",
+    "description": {
+      "en": "Degree of Contact",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ctr": {
+    "name": "CTR",
+    "description": {
+      "en": "Adverbial Contrastiveness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cvl": {
+    "name": "CVL",
+    "description": {
+      "en": "Affix: Degree of Civilization",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cvt": {
+    "name": "CVT",
+    "description": {
+      "en": "Degree of Covertness versus Overtness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cvy": {
+    "name": "CVY",
+    "description": {
+      "en": "Means of Transportation/Conveyance",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cyc": {
+    "name": "CYC",
+    "description": {
+      "en": "Cyclic Recurrence",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cyl": {
+    "name": "CYL",
+    "description": {
+      "en": "Cyclic Recurrence [Long-Term]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "cze": {
+    "name": "CZE",
+    "description": {
+      "en": "Cenozoic Era",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dbm": {
+    "name": "DBM",
+    "description": {
+      "en": "Distinctive Bodily/Fur Markings for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dbv": {
+    "name": "DBV",
+    "description": {
+      "en": "Deliberative modalities",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcd": {
+    "name": "DCD",
+    "description": {
+      "en": "Deictic Demonstratives",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcf": {
+    "name": "DCF",
+    "description": {
+      "en": "2nd-Level Duplex Configurative Set of 1st-Level Sets",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dci": {
+    "name": "DCI",
+    "description": {
+      "en": "Decrease then Increase",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcp": {
+    "name": "DCP",
+    "description": {
+      "en": "Degree of Concentration vs. Dissipation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcr": {
+    "name": "DCR",
+    "description": {
+      "en": "Decrease",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcs": {
+    "name": "DCS",
+    "description": {
+      "en": "Decisiveness or Commitment",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcv": {
+    "name": "DCV",
+    "description": {
+      "en": "Degree Of Spatio-Temporal Divergence or Convergence",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcx": {
+    "name": "DCX",
+    "description": {
+      "en": "Degree of Complexity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dcy": {
+    "name": "DCY",
+    "description": {
+      "en": "Degree of Certainty",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ddm": {
+    "name": "DDM",
+    "description": {
+      "en": "Degree of Domestication",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dev": {
+    "name": "DEV",
+    "description": {
+      "en": "Degree of Development",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dfb": {
+    "name": "DFB",
+    "description": {
+      "en": "Derived Foodstuff/Beverage",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dgr": {
+    "name": "DGR",
+    "description": {
+      "en": "Exactness of Degree",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dif": {
+    "name": "DIF",
+    "description": {
+      "en": "Degree of Difficulty",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dlb": {
+    "name": "DLB",
+    "description": {
+      "en": "Degree of Deliberateness/Agency",
+      "zh": "有意度"
+    },
+    "form": "-rj",
+    "degrees": {
+      "1": {
+        "en": "accidental(ly) / inadvertent(ly) and unaware of consequences",
+        "zh": "无意而不知后果"
+      },
+      "2": {
+        "en": "unintended / unintentional(ly) / without meaning to and unaware of consequences",
+        "zh": "无心而不知后果"
+      },
+      "3": {
+        "en": "accidental(ly) / inadvertent(ly) but now aware of consequences",
+        "zh": "无意而方知后果"
+      },
+      "4": {
+        "en": "unintended / unintentional(ly) / without meaning to but now aware of consequences",
+        "zh": "无心而方知后果"
+      },
+      "5": {
+        "en": "unforeseeable(y) / unpredictable(y)",
+        "zh": "不可预见"
+      },
+      "6": {
+        "en": "without realizing or considering potential consequences",
+        "zh": "未考虑潜在后果"
+      },
+      "7": {
+        "en": "thinking one can get away without reaping consequences / furtive(ly)",
+        "zh": "以为能逍遥法外而不承担后果"
+      },
+      "8": {
+        "en": "realizing potential risks or consequences / cognizant of potential risks or consequences",
+        "zh": "认识到潜在风险或后果"
+      },
+      "9": {
+        "en": "intentional(ly) / deliberate(ly) / on purpose / by choice; choose to",
+        "zh": "有意/故意/出于自择"
+      }
+    }
+  },
+  "dng": {
+    "name": "DNG",
+    "description": {
+      "en": "Degree of Danger",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dop": {
+    "name": "DOP",
+    "description": {
+      "en": "Degree of Optimality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dpc": {
+    "name": "DPC",
+    "description": {
+      "en": "Dependent Circumstances",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dpd": {
+    "name": "DPD",
+    "description": {
+      "en": "Degree of Dependency",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dpf": {
+    "name": "DPF",
+    "description": {
+      "en": "Degree of Perfunctoriness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dpr": {
+    "name": "DPR",
+    "description": {
+      "en": "Dispersion or Separability of a Configurative Set",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dpt": {
+    "name": "DPT",
+    "description": {
+      "en": "Depiction/Representation/Record",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "drc": {
+    "name": "DRC",
+    "description": {
+      "en": "Degree of Directness/Frankness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dre": {
+    "name": "DRE",
+    "description": {
+      "en": "Degree of Recreation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsa": {
+    "name": "DSA",
+    "description": {
+      "en": "Degree of Societal Agreement/Consensus",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsd": {
+    "name": "DSD",
+    "description": {
+      "en": "Desiderative modalities",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsg": {
+    "name": "DSG",
+    "description": {
+      "en": "Degree of Design or Organization",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsi": {
+    "name": "DSI",
+    "description": {
+      "en": "Degree of Desire",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsn": {
+    "name": "DSN",
+    "description": {
+      "en": "Degree of Seniority",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsr": {
+    "name": "DSR",
+    "description": {
+      "en": "Degree of Discretion or Secrecy",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dst": {
+    "name": "DST",
+    "description": {
+      "en": "Distributive Coordination",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dsz": {
+    "name": "DSZ",
+    "description": {
+      "en": "Dynamic Change of Size",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dts": {
+    "name": "DTS",
+    "description": {
+      "en": "Duration of Shift/Change/Transition",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dx1": {
+    "name": "DX1",
+    "description": {
+      "en": "Deixis Categories",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "dx2": {
+    "name": "DX2",
+    "description": {
+      "en": "Additional Deixis Categories",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "efe": {
+    "name": "EFE",
+    "description": {
+      "en": "Effect of Statement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "efi": {
+    "name": "EFI",
+    "description": {
+      "en": "Degree of Efficiency",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "efp": {
+    "name": "EFP",
+    "description": {
+      "en": "Degree of Effect from Pain or Pleasure",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "eft": {
+    "name": "EFT",
+    "description": {
+      "en": "Degree of Effort",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "egy": {
+    "name": "EGY",
+    "description": {
+      "en": "Initiating Force/Energy of a Motion/Trajectory/Appearance/Change-in-State",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ema": {
+    "name": "EMA",
+    "description": {
+      "en": "Electro-Magnetic Measurement A",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "emb": {
+    "name": "EMB",
+    "description": {
+      "en": "Electro-Magnetic Measurement B",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "emc": {
+    "name": "EMC",
+    "description": {
+      "en": "Electro-Magnetic Measurement C",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "eml": {
+    "name": "EML",
+    "description": {
+      "en": "Emulation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "emo": {
+    "name": "EMO",
+    "description": {
+      "en": "Emotion Associated with a State, Act, Event",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "emq": {
+    "name": "EMQ",
+    "description": {
+      "en": "Emotional Qualification",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "emu": {
+    "name": "EMU",
+    "description": {
+      "en": "Energy Measurement Units",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "enb": {
+    "name": "ENB",
+    "description": {
+      "en": "Means of Enablement",
+      "zh": "使然方式"
+    },
+    "form": "-mš",
+    "degrees": {
+      "1": {
+        "en": "by inadvertent gesture/word/sign taken as order or permission",
+        "zh": "通过无意的行为/话语被当作命令或许可"
+      },
+      "2": {
+        "en": "by granting of permission",
+        "zh": "通过给予许可"
+      },
+      "3": {
+        "en": "by cajoling or persuasion",
+        "zh": "通过说服/劝诱"
+      },
+      "4": {
+        "en": "by direct request or imploring",
+        "zh": "通过直接请求/恳求"
+      },
+      "5": {
+        "en": "by direct order based on one’s real or perceived authority",
+        "zh": "通过基于实际或以为的个人权威而直接命令"
+      },
+      "6": {
+        "en": "by inadvertent removal of hindrance",
+        "zh": "通过无意移除阻碍"
+      },
+      "7": {
+        "en": "by inadvertent action that initiates a chain of events",
+        "zh": "通过无意行为引起连锁反应"
+      },
+      "8": {
+        "en": "by deliberate removal of hindrance",
+        "zh": "通过有意移除阻碍"
+      },
+      "9": {
+        "en": "by deliberate action that initiates a chain of events",
+        "zh": "通过有意行为引起连锁反应"
+      }
+    }
+  },
+  "eng": {
+    "name": "ENG",
+    "description": {
+      "en": "Degree of Engagement/Involvement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ens": {
+    "name": "ENS",
+    "description": {
+      "en": "Environmental Niche for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ent": {
+    "name": "ENT",
+    "description": {
+      "en": "Degree of Enthusiasm",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "epc": {
+    "name": "EPC",
+    "description": {
+      "en": "Epoch-Length Duration",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "epp": {
+    "name": "EPP",
+    "description": {
+      "en": "Edible or Autonomous Plant Parts/Components",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "eps": {
+    "name": "EPS",
+    "description": {
+      "en": "Energy/Power Source",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ern": {
+    "name": "ERN",
+    "description": {
+      "en": "Entity and Relationship Within A Semantic Network",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "err": {
+    "name": "ERR",
+    "description": {
+      "en": "Degree of Correctness versus Error",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "exd": {
+    "name": "EXD",
+    "description": {
+      "en": "Dynamically Changing Degree or Extent",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "exn": {
+    "name": "EXN",
+    "description": {
+      "en": "Degree or Extent",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ext": {
+    "name": "EXT",
+    "description": {
+      "en": "Exactness/Comparability of Identity / Identity As a Standard",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fea": {
+    "name": "FEA",
+    "description": {
+      "en": "Featural Properties",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fmm": {
+    "name": "FMM",
+    "description": {
+      "en": "Potential Food/Medicinal/Material Resource",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fms": {
+    "name": "FMS",
+    "description": {
+      "en": "Material States/Forms (solids)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fmu": {
+    "name": "FMU",
+    "description": {
+      "en": "Force Measurement Units",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fns": {
+    "name": "FNS",
+    "description": {
+      "en": "Non-Solid Material States (liquid or malleable quasi-liquid)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fp1": {
+    "name": "FP1",
+    "description": {
+      "en": "Finger Positions 1",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fp2": {
+    "name": "FP2",
+    "description": {
+      "en": "Finger Positions 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "frc": {
+    "name": "FRC",
+    "description": {
+      "en": "Degree of Physical Force Exerted",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "frm": {
+    "name": "FRM",
+    "description": {
+      "en": "Degree of Formality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fro": {
+    "name": "FRO",
+    "description": {
+      "en": "Functional Role",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "frq": {
+    "name": "FRQ",
+    "description": {
+      "en": "Degree Of Frequency",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "fsp": {
+    "name": "FSP",
+    "description": {
+      "en": "Degree of Freshness or Spoilage",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "geo": {
+    "name": "GEO",
+    "description": {
+      "en": "Geographic or Environmental Niche for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gid": {
+    "name": "GID",
+    "description": {
+      "en": "Gender Identity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpa": {
+    "name": "GPA",
+    "description": {
+      "en": "Functional Group A",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpb": {
+    "name": "GPB",
+    "description": {
+      "en": "Functional Group B",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpc": {
+    "name": "GPC",
+    "description": {
+      "en": "Functional Group C",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpd": {
+    "name": "GPD",
+    "description": {
+      "en": "Functional Group D",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpe": {
+    "name": "GPE",
+    "description": {
+      "en": "Functional Group E",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpf": {
+    "name": "GPF",
+    "description": {
+      "en": "Functional Group F",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpg": {
+    "name": "GPG",
+    "description": {
+      "en": "Functional Group G",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gph": {
+    "name": "GPH",
+    "description": {
+      "en": "Functional Group H",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gpj": {
+    "name": "GPJ",
+    "description": {
+      "en": "Functional Group J",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "gst": {
+    "name": "GST",
+    "description": {
+      "en": "Gustatory Associations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hea": {
+    "name": "HEA",
+    "description": {
+      "en": "State of Health",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hg1": {
+    "name": "HG1",
+    "description": {
+      "en": "Linguistic Hedges (1st group)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hg2": {
+    "name": "HG2",
+    "description": {
+      "en": "Linguistic Hedges (2nd group)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hnd": {
+    "name": "HND",
+    "description": {
+      "en": "Hand Position",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hrc": {
+    "name": "HRC",
+    "description": {
+      "en": "Position on Social, Occupational, or (Para-) Military Hierarchy",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hsr": {
+    "name": "HSR",
+    "description": {
+      "en": "Hierarchical Sub- and Super-Rankings",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "hum": {
+    "name": "HUM",
+    "description": {
+      "en": "Human Usage/Presence/Intervention",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "icd": {
+    "name": "ICD",
+    "description": {
+      "en": "Increase then Decrease",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "icr": {
+    "name": "ICR",
+    "description": {
+      "en": "Increase",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "idf": {
+    "name": "IDF",
+    "description": {
+      "en": "Identificative",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "idr": {
+    "name": "IDR",
+    "description": {
+      "en": "Random/Varying Increases and Decreases",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "iec": {
+    "name": "IEC",
+    "description": {
+      "en": "Identity, Equivalence, and Convertibility",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ilt": {
+    "name": "ILT",
+    "description": {
+      "en": "Iterations Per Long-Term",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "imp": {
+    "name": "IMP",
+    "description": {
+      "en": "Degree of Impact On Patient/Target or Enablement of Outcome",
+      "zh": "对受事者/目标或结果促成的影响程度"
+    },
+    "form": "-řň",
+    "degrees": {
+      "1": {
+        "en": "target can do nothing - utterly inevitable",
+        "zh": "目标无能为力——完全不可避免"
+      },
+      "2": {
+        "en": "target chooses to do nothing - resigned to fate",
+        "zh": "目标决定什么都不做——屈服于命运"
+      },
+      "3": {
+        "en": "target tries to prevent/avoid but fails",
+        "zh": "目标试图制止/避免，但失败"
+      },
+      "4": {
+        "en": "target tries to prevent/avoid and does so partially or mitigates impact somewhat",
+        "zh": "目标试图制止/避免，并部分或在一定程度上减轻影响"
+      },
+      "5": {
+        "en": "target tries to prevent/avoid and succeeds",
+        "zh": "目标试图制止/避免并成功"
+      },
+      "6": {
+        "en": "target helps/enables outcome inadvertently",
+        "zh": "目标无意中促成结果"
+      },
+      "7": {
+        "en": "target helps/enables outcome against own interest [i.e., without thinking]",
+        "zh": "目标违背自身利益促成结果 [即不加思索]"
+      },
+      "8": {
+        "en": "target helps/enables outcome intentionally despite negative consequences",
+        "zh": "尽管有负面后果，目标仍有意促成结果"
+      },
+      "9": {
+        "en": "target helps/enables outcome intentionally for own benefit",
+        "zh": "目标出于自身利益有意促成结果"
+      }
+    }
+  },
+  "imx": {
+    "name": "IMX",
+    "description": {
+      "en": "Type of Imaginary Existence",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "inb": {
+    "name": "INB",
+    "description": {
+      "en": "Inability/Incapacity Due To . . .",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "inl": {
+    "name": "INL",
+    "description": {
+      "en": "Degree Of Inclusion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ion": {
+    "name": "ION",
+    "description": {
+      "en": "Ionic Compounding Elements",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ior": {
+    "name": "IOR",
+    "description": {
+      "en": "Inclusive “OR”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ipc": {
+    "name": "IPC",
+    "description": {
+      "en": "Unforeseen Implication Contrary to Expectation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ipe": {
+    "name": "IPE",
+    "description": {
+      "en": "Internal Positional Orientation of a (Quasi-)Long Object Having an Orientational “End” or “Ends”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ipf": {
+    "name": "IPF",
+    "description": {
+      "en": "Internal Positional Orientation of an Object Having an Orientational “Face” or “Front”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ite": {
+    "name": "ITE",
+    "description": {
+      "en": "Iterations Per Time-Period",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "itg": {
+    "name": "ITG",
+    "description": {
+      "en": "Integrity of a Configurative Set",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "itl": {
+    "name": "ITL",
+    "description": {
+      "en": "Degree of Intelligence Manifested",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "itn": {
+    "name": "ITN",
+    "description": {
+      "en": "Degree Of Iteration",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ity": {
+    "name": "ITY",
+    "description": {
+      "en": "Degree of Intensity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ivl": {
+    "name": "IVL",
+    "description": {
+      "en": "Illocution + Validation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "kbp": {
+    "name": "KBP",
+    "description": {
+      "en": "Basis for System of Knowledge, Belief or Practice",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "kin": {
+    "name": "KIN",
+    "description": {
+      "en": "Kinship Relation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "kpf": {
+    "name": "KPF",
+    "description": {
+      "en": "Degree of Knowledge-Based Proficiency",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ksd": {
+    "name": "KSD",
+    "description": {
+      "en": "Generational/Sequential Kinship Descriptions",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "lck": {
+    "name": "LCK",
+    "description": {
+      "en": "Degree of Luck/Fortune",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "lcm": {
+    "name": "LCM",
+    "description": {
+      "en": "Life-Cycle of a Mechanism/Device/Fixture/Machine",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "lda": {
+    "name": "LDA",
+    "description": {
+      "en": "Linear Dimensional Measurement A",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ldb": {
+    "name": "LDB",
+    "description": {
+      "en": "Linear Dimensional Measurement B",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "leg": {
+    "name": "LEG",
+    "description": {
+      "en": "Position Of One’s Legs",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "let": {
+    "name": "LET",
+    "description": {
+      "en": "to let X be/happen/manifest. . .",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "lgd": {
+    "name": "LGD",
+    "description": {
+      "en": "Long-Term Duration",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "loa": {
+    "name": "LOA",
+    "description": {
+      "en": "Luminance & Optics A",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "lob": {
+    "name": "LOB",
+    "description": {
+      "en": "Luminance & Optics B",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ltd": {
+    "name": "LTD",
+    "description": {
+      "en": "Life-Time Duration",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ltm": {
+    "name": "LTM",
+    "description": {
+      "en": "Long-TermTemp. Meas.",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "lvl": {
+    "name": "LVL",
+    "description": {
+      "en": "Alternate forms of Comparison Operators ( Levels)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m01": {
+    "name": "M01",
+    "description": {
+      "en": "path-oriented quasi-linear translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m02": {
+    "name": "M02",
+    "description": {
+      "en": "vertical quasi-linear translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m03": {
+    "name": "M03",
+    "description": {
+      "en": "oblique vertical quasi-linear translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m04": {
+    "name": "M04",
+    "description": {
+      "en": "horizontal planar translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m05": {
+    "name": "M05",
+    "description": {
+      "en": "parallel translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m06": {
+    "name": "M06",
+    "description": {
+      "en": "perpendicular-planar translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m07": {
+    "name": "M07",
+    "description": {
+      "en": "oblique lateral translative motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m08": {
+    "name": "M08",
+    "description": {
+      "en": "horizontal-planar range of motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m09": {
+    "name": "M09",
+    "description": {
+      "en": "vertical-planar range of motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m10": {
+    "name": "M10",
+    "description": {
+      "en": "perpendicular-planar range of motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m11": {
+    "name": "M11",
+    "description": {
+      "en": "motion on parabolic/arc trajectory rel. to gravity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m12": {
+    "name": "M12",
+    "description": {
+      "en": "motion in a curve",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m13": {
+    "name": "M13",
+    "description": {
+      "en": "motion in a planar circular path",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "m14": {
+    "name": "M14",
+    "description": {
+      "en": "generic/oblique 3-D range of motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mak": {
+    "name": "MAK",
+    "description": {
+      "en": "Making/Constructing",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mas": {
+    "name": "MAS",
+    "description": {
+      "en": "Measurement of Mass",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mat": {
+    "name": "MAT",
+    "description": {
+      "en": "Degree of Maturation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mb1": {
+    "name": "MB1",
+    "description": {
+      "en": "Morphological Bodily Distinctions for Species or Sub-Species Differentiation 1",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mb2": {
+    "name": "MB2",
+    "description": {
+      "en": "Morphological Bodily Distinctions for Species or Sub-Species Differentiation 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mcd": {
+    "name": "MCD",
+    "description": {
+      "en": "Manufactured/Specialized Containers/Dispensors",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mcf": {
+    "name": "MCF",
+    "description": {
+      "en": "2nd-Level Multiplex Configurative Set of 1st-Level Sets",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mcs": {
+    "name": "MCS",
+    "description": {
+      "en": "Mood and Case-Scoping",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mdi": {
+    "name": "MDI",
+    "description": {
+      "en": "Modification (type 2 affixes = specifically designed tool/device)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mdl": {
+    "name": "MDL",
+    "description": {
+      "en": "Random pattern of modulation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mdn": {
+    "name": "MDN",
+    "description": {
+      "en": "Degree of Age or Modernity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mea": {
+    "name": "MEA",
+    "description": {
+      "en": "Means for Being or Doing",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mec": {
+    "name": "MEC",
+    "description": {
+      "en": "Type of Mechanical Instrumentality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mem": {
+    "name": "MEM",
+    "description": {
+      "en": "Memory",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "met": {
+    "name": "MET",
+    "description": {
+      "en": "Metonymic Categories",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mia": {
+    "name": "MIA",
+    "description": {
+      "en": "Musical Instrument Attributes",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mlr": {
+    "name": "MLR",
+    "description": {
+      "en": "Meta-level representation/coordination/analysis",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mlt": {
+    "name": "MLT",
+    "description": {
+      "en": "Mealtimes",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mma": {
+    "name": "MMA",
+    "description": {
+      "en": "Metaphor / Metonym / Allusion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mmv": {
+    "name": "MMV",
+    "description": {
+      "en": "Medium Via/Through/Along Which",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mns": {
+    "name": "MNS",
+    "description": {
+      "en": "Maintenance of a State",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mot": {
+    "name": "MOT",
+    "description": {
+      "en": "Degree of Self-Conscious Deliberation or Motivation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mst": {
+    "name": "MST",
+    "description": {
+      "en": "Degree of Moisture",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mta": {
+    "name": "MTA",
+    "description": {
+      "en": "Negative Motivation for an Action or State",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mtr": {
+    "name": "MTR",
+    "description": {
+      "en": "Mathematical Relations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mvt": {
+    "name": "MVT",
+    "description": {
+      "en": "Degree of Stillness/Movement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "mze": {
+    "name": "MZE",
+    "description": {
+      "en": "Mesozoic Era",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ncd": {
+    "name": "NCD",
+    "description": {
+      "en": "Non-Default Context + Non-Default Perspective",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "nce": {
+    "name": "NCE",
+    "description": {
+      "en": "Non-Default Context + Essence ( + POLYADIC Perspective)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ndb": {
+    "name": "NDB",
+    "description": {
+      "en": "Non-Decimal Number Bases",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "neg": {
+    "name": "NEG",
+    "description": {
+      "en": "Negation and Negative Coordinatives/Connectives",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "nnn": {
+    "name": "NNN",
+    "description": {
+      "en": "N-Numbered Angles/Facets/Faces/Sides/Points/Forms",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "npe": {
+    "name": "NPE",
+    "description": {
+      "en": "Non-Relative Physical Extent",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ntr": {
+    "name": "NTR",
+    "description": {
+      "en": "Degree of Notoriety, Acceptance, Respect, Honor",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "nvs": {
+    "name": "NVS",
+    "description": {
+      "en": "Non-Visible Spectral Regions",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "oau": {
+    "name": "OAU",
+    "description": {
+      "en": "Origin/Association/Utilization",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "obg": {
+    "name": "OBG",
+    "description": {
+      "en": "Obligative/necessitative",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "obn": {
+    "name": "OBN",
+    "description": {
+      "en": "Ocean-based Environmental Niche for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "oem": {
+    "name": "OEM",
+    "description": {
+      "en": "Other Energy Measurement Units",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ogc": {
+    "name": "OGC",
+    "form": "-dn",
+    "description": {
+      "en": "Orientation or Location Relative To a Geographical Central Point",
+      "zh": "相对于地理中心点的朝向或位置"
+    },
+    "degrees": {
+      "1": {
+        "en": "northern",
+        "zh": "北方的"
+      },
+      "2": {
+        "en": "northwestern",
+        "zh": "西北方的"
+      },
+      "3": {
+        "en": "western",
+        "zh": "西方的"
+      },
+      "4": {
+        "en": "northeastern",
+        "zh": "东北方的"
+      },
+      "5": {
+        "en": "geographically central",
+        "zh": "地理中心的"
+      },
+      "6": {
+        "en": "southwestern",
+        "zh": "西南方的"
+      },
+      "7": {
+        "en": "eastern",
+        "zh": "东方的"
+      },
+      "8": {
+        "en": "southeastern",
+        "zh": "东南方的"
+      },
+      "9": {
+        "en": "southern",
+        "zh": "南方的"
+      }
+    }
+  },
+  "olf": {
+    "name": "OLF",
+    "description": {
+      "en": "Olfactory Associations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "opf": {
+    "name": "OPF",
+    "description": {
+      "en": "Degree of Operational Functionality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "opl": {
+    "name": "OPL",
+    "description": {
+      "en": "Degree of Onset & Prolongation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "osq": {
+    "name": "OSQ",
+    "description": {
+      "en": "Opportunity Squandered",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p01": {
+    "name": "P01",
+    "description": {
+      "en": "generic spatial position",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p02": {
+    "name": "P02",
+    "description": {
+      "en": "position at 0 / 0 / 0 — “right here”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p03": {
+    "name": "P03",
+    "description": {
+      "en": "position at 0 / 0 / +Z — “above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p04": {
+    "name": "P04",
+    "description": {
+      "en": "position at 0 / 0 / -Z — “below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p05": {
+    "name": "P05",
+    "description": {
+      "en": "position at 0 / +Y / 0 — “in front”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p06": {
+    "name": "P06",
+    "description": {
+      "en": "position at 0 / -Y / 0 — “behind”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p07": {
+    "name": "P07",
+    "description": {
+      "en": "position at +X / 0 / 0 — “to the right”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p08": {
+    "name": "P08",
+    "description": {
+      "en": "position at -X / 0 / 0 — “to the left”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p09": {
+    "name": "P09",
+    "description": {
+      "en": "position at 0 / +Y / +Z — “in front & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p10": {
+    "name": "P10",
+    "description": {
+      "en": "position at 0 / +Y / -Z — “in front & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p11": {
+    "name": "P11",
+    "description": {
+      "en": "position at 0 / -Y / +Z — “behind & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p12": {
+    "name": "P12",
+    "description": {
+      "en": "position at 0 / -Y / -Z — “behind & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p13": {
+    "name": "P13",
+    "description": {
+      "en": "position at +X / +Y / 0 — “to the right & in front”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p14": {
+    "name": "P14",
+    "description": {
+      "en": "position at +X / -Y / 0 — “to the right & behind”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p15": {
+    "name": "P15",
+    "description": {
+      "en": "pos. at +X / 0 / +Z - “to the right & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p16": {
+    "name": "P16",
+    "description": {
+      "en": "pos. at +X / 0 / -Z — “to the right & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p17": {
+    "name": "P17",
+    "description": {
+      "en": "pos. at -X / +Y / 0 - “to the left & in front”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p18": {
+    "name": "P18",
+    "description": {
+      "en": "pos. at -X / -Y / 0 — “to the left & behind”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p19": {
+    "name": "P19",
+    "description": {
+      "en": "pos. at -X / 0 / +Z - “to the left & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p20": {
+    "name": "P20",
+    "description": {
+      "en": "pos. at -X / 0 / -Z — “to the left & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p21": {
+    "name": "P21",
+    "description": {
+      "en": "pos. at +X / +Y / +Z — “to the right, in front & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p22": {
+    "name": "P22",
+    "description": {
+      "en": "pos. at +X / +Y / -Z — “to the right, in front & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p23": {
+    "name": "P23",
+    "description": {
+      "en": "pos. at +X / -Y / +Z — “to the right, behind & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p24": {
+    "name": "P24",
+    "description": {
+      "en": "pos. at +X / -Y / -Z — “to the right, behind & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p25": {
+    "name": "P25",
+    "description": {
+      "en": "pos. at -X / +Y/ +Z — “to the left, in front & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p26": {
+    "name": "P26",
+    "description": {
+      "en": "pos. at -X / +Y/ -Z — “to the left, in front & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p27": {
+    "name": "P27",
+    "description": {
+      "en": "pos. at -X / -Y/ +Z — “to the left, behind & above”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "p28": {
+    "name": "P28",
+    "description": {
+      "en": "pos. at -X / -Y /-Z — “to the left, behind & below”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pat": {
+    "name": "PAT",
+    "description": {
+      "en": "Common 2-Dimensional Decorative/Featural Patterns",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pcn": {
+    "name": "PCN",
+    "description": {
+      "en": "Degree of Care, Precision or Scrutiny",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "peb": {
+    "name": "PEB",
+    "description": {
+      "en": "Overall Presence/Participation Within an Environmental Niche or Biosphere",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pfl": {
+    "name": "PFL",
+    "description": {
+      "en": "Internal Positional Orientation of a (Quasi-)Flat Object",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pg1": {
+    "name": "PG1",
+    "description": {
+      "en": "Physical Features Based on Geography 1 for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pg2": {
+    "name": "PG2",
+    "description": {
+      "en": "Physical Features Based on Geography 2 for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "phs": {
+    "name": "PHS",
+    "description": {
+      "en": "Phase",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pia": {
+    "name": "PIA",
+    "description": {
+      "en": "Polyatomic Ions A",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pib": {
+    "name": "PIB",
+    "description": {
+      "en": "Polyatomic Ions B",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pic": {
+    "name": "PIC",
+    "description": {
+      "en": "Polyatomic Ions C",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pid": {
+    "name": "PID",
+    "description": {
+      "en": "Polyatomic Ions D",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pla": {
+    "name": "PLA",
+    "description": {
+      "en": "Place/Setting Where…",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "plc": {
+    "name": "PLC",
+    "description": {
+      "en": "Stage of Annual Plant Life-Cycle",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ple": {
+    "name": "PLE",
+    "description": {
+      "en": "Degree of Emotional/Mental (Dis-)Pleasure",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "plt": {
+    "name": "PLT",
+    "description": {
+      "en": "Pletive",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pmd": {
+    "name": "PMD",
+    "description": {
+      "en": "Post-Meridiem Times of Day",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pmu": {
+    "name": "PMU",
+    "description": {
+      "en": "Pressure Measurement Units",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "por": {
+    "name": "POR",
+    "description": {
+      "en": "Portion or Section",
+      "zh": "部分或分区"
+    },
+    "form": "-ft",
+    "degrees": {
+      "1": {
+        "en": "smallest possible portion/section/amount of a larger whole",
+        "zh": "较大整体的尽可能最小部分/分区/数量"
+      },
+      "2": {
+        "en": "extremely small portion/section/amount of a larger whole",
+        "zh": "较大整体的极小部分/分区/数量"
+      },
+      "3": {
+        "en": "small portion/section/amount of a larger whole",
+        "zh": "较大整体的小部分/分区/数量"
+      },
+      "4": {
+        "en": "somewhat small portion/section/amount of a larger whole",
+        "zh": "较大整体的有点小部分/分区/数量"
+      },
+      "5": {
+        "en": "a portion/section or amount of a larger whole",
+        "zh": "较大整体的部分/分区/数量"
+      },
+      "6": {
+        "en": "a significantly-sized portion/section/amount of a larger whole",
+        "zh": "较大整体的大小可观部分/分区/数量"
+      },
+      "7": {
+        "en": "half of X in terms of portion/amount or the size of a section",
+        "zh": "部分/分区/数量上约其的一半"
+      },
+      "8": {
+        "en": "a majority-sized portion/section/amount of a whole",
+        "zh": "整体的大部分/分区/数量"
+      },
+      "9": {
+        "en": "almost the entire portion/amount of a whole",
+        "zh": "整体的几乎整個部分/分区/数量"
+      }
+    }
+  },
+  "ppf": {
+    "name": "PPF",
+    "description": {
+      "en": "Degree of Practice-Based Proficiency",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "prb": {
+    "name": "PRB",
+    "description": {
+      "en": "Degree of Probability or Likelihood",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "prq": {
+    "name": "PRQ",
+    "description": {
+      "en": "Prerequisite",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "prt": {
+    "name": "PRT",
+    "description": {
+      "en": "Degree of Portability",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "prv": {
+    "name": "PRV",
+    "description": {
+      "en": "Degree of Prevention or Blockage",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "psa": {
+    "name": "PSA",
+    "description": {
+      "en": "Personal Association",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pss": {
+    "name": "PSS",
+    "description": {
+      "en": "Degree of Alienable Possession",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ptt": {
+    "name": "PTT",
+    "description": {
+      "en": "Non-Contiguous (i.e., Intermixed) Portion of the Whole",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ptw": {
+    "name": "PTW",
+    "description": {
+      "en": "Contiguous Portion of the Whole",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pty": {
+    "name": "PTY",
+    "description": {
+      "en": "Degree of Prototypicality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pua": {
+    "name": "PUA",
+    "description": {
+      "en": "Private Usage Or Association",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pwc": {
+    "name": "PWC",
+    "description": {
+      "en": "Part/Whole Componential Metaphors",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pwf": {
+    "name": "PWF",
+    "description": {
+      "en": "Part/Whole Functional Metaphors",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pxm": {
+    "name": "PXM",
+    "description": {
+      "en": "Degree of Proximity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pxr": {
+    "name": "PXR",
+    "description": {
+      "en": "Partially Exclusive “OR”",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "pze": {
+    "name": "PZE",
+    "description": {
+      "en": "Paleozoic Era",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "qua": {
+    "name": "QUA",
+    "description": {
+      "en": "Degree of Quality, Effectiveness or Adequacy",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rco": {
+    "name": "RCO",
+    "description": {
+      "en": "Recoil in place",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rdt": {
+    "name": "RDT",
+    "description": {
+      "en": "Redirection of X to Other Use(s)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rea": {
+    "name": "REA",
+    "description": {
+      "en": "Degree of Genuineness or Veracity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "res": {
+    "name": "RES",
+    "description": {
+      "en": "Resemblances to Other Species",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rlv": {
+    "name": "RLV",
+    "description": {
+      "en": "Degree of Relevancy",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rnc": {
+    "name": "RNC",
+    "description": {
+      "en": "Renunciation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "roc": {
+    "name": "ROC",
+    "description": {
+      "en": "Result / Outcome / Consequences",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rsk": {
+    "name": "RSK",
+    "description": {
+      "en": "Degree of Risk to a Party",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "rsn": {
+    "name": "RSN",
+    "description": {
+      "en": "Reason For an Emotional State or Motivation For an Action",
+      "zh": "情绪状态缘由或行动动机"
+    },
+    "form": "-cb",
+    "degrees": {
+      "1": {
+        "en": "for no reason",
+        "zh": "无缘无故"
+      },
+      "2": {
+        "en": "for foolish/naïve reason",
+        "zh": "出于愚蠢或天真"
+      },
+      "3": {
+        "en": "out of curiosity",
+        "zh": "出于好奇"
+      },
+      "4": {
+        "en": "in defense/for protection",
+        "zh": "为辩解、为自保"
+      },
+      "5": {
+        "en": "to provoke/elicit reaction",
+        "zh": "为挑衅、激起反应"
+      },
+      "6": {
+        "en": "to entice",
+        "zh": "为诱使"
+      },
+      "7": {
+        "en": "to show appreciation",
+        "zh": "以示感谢"
+      },
+      "8": {
+        "en": "for good/appropriate reason",
+        "zh": "出于正当理由"
+      },
+      "9": {
+        "en": "for virtuous, healthy/beneficial reasons",
+        "zh": "出于善意、有益的缘由"
+      }
+    },
+    "associated_root": true
+  },
+  "rti": {
+    "name": "RTI",
+    "description": {
+      "en": "Relative Timeline Indicator",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s01": {
+    "name": "S01",
+    "description": {
+      "en": "position between/amidst/among [in a quasi-planar context]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s02": {
+    "name": "S02",
+    "description": {
+      "en": "position between/among [in a linear unidimensional context]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s03": {
+    "name": "S03",
+    "description": {
+      "en": "indefinite position amidst/among [in a 3-D volume]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s04": {
+    "name": "S04",
+    "description": {
+      "en": "position/state intertwined/intermingled/intermixed in 2-D planar context [individual components separable/extractable]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s05": {
+    "name": "S05",
+    "description": {
+      "en": "position/state intertwined/intermingled/intermixed in 3-D volume [individual components separable/extractable]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s06": {
+    "name": "S06",
+    "description": {
+      "en": "position/state intertwined/intermingled/intermixed in 2-D planar context [components inseparable/permanently combined]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s07": {
+    "name": "S07",
+    "description": {
+      "en": "position/state intertwined/intermingled/intermixed in 3-D volume [individual components inseparable/permanently combined]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s08": {
+    "name": "S08",
+    "description": {
+      "en": "positionally-defined componential part",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s09": {
+    "name": "S09",
+    "description": {
+      "en": "linear uni-dimensional middle, center [as seen parallel to long axis of entity (or height-axis of a “tall” entity)]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s10": {
+    "name": "S10",
+    "description": {
+      "en": "linear uni-dimensional middle, center [as seen perpendicular to long axis of entity (or height-axis of a “tall” entity)]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s11": {
+    "name": "S11",
+    "description": {
+      "en": "planar 2-dimensional middle, center [running vertically and laterally parallel to long (or tall) side of entity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s12": {
+    "name": "S12",
+    "description": {
+      "en": "planar 2-dimensional middle, center [running vertically parallel but laterally perpendicular to long (or tall) side of entity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s13": {
+    "name": "S13",
+    "description": {
+      "en": "planar 2-dimensional middle, center [running vertically and laterally perpendicular to long (or tall) side of entity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s14": {
+    "name": "S14",
+    "description": {
+      "en": "center point of an entity, i.e., the zero-dimensional point most equidistant from all points on the periphery or surface of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s15": {
+    "name": "S15",
+    "description": {
+      "en": "side/flank of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s16": {
+    "name": "S16",
+    "description": {
+      "en": "front part of an entity [relative to its directional orientation or primary external interface]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s17": {
+    "name": "S17",
+    "description": {
+      "en": "rear/back part of an entity [relative to its directional orientation or primary external interface]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s18": {
+    "name": "S18",
+    "description": {
+      "en": "top/peak/summit of an entity [relative to its typical orientation under gravity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s19": {
+    "name": "S19",
+    "description": {
+      "en": "bottom/foundation of an entity [relative to its typical orientation under gravity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s20": {
+    "name": "S20",
+    "description": {
+      "en": "upper part/“half” of an entity [relative to its typical orientation under gravity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s21": {
+    "name": "S21",
+    "description": {
+      "en": "lower part/“half” of an entity [relative to its typical orientation under gravity]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s22": {
+    "name": "S22",
+    "description": {
+      "en": "interior/internal volume/“inside(s)”/“innards” of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s23": {
+    "name": "S23",
+    "description": {
+      "en": "interior surface or “wall” / internal surface or “wall” / the inside surface or “wall” of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s24": {
+    "name": "S24",
+    "description": {
+      "en": "exterior/external surface/“outside”/“skin” of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s25": {
+    "name": "S25",
+    "description": {
+      "en": "external point-like outward-facing vertex/“corner” of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s26": {
+    "name": "S26",
+    "description": {
+      "en": "external quasi-linear edge of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s27": {
+    "name": "S27",
+    "description": {
+      "en": "external quasi-linear joining of surfaces/“seam” of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s28": {
+    "name": "S28",
+    "description": {
+      "en": "external attachment point or fastening mechanism of an entity, i.e., handle, hook, latch, velcro patch, knob, peg, etc.",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s29": {
+    "name": "S29",
+    "description": {
+      "en": "internal point-like interior vertex/“corner” of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s30": {
+    "name": "S30",
+    "description": {
+      "en": "external linear outward-facing “corner” edge or “corner” space of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "s31": {
+    "name": "S31",
+    "description": {
+      "en": "internal linear interior “corner” edge or “corner” space of an entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sbs": {
+    "name": "SBS",
+    "description": {
+      "en": "Subset of Configurative Set",
+      "zh": "构型集合的子集"
+    },
+    "form": "-dř",
+    "degrees": {
+      "1": {
+        "en": "single specific member (random, i.e., any given member)",
+        "zh": "单一特定成员（随机，即任何给定的成员）"
+      },
+      "2": {
+        "en": "natural first level subset [e.g., “a cell among a network”, “a clique within a club”, “a row of an orchard”]",
+        "zh": "自然的一阶子集[例如：「网络中的一个单元」、「俱乐部中的一个小圈子」、「果园中的一行」]"
+      },
+      "3": {
+        "en": "natural 2nd level subset [e.g., “section of a network”, “subcommittee within a club”, “section of an orchard”]",
+        "zh": "自然的二阶子集[例如：「网络的一个部分」、「俱乐部中的一个小委员会」、「果园中的一个部分」]"
+      },
+      "4": {
+        "en": "complex natural system or pattern within a set [e.g., “the circulatory system”, “the heating system”]",
+        "zh": "集合中的复杂自然系统或模式[例如：「循环系统」、「供热系统」]"
+      },
+      "5": {
+        "en": "subset of set (unknown if natural or select sub-configuration)",
+        "zh": "集合的子集（不确定是自然或所选的子配置）"
+      },
+      "6": {
+        "en": "complex/circumstantial select pattern/arrangement within a set [e.g., “the parts/things of a house damaged by fire”]",
+        "zh": "集合中的复杂/情况特定的模式/排列[例如：「因火灾损坏的房屋的部分/东西」]"
+      },
+      "7": {
+        "en": "2nd level subset (externally determined) [e.g., “select section of trees of an orchard”]",
+        "zh": "二阶子集（外部确定）[例如：「果园中特定的树木部分」]"
+      },
+      "8": {
+        "en": "1st level subset (externally determined) [e.g., “select rocks from a pile”, “select trees of an orchard”]",
+        "zh": "一阶子集（外部确定）[例如：「从石堆中特定的一些岩石」、「果园中特定的一些树木」]"
+      },
+      "9": {
+        "en": "single select member (externally determined)",
+        "zh": "单一特定的成员（外部确定）"
+      }
+    }
+  },
+  "sbt": {
+    "name": "SBT",
+    "description": {
+      "en": "Degree of Subtlety/Nuance",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sca": {
+    "name": "SCA",
+    "description": {
+      "en": "Degree of Social Appropriateness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "scl": {
+    "name": "SCL",
+    "description": {
+      "en": "Standards for Comparison for Use with Levels",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "scs": {
+    "name": "SCS",
+    "description": {
+      "en": "Degree of Success versus Failure",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sdm": {
+    "name": "SDM",
+    "description": {
+      "en": "Miscellaneous In-Situ Motions of an Object",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sdp": {
+    "name": "SDP",
+    "description": {
+      "en": "Subset of Duplex Set",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sen": {
+    "name": "SEN",
+    "description": {
+      "en": "Degree of Sensibleness/Predictability",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sep": {
+    "name": "SEP",
+    "description": {
+      "en": "Spatio-Temporal Separability of a Configurative Set",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "seq": {
+    "name": "SEQ",
+    "description": {
+      "en": "Numerical Sequence",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sex": {
+    "name": "SEX",
+    "description": {
+      "en": "Biological Sex",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "shp": {
+    "name": "SHP",
+    "description": {
+      "en": "Shape or Form",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sia": {
+    "name": "SIA",
+    "description": {
+      "en": "Status of Inferred Arguments",
+      "zh": "推断论元状态"
+    },
+    "form": "-lč",
+    "degrees": {
+      "1": {
+        "en": "only explicitly stated arguments are implied, no unstated arguments should be inferred",
+        "zh": "只有明确陈述的论元被暗示；不应推断未明陈述的论元"
+      },
+      "2": {
+        "en": "only logically required arguments are implied or should be inferred [e.g., a STIMULUS for a state of external sensory input, a RECIPIENT for an act of transferring possession]; unstated arguments that are logically unnecessary but possible should not be inferred",
+        "zh": "只有逻辑上必需的论元被暗示或应推断（例如，外部感官输入状态需要语义角色刺激、转移所有权的行为需要语义角色领事者）；不应推断逻辑上不必要但可能存在的未明陈述的论元"
+      },
+      "3": {
+        "en": "logically required arguments should be inferred; logically unnecessary but possible arguments [e.g., INSTRUMENTAL, SITUATIVE, DEPENDENT, or Temporal] may be inferred",
+        "zh": "应推断逻辑上必需的论元；可以推断逻辑上不必要但可能存在的论元 [例如，工具格、处境格、依赖格或时间格]"
+      },
+      "4": {
+        "en": "logically unnecessary but possible arguments may be inferred, logically required arguments are ONLY those explicitly stated",
+        "zh": "可以推断逻辑上不必要但可能存在的论元；逻辑上必需的论元仅限于明确陈述的论元"
+      },
+      "5": {
+        "en": "OK to infer an affective STIMULUS only, no other unstated arguments implied",
+        "zh": "仅可以推断情感性语义角色刺激格；不暗示其他未明陈述的论元"
+      },
+      "6": {
+        "en": "OK to infer an ERG or EFF agent only, no other unstated arguments implied",
+        "zh": "仅可以推断 ERG 或 EFF 施事者；不暗示其他未明陈述的论元"
+      },
+      "7": {
+        "en": "OK to infer a temporal context/argument plus any logically required arguments",
+        "zh": "可以推断时间背景/论元以及任何逻辑上必需的论元"
+      },
+      "8": {
+        "en": "OK to infer an INSTRUMENTAL argument plus any logically required arguments",
+        "zh": "可以推断工具格论元以及任何逻辑上必需的论元"
+      },
+      "9": {
+        "en": "OK to infer a SITUATIVE or a DEPENDENT argument [i.e., a context describable via the SITUATIVE or DEPENDENT case or case-frame] plus any logically required arguments",
+        "zh": "可以推断处境格或依赖格论元 [即，可通过处境格或依赖格或格框描述的语境] 以及任何逻辑上必需的论元"
+      }
+    }
+  },
+  "sid": {
+    "name": "SID",
+    "description": {
+      "en": "Subjective Identity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sim": {
+    "name": "SIM",
+    "description": {
+      "en": "Degree Of Similarity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "siz": {
+    "name": "SIZ",
+    "description": {
+      "en": "Degree of Size",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "smn": {
+    "name": "SMN",
+    "description": {
+      "en": "Semantic Network",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "smo": {
+    "name": "SMO",
+    "description": {
+      "en": "Secondary Mathematical Operations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "snc": {
+    "name": "SNC",
+    "description": {
+      "en": "Sanction",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "snw": {
+    "name": "SNW",
+    "description": {
+      "en": "Secondary Sine Wave-like Motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "snx": {
+    "name": "SNX",
+    "description": {
+      "en": "Sensory Experience or Reaction",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "soc": {
+    "name": "SOC",
+    "description": {
+      "en": "Type of Social Instrumentality",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sph": {
+    "name": "SPH",
+    "description": {
+      "en": "Degree of Sophistication",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "spm": {
+    "name": "SPM",
+    "description": {
+      "en": "Simultaneous Thrusting/Pushing Motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "spn": {
+    "name": "SPN",
+    "description": {
+      "en": "Simultaneous Spinning Motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "spp": {
+    "name": "SPP",
+    "description": {
+      "en": "Structural Plant Parts",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "spr": {
+    "name": "SPR",
+    "description": {
+      "en": "Spin/Rotation of an Object",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sps": {
+    "name": "SPS",
+    "description": {
+      "en": "Superset",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "spt": {
+    "name": "SPT",
+    "description": {
+      "en": "Specified Points in Calendrical Time",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sqc": {
+    "name": "SQC",
+    "description": {
+      "en": "Sequence of Cause and Effect",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sro": {
+    "name": "SRO",
+    "description": {
+      "en": "Subjective Role",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ssm": {
+    "name": "SSM",
+    "description": {
+      "en": "Simultaneous Shaking Motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "st2": {
+    "name": "ST2",
+    "description": {
+      "en": "Short-Term Time References 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "stg": {
+    "name": "STG",
+    "description": {
+      "en": "Stage, Step or Phase of a Process",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "str": {
+    "name": "STR",
+    "description": {
+      "en": "Degree of Physical Strength Possible or Used",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sts": {
+    "name": "STS",
+    "description": {
+      "en": "Spatio-Temporal Specification",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "stt": {
+    "name": "STT",
+    "description": {
+      "en": "Short-Term Time References",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sty": {
+    "name": "STY",
+    "description": {
+      "en": "Stylistic thru Time",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sud": {
+    "name": "SUD",
+    "description": {
+      "en": "Degree of Suddenness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "suf": {
+    "name": "SUF",
+    "description": {
+      "en": "Degree Of Sufficiency of Amount /Impact",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "svs": {
+    "name": "SVS",
+    "description": {
+      "en": "Spatial/Areal/Volumetric Scale",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "swm": {
+    "name": "SWM",
+    "description": {
+      "en": "Simultaneous Withdrawal/Pulling Motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "swr": {
+    "name": "SWR",
+    "description": {
+      "en": "Switch Reference & Obviative Specification",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sym": {
+    "name": "SYM",
+    "description": {
+      "en": "Symbiotic Relationship",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "sys": {
+    "name": "SYS",
+    "description": {
+      "en": "Networks & Systems",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tal": {
+    "name": "TAL",
+    "description": {
+      "en": "Degree of Innate Talent for...",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tct": {
+    "name": "TCT",
+    "description": {
+      "en": "Tactile Associations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "td1": {
+    "name": "TD1",
+    "description": {
+      "en": "Temporary Duration 1",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "td2": {
+    "name": "TD2",
+    "description": {
+      "en": "Temporary Duration 2",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tdm": {
+    "name": "TDM",
+    "description": {
+      "en": "Tool/Device/Means",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tdp": {
+    "name": "TDP",
+    "description": {
+      "en": "Three-Dimensional Polyhedral Forms",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tem": {
+    "name": "TEM",
+    "description": {
+      "en": "Temperature",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tfi": {
+    "name": "TFI",
+    "description": {
+      "en": "Back & forth; to & fro in place",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tgo": {
+    "name": "TGO",
+    "description": {
+      "en": "Trigonometric Operations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tig": {
+    "name": "TIG",
+    "description": {
+      "en": "Degree of Tightness or Flexibility",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tms": {
+    "name": "TMS",
+    "description": {
+      "en": "Temperature Measurement System",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tpf": {
+    "name": "TPF",
+    "description": {
+      "en": "Topic, Frame and Focus",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tpi": {
+    "name": "TPI",
+    "description": {
+      "en": "Impact or Duration Over Time",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tpm": {
+    "name": "TPM",
+    "description": {
+      "en": "Temporal Measurement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tpp": {
+    "name": "TPP",
+    "description": {
+      "en": "Temporal Position Relative to Present",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tpr": {
+    "name": "TPR",
+    "description": {
+      "en": "Temporal Placement/Reaction/Viewpoint",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "trf": {
+    "name": "TRF",
+    "description": {
+      "en": "Transformation for Use",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "trs": {
+    "name": "TRS",
+    "description": {
+      "en": "Degree of Trustworthiness/Reliability",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "tvp": {
+    "name": "TVP",
+    "description": {
+      "en": "Trivalent Polarity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "txn": {
+    "name": "TXN",
+    "description": {
+      "en": "Taxonomic Classification Hierarchy",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "typ": {
+    "name": "TYP",
+    "description": {
+      "en": "Degree of Typicalness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ude": {
+    "name": "UDE",
+    "description": {
+      "en": "Undesirable Entailments",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "uhn": {
+    "name": "UHN",
+    "description": {
+      "en": "Uncountably High Number",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "unq": {
+    "name": "UNQ",
+    "description": {
+      "en": "Degree of Specialness or Uniqueness",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "usm": {
+    "name": "USM",
+    "description": {
+      "en": "Ultra-Short Temporal Measurement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ust": {
+    "name": "UST",
+    "description": {
+      "en": "Ultra-Short-Term Temporal Scale",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "ute": {
+    "name": "UTE",
+    "description": {
+      "en": "Utilitative or Enabling Resource",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "val": {
+    "name": "VAL",
+    "description": {
+      "en": "Valence",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vam": {
+    "name": "VAM",
+    "description": {
+      "en": "Velocity and Acceleration Measurement",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vel": {
+    "name": "VEL",
+    "description": {
+      "en": "Degree of Velocity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vis": {
+    "name": "VIS",
+    "description": {
+      "en": "Visual Associations",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vma": {
+    "name": "VMA",
+    "description": {
+      "en": "Volumetric Measurement A",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vmb": {
+    "name": "VMB",
+    "description": {
+      "en": "Volumetric Measurement B",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vmc": {
+    "name": "VMC",
+    "description": {
+      "en": "Volumetric Measurement C",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vpf": {
+    "name": "VPF",
+    "description": {
+      "en": "Variance From Prototypical 3-D Form",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vrf": {
+    "name": "VRF",
+    "description": {
+      "en": "Verifiability of Info & Trustworthiness of its Source",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vsr": {
+    "name": "VSR",
+    "description": {
+      "en": "Visible Spectral Regions",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vts": {
+    "name": "VTS",
+    "description": {
+      "en": "Variability of Shift/Change/Transition",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "vwp": {
+    "name": "VWP",
+    "description": {
+      "en": "From Viewpoint/Perspective of",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "wak": {
+    "name": "WAK",
+    "description": {
+      "en": "Spread/wake/trail/area/expanse created by passage of entity",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "wbn": {
+    "name": "WBN",
+    "description": {
+      "en": "Water-based Environmental Niche for Species or Sub-Species Differentiation",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "x10": {
+    "name": "X10",
+    "description": {
+      "en": "[ten]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "x11": {
+    "name": "X11",
+    "description": {
+      "en": "[eleven] (used in the context of a number-base higher than ten)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "x12": {
+    "name": "X12",
+    "description": {
+      "en": "[twelve] (used in the context of a number-base higher than ten)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "x13": {
+    "name": "X13",
+    "description": {
+      "en": "[thirteen] (used in the context of a number-base higher than ten)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "x14": {
+    "name": "X14",
+    "description": {
+      "en": "[fourteen] (used in the context of a number-base higher than ten)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "x15": {
+    "name": "X15",
+    "description": {
+      "en": "[fifteen] (used in the context of a number-base higher than ten)",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xcl": {
+    "name": "XCL",
+    "description": {
+      "en": "External Standard for Comparison for Use with Levels",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xoh": {
+    "name": "XOH",
+    "description": {
+      "en": "[one hundred]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xor": {
+    "name": "XOR",
+    "description": {
+      "en": "Exclusive “Or” and Contrastive Adverbials",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xpt": {
+    "name": "XPT",
+    "description": {
+      "en": "Expectation of Outcome",
+      "zh": "结果期望"
+    },
+    "form": "-řš",
+    "degrees": {
+      "1": {
+        "en": "shockingly unexpected; without precedent or rumour",
+        "zh": "出乎意料得惊人；没有先例或谣言"
+      },
+      "2": {
+        "en": "surprise X / unexpected X; completely by surprise / completely unexpected(ly)",
+        "zh": "完全出乎意料"
+      },
+      "3": {
+        "en": "manage to X despite inadequacy of preparation or effort; harder than thought to be due to poor planning and / or execution",
+        "zh": "尽管准备或努力不足，但还是设法做到了 X；由于规划或执行不力，比所想的要难"
+      },
+      "4": {
+        "en": "manage to X despite underestimating hindrances or obstacles; harder than initially thought to be",
+        "zh": "尽管低估了障碍，但还是设法做到 X；比最初想象的要难"
+      },
+      "5": {
+        "en": "managed to X despite hindrance(s) or obstacles; hard-won",
+        "zh": "尽管有障碍，还是设法做到了 X；来之不易"
+      },
+      "6": {
+        "en": "manage to X due to hindrances or obstacles being overestimated; easier than thought to be",
+        "zh": "高估障碍而设法做到 X；比所想的要容易"
+      },
+      "7": {
+        "en": "manage to X due to excellent preparation / planning / execution",
+        "zh": "准备/规划/执行得出色而设法做到 X"
+      },
+      "8": {
+        "en": "completely as expected / totally as anticipated / as predicted",
+        "zh": "完全符合预期"
+      },
+      "9": {
+        "en": "pat; outcome pre-ordained or predetermined",
+        "zh": "结果预定"
+      }
+    }
+  },
+  "xtm": {
+    "name": "XTM",
+    "description": {
+      "en": "[100⁴]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xtq": {
+    "name": "XTQ",
+    "description": {
+      "en": "[100⁸]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xtt": {
+    "name": "XTT",
+    "description": {
+      "en": "[ten thousand]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx1": {
+    "name": "XX1",
+    "description": {
+      "en": "[one]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx2": {
+    "name": "XX2",
+    "description": {
+      "en": "[two]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx3": {
+    "name": "XX3",
+    "description": {
+      "en": "[three]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx4": {
+    "name": "XX4",
+    "description": {
+      "en": "[four]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx5": {
+    "name": "XX5",
+    "description": {
+      "en": "[five]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx6": {
+    "name": "XX6",
+    "description": {
+      "en": "[six]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx7": {
+    "name": "XX7",
+    "description": {
+      "en": "[seven]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx8": {
+    "name": "XX8",
+    "description": {
+      "en": "[eight]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xx9": {
+    "name": "XX9",
+    "description": {
+      "en": "[nine]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "xxz": {
+    "name": "XXZ",
+    "description": {
+      "en": "[zero]",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  },
+  "zzg": {
+    "name": "ZZG",
+    "description": {
+      "en": "Secondary Zigzag Motion",
+      "zh": ""
+    },
+    "form": "",
+    "degrees": {}
+  }
+}

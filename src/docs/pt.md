@@ -4,7 +4,7 @@ title: 语音组合法
 
 <!-- v. 1.0 -->
 
-在以下讨论中，「<tooltip label="consonant-form">辅音形式</tooltip>」一词指的是单个辅音或任意连续的 2-6 个辅音的组合。而「<tooltip label="vowel-form">元音形式</tooltip>」一词指的是单个元音、二合元音或双音节元音组合（例如 -eo-）。术语「<tooltip label="liquid">流音</tooltip>」指的是辅音 -l- 和 -r-，而「<tooltip label="semi-consonant">半辅音</tooltip>」指的是 -w- 和 -y-。术语「<tooltip label="nasal">鼻音</tooltip>」指的是 -m-、-n- 和 -ň-，而「<tooltip label="sibilant">有咝音</tooltip>指的是 -s-、-z-、-š-、-ž-、-c-、-ż-、-č-、-j- 和 -ç-。术语「<tooltip label="affricate">塞擦音</tooltip>或「<tooltip label="sibilant affricate">有咝塞擦音</tooltip>指的是 -c-、-ż-、-č- 和 -j-，而术语「<tooltip label="sibilant fricative">有咝擦音</tooltip>指的是 -s-、-z-、-š- 和 -ž-。术语「<tooltip label="non-back fricative">非后部擦音</tooltip>指的是除了 -x- 和 -h- 之外的任何擦音。术语「<tooltip label="homologous (consonants)">同位辅音</tooltip>表示两个辅音具有相同的调音位置（例如<tooltip label="apico-dental">舌尖-齿音</tooltip>、<tooltip label="lamino-velar">舌叶-软腭音</tooltip>等）。以星号开头的形式表示该形式是受禁止或不可接受的。读者还应该注意，这些规则与 Ithkuil 并不完全相同（某些组合更受到严格限制，而其他组合则更获得准许）。
+在以下讨论中，「<Orig label="consonant-form">辅音形式</Orig>」一词指的是单个辅音或任意连续的 2-6 个辅音的组合。而「<Orig label="vowel-form">元音形式</Orig>」一词指的是单个元音、二合元音或双音节元音组合（例如 -eo-）。术语「<Orig label="liquid">流音</Orig>」指的是辅音 -l- 和 -r-，而「<Orig label="semi-consonant">半辅音</Orig>」指的是 -w- 和 -y-。术语「<Orig label="nasal">鼻音</Orig>」指的是 -m-、-n- 和 -ň-，而「<Orig label="sibilant">有咝音</Orig>指的是 -s-、-z-、-š-、-ž-、-c-、-ż-、-č-、-j- 和 -ç-。术语「<Orig label="affricate">塞擦音</Orig>或「<Orig label="sibilant affricate">有咝塞擦音</Orig>指的是 -c-、-ż-、-č- 和 -j-，而术语「<Orig label="sibilant fricative">有咝擦音</Orig>指的是 -s-、-z-、-š- 和 -ž-。术语「<Orig label="non-back fricative">非后部擦音</Orig>指的是除了 -x- 和 -h- 之外的任何擦音。术语「<Orig label="homologous (consonants)">同位辅音</Orig>表示两个辅音具有相同的调音位置（例如<Orig label="apico-dental">舌尖-齿音</Orig>、<Orig label="lamino-velar">舌叶-软腭音</Orig>等）。以星号开头的形式表示该形式是受禁止或不可接受的。读者还应该注意，这些规则与 Ithkuil 并不完全相同（某些组合更受到严格限制，而其他组合则更获得准许）。
 
 ## 1. 语音组合的通用约束条件 {#Sec1}
 
@@ -225,7 +225,7 @@ title: 语音组合法
 
 外部音渡规则：当一个以辅音形式结尾的词（即，无论是单个辅音还是多个辅音组合）在同一呼吸群中，紧接着一个以辅音形式开头的词时，通常需要在第一个词的末尾或第二个词的开头添加一个元音，以避免混淆词尾和/或词首辅音属于哪个词。这通过填充适当的词首和/或词尾元音性列位（例如，列位 II，列位 IX）来实现。
 
-注意：至于言域小词，由于外部音渡规则不适用于外来语/词，所以在发出名称/词语后，在 <abbr>CAR</abbr> 小词 hü 或 <abbr>SPF</abbr> 尾小词 hiu 之前插入一个停顿，或者用低平调读专有名词/短语中最后一个词（从重读音节开始）。
+注意：至于言域小词，由于外部音渡规则不适用于外来语/词，所以在发出名称/词语后，在 <Term code="car" /> 小词 hü 或 <Term code="spf" /> 尾小词 hiu 之前插入一个停顿，或者用低平调读专有名词/短语中最后一个词（从重读音节开始）。
 
 :::
 
@@ -1967,4 +1967,4 @@ title: 语音组合法
 
 ## 原文参考
 
-<PDF url="../assets/new_ithkuil_phonotaxis.pdf" />
+<PDFViewer src="/assets/new_ithkuil_phonotaxis.pdf" />

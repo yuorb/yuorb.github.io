@@ -15,7 +15,7 @@ export const enSidebar = sidebar({
       ],
     },
   ],
-  "/turorial": [
+  "/tutorial": [
     {
       text: "Tutorials",
       link: "",

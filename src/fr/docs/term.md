@@ -133,10 +133,10 @@ title: Glossaire
   * Adjoints modulaires : Modular Adjuncts
   * Adjoints de Registre : Register Adjuncts
   * Adjoints Supplétifs : Suppletive Adjuncts
-    * Adjoint Porteur <abbr>CAR</abbr> Carrier Adjunct
-    * Adjoint Quotatif <abbr>QUO</abbr> Quotative Adjunct
-    * Adjoint Nominatif <abbr>NAM</abbr> Naming Adjunct
-    * Adjoint Syntagmatique <abbr>PHR</abbr> Phrasal Adjunct
+    * Adjoint Porteur <Term code="car" /> Carrier Adjunct
+    * Adjoint Quotatif <Term code="quo" /> Quotative Adjunct
+    * Adjoint Nominatif <Term code="nam" /> Naming Adjunct
+    * Adjoint Syntagmatique <Term code="phr" /> Phrasal Adjunct
   * Adjoints de Biais : Bias Adjuncts
   * Adjoints d’Analyse : Parsing Adjuncts
 
@@ -145,382 +145,382 @@ title: Glossaire
   * Référentiel à Référent Dual : Dual-Referent Referential
   * Référentiel Combiné avec Empilage de Cas : Combination Referential with Case-Stacking
   * Catégorie de Référence
-    * Référentiel à Locuteur Monadique <abbr>1m</abbr> Monadic Speaker Referential
-    * Référentiel à Destinataire Monadique <abbr>2m</abbr> Monadic Addressee Referential
-    * Référentiel à Destinataire Polyadique <abbr>2p</abbr> Polyadic Addressee Referential
-    * ... à Troisième Personne Animée Monadique <abbr>ma</abbr> Monadic Animate 3rd Party Referential
-    * ... à Troisième Personne Animée Polyadique <abbr>pa</abbr> Polyadic Animate 3rd Party Referential
-    * ... à Troisième Personne Inanimée Monadique <abbr>mi</abbr> Monadic Inanimate 3rd Party Referential
-    * ... à Troisième Personne Inanimée Polyadique <abbr>pi</abbr> Polyadic Inanimate 3rd Party Referential
-    * ... à Troisième Personne Mixte, animée ou inanimée <abbr>Mx</abbr> Mixed Animate/ Inanimate 3rd Party Referential
-    * Référentiel à [personne] Reduplicative <abbr>Rdp</abbr> Reduplicative Referential
-    * Référentiel à [personne] Obviative <abbr>Obv</abbr> Obviative Referential
-    * Référentiel à [personne] Provisoire <abbr>PVS</abbr> Provisional Referential
+    * Référentiel à Locuteur Monadique <Term code="1m" /> Monadic Speaker Referential
+    * Référentiel à Destinataire Monadique <Term code="2m" /> Monadic Addressee Referential
+    * Référentiel à Destinataire Polyadique <Term code="2p" /> Polyadic Addressee Referential
+    * ... à Troisième Personne Animée Monadique <Term code="ma" /> Monadic Animate 3rd Party Referential
+    * ... à Troisième Personne Animée Polyadique <Term code="pa" /> Polyadic Animate 3rd Party Referential
+    * ... à Troisième Personne Inanimée Monadique <Term code="mi" /> Monadic Inanimate 3rd Party Referential
+    * ... à Troisième Personne Inanimée Polyadique <Term code="pi" /> Polyadic Inanimate 3rd Party Referential
+    * ... à Troisième Personne Mixte, animée ou inanimée <Term code="Mx" /> Mixed Animate/ Inanimate 3rd Party Referential
+    * Référentiel à [personne] Reduplicative <Term code="Rdp" /> Reduplicative Referential
+    * Référentiel à [personne] Obviative <Term code="Obv" /> Obviative Referential
+    * Référentiel à [personne] Provisoire <Term code="pvs" /> Provisional Referential
 
 @tab:active Catégories grammaticales
 
 Spécifications : Specifications
 
-* Spécification Basique <abbr>BSC</abbr> Basic Specification
-* Spécification Contentale <abbr>CTE</abbr> Contential Specification
-* Spécification Constitutive <abbr>CSV</abbr> Constitutive Specification
-* Spécification Objective <abbr>OBJ</abbr> Objective Specification
+* Spécification Basique <Term code="bsc" /> Basic Specification
+* Spécification Contentale <Term code="cte" /> Contential Specification
+* Spécification Constitutive <Term code="csv" /> Constitutive Specification
+* Spécification Objective <Term code="obj" /> Objective Specification
 
 Fonctions : Functions
 
-* Fonction Statique <abbr>STA</abbr> Static/Stative Function
-* Fonction Dynamique <abbr>DYN</abbr> Dynamic Function
+* Fonction Statique <Term code="sta" /> Static/Stative Function
+* Fonction Dynamique <Term code="dyn" /> Dynamic Function
 
 Versions : Versions
 
-* Version Procédurale <abbr>PRC</abbr> Processual Version
-* Version Complétive <abbr>CPT</abbr> Completive Version
+* Version Procédurale <Term code="prc" /> Processual Version
+* Version Complétive <Term code="cpt" /> Completive Version
 
 Configurations : Configurations
 
 * Plexités : Plexities
-  * à [ensemble] Uniplex <abbr>U-</abbr> Uniplex
-  * à [ensemble] Duplex <abbr>D-</abbr> Duplex
-  * à [ensemble] Multiplex <abbr>M-</abbr> Multiplex
+  * à [ensemble] Uniplex <Term code="U-" /> Uniplex
+  * à [ensemble] Duplex <Term code="D-" /> Duplex
+  * à [ensemble] Multiplex <Term code="M-" /> Multiplex
 * Similarités : Similarities
-  * à [membres] Similaires <abbr>-S-</abbr> Similar
-  * à [membres] Différents <abbr>-D-</abbr> Different/Dissimilar
-  * à [membres] Flous <abbr>-F-</abbr> Fuzzy
+  * à [membres] Similaires <Term code="-S-" /> Similar
+  * à [membres] Différents <Term code="-D-" /> Different/Dissimilar
+  * à [membres] Flous <Term code="-F-" /> Fuzzy
 * Séparabilités : Separabilities
-  * à [membres] Séparés <abbr>-S</abbr> Separate
-  * à [membres] Connectés <abbr>-C</abbr> Connected
-  * à [membres] Fusionnées <abbr>-F</abbr> Fused
+  * à [membres] Séparés <Term code="-S" /> Separate
+  * à [membres] Connectés <Term code="-C" /> Connected
+  * à [membres] Fusionnées <Term code="-F" /> Fused
 
 Les trois sous-catégories sont regroupées dans les catégories suivantes :
 
-* Configuration à Uniplex <abbr>UPX</abbr> Uniplex Configuration
-* Configuration à Similaires et Séparés dans Multiplex <abbr>MSS</abbr> Multiplex-Similar-Separate Configuration
-* ... à Similaires et Connectés dans Multiplex <abbr>MSC</abbr> Multiplex-Similar-Connected Configuration
-* ... à Similaires et Fusionnées dans Multiplex <abbr>MSF</abbr> Multiplex-Similar-Fused
-* ... à Différents et Séparés dans Multiplex <abbr>MDS</abbr> Multiplex-Dissimilar-Separate Configuration
-* ... à Différents et Connectés dans Multiplex <abbr>MDC</abbr> Multiplex-Dissimilar-Connected Configuration
-* ... à Différents et Fusionnées dans Multiplex <abbr>MDF</abbr> Multiplex-Dissimilar-Fused Configuration
-* ... à Flous et Séparés dans Multiplex <abbr>MFS</abbr> Multiplex-Fuzzy-Separate Configuration
-* ... à Flous et Connectés dans Multiplex <abbr>MFC</abbr> Multiplex-Fuzzy-Connected Configuration
-* ... à Flous et Fusionnées dans Multiplex <abbr>MFF</abbr> Multiplex-Fuzzy-Fused Configuration
-* ... à Duplex <abbr>DPX</abbr> Duplex Configuration
-* ... à Similaires et Séparés dans Multiplex <abbr>DSS</abbr> Duplex-Similar-Separate Configuration
-* ... à Similaires et Connectés dans Multiplex <abbr>DSC</abbr> Duplex-Similar-Connected Configuration
-* ... à Similaires et Fusionnées dans Multiplex <abbr>DSF</abbr> Duplex-Similar-Fused Configuration
-* ... à Différents et Séparés dans Multiplex <abbr>DDS</abbr> Duplex-Dissimilar-Separate Configuration
-* ... à Différents et Connectés dans Multiplex <abbr>DDC</abbr> Duplex-Dissimilar-Connected Configuration
-* ... à Différents et Fusionnées dans Multiplex <abbr>DDF</abbr> Duplex-Dissimilar-Fused Configuration
-* ... à Flous et Séparés dans Multiplex <abbr>DFS</abbr> Duplex-Fuzzy-Separate Configuration
-* ... à Flous et Connectés dans Multiplex <abbr>DFC</abbr> Duplex-Fuzzy-Connected Configuration
-* ... à Flous et Fusionnées dans Multiplex <abbr>DFF</abbr> Duplex-Fuzzy-Fused Configuration
+* Configuration à Uniplex <Term code="upx" /> Uniplex Configuration
+* Configuration à Similaires et Séparés dans Multiplex <Term code="mss" /> Multiplex-Similar-Separate Configuration
+* ... à Similaires et Connectés dans Multiplex <Term code="msc" /> Multiplex-Similar-Connected Configuration
+* ... à Similaires et Fusionnées dans Multiplex <Term code="msf" /> Multiplex-Similar-Fused
+* ... à Différents et Séparés dans Multiplex <Term code="mds" /> Multiplex-Dissimilar-Separate Configuration
+* ... à Différents et Connectés dans Multiplex <Term code="mdc" /> Multiplex-Dissimilar-Connected Configuration
+* ... à Différents et Fusionnées dans Multiplex <Term code="mdf" /> Multiplex-Dissimilar-Fused Configuration
+* ... à Flous et Séparés dans Multiplex <Term code="mfs" /> Multiplex-Fuzzy-Separate Configuration
+* ... à Flous et Connectés dans Multiplex <Term code="mfc" /> Multiplex-Fuzzy-Connected Configuration
+* ... à Flous et Fusionnées dans Multiplex <Term code="mff" /> Multiplex-Fuzzy-Fused Configuration
+* ... à Duplex <Term code="dpx" /> Duplex Configuration
+* ... à Similaires et Séparés dans Multiplex <Term code="dss" /> Duplex-Similar-Separate Configuration
+* ... à Similaires et Connectés dans Multiplex <Term code="dsc" /> Duplex-Similar-Connected Configuration
+* ... à Similaires et Fusionnées dans Multiplex <Term code="dsf" /> Duplex-Similar-Fused Configuration
+* ... à Différents et Séparés dans Multiplex <Term code="dds" /> Duplex-Dissimilar-Separate Configuration
+* ... à Différents et Connectés dans Multiplex <Term code="ddc" /> Duplex-Dissimilar-Connected Configuration
+* ... à Différents et Fusionnées dans Multiplex <Term code="ddf" /> Duplex-Dissimilar-Fused Configuration
+* ... à Flous et Séparés dans Multiplex <Term code="dfs" /> Duplex-Fuzzy-Separate Configuration
+* ... à Flous et Connectés dans Multiplex <Term code="dfc" /> Duplex-Fuzzy-Connected Configuration
+* ... à Flous et Fusionnées dans Multiplex <Term code="dff" /> Duplex-Fuzzy-Fused Configuration
 
 Affiliations : Affiliations
 
-* Affiliation Consolidative <abbr>CSL</abbr> Consolidative Affiliation
-* Affiliation Associative <abbr>ASO</abbr> Associative Affiliation
-* Affiliation Coalescente <abbr>COA</abbr> Coalescent Affiliation
-* Affiliation Variative <abbr>VAR</abbr> Variative Affiliation
+* Affiliation Consolidative <Term code="csl" /> Consolidative Affiliation
+* Affiliation Associative <Term code="aso" /> Associative Affiliation
+* Affiliation Coalescente <Term code="coa" /> Coalescent Affiliation
+* Affiliation Variative <Term code="var" /> Variative Affiliation
 
 Extensions : Extensions
 
-* Extension Délimitative <abbr>DEL</abbr> Delimitive Extension
-* Extension Proximale <abbr>PRX</abbr> Proximal Extension
-* Extension Inceptive <abbr>ICP</abbr> Inceptive Extension
-* Extension Atténuative <abbr>ATV</abbr> Attenuative Extension
-* Extension Graduative <abbr>GRA</abbr> Graduative Extension
-* Extension Déplétive <abbr>DPL</abbr> Depletive Extension
+* Extension Délimitative <Term code="del" /> Delimitive Extension
+* Extension Proximale <Term code="prx" /> Proximal Extension
+* Extension Inceptive <Term code="icp" /> Inceptive Extension
+* Extension Atténuative <Term code="atv" /> Attenuative Extension
+* Extension Graduative <Term code="gra" /> Graduative Extension
+* Extension Déplétive <Term code="dpl" /> Depletive Extension
 
 Perspectives : Perspectives
 
-* Perspective Monadique <abbr>M</abbr> Monadic Perspective
-* Perspective Agglomérative <abbr>G</abbr> Agglomerative Perspective
-* Perspective Nomique <abbr>N</abbr> Nomic Perspective
-* Perspective Abstraite <abbr>A</abbr> Abstract Perspective
+* Perspective Monadique <Term code="m" /> Monadic Perspective
+* Perspective Agglomérative <Term code="g" /> Agglomerative Perspective
+* Perspective Nomique <Term code="n" /> Nomic Perspective
+* Perspective Abstraite <Term code="a" /> Abstract Perspective
 
 Essences : Essences
 
-* Essence Normale <abbr>NRM</abbr> Normal Essence
-* Essence Représentative <abbr>RPV</abbr> Representative Essence
+* Essence Normale <Term code="nrm" /> Normal Essence
+* Essence Représentative <Term code="rpv" /> Representative Essence
 
 Aspects : Aspects
 
-* Aspect Rétrospectif <abbr>RTR</abbr> Retrospective Aspect
-* Aspect Prospectif <abbr>PRS</abbr> Prospective Aspect
-* Aspect Habituel <abbr>HAB</abbr> Habitual Aspect
-* Aspect Progressif <abbr>PRG</abbr> Progressive Aspect
-* Aspect Imminent <abbr>IMM</abbr> Imminent Aspect
-* Aspect Précessif <abbr>PCS</abbr> Precessive Aspect
-* Aspect Régulatif <abbr>REG</abbr> Regulative Aspect
-* Aspect Sommatif <abbr>SMM</abbr> Summative Aspect
-* Aspect Anticipatoire <abbr>ATP</abbr> Anticipatory Aspect
-* Aspect Résomptif <abbr>RSM</abbr> Resumptive Aspect
-* Aspect Cessatif <abbr>CSS</abbr> Cessative Aspect
-* Aspect Pausal <abbr>PAU</abbr> Pausal Aspect
-* Aspect Régressif <abbr>RGR</abbr> Regressive Aspect
-* Aspect Préclusif <abbr>PCL</abbr> Preclusive Aspect
-* Aspect Continu <abbr>CNT</abbr> Continuative Aspect
-* Aspect Incessatif <abbr>ICS</abbr> Incessative Aspect
-* Aspect Expérimental <abbr>EXP</abbr> Experiential Aspect
-* Aspect Interruptif <abbr>IRP</abbr> Interruptive Aspect
-* Aspect Préemptif <abbr>PMP</abbr> Preemptive Aspect
-* Aspect Climatique <abbr>CLM</abbr> Climactic Aspect
-* Aspect Dilatoire <abbr>DLT</abbr> Dilatory Aspect
-* Aspect Temporaire <abbr>TMP</abbr> Temporary Aspect
-* Aspect Dépenditif <abbr>XPD</abbr> Expenditive Aspect
-* Aspect Limitatif <abbr>LIM</abbr> Limitative Aspect
-* Aspect Expéditif <abbr>EPD</abbr> Expeditive Aspect
-* Aspect Protractif <abbr>PTC</abbr> Protractive Aspect
-* Aspect Préparatoire <abbr>PPR</abbr> Preparatory Aspect
-* Aspect Disclusif <abbr>DCL</abbr> Disclusive Aspect
-* Aspect Conclusif <abbr>CCL</abbr> Conclusive Aspect
-* Aspect Culminatif <abbr>CUL</abbr> Culminative Aspect
-* Aspect Intermédiatif <abbr>IMD</abbr> Intermediative Aspect
-* Aspect Tardatif <abbr>TRD</abbr> Tardative Aspect
-* Aspect Transitionnel <abbr>TNS</abbr> Transitional Aspect
-* Aspect Intercommutatif <abbr>ITC</abbr> Intercommutative Aspect
-* Aspect Motif <abbr>MTV</abbr> Motive Aspect
-* Aspect Séquentiel <abbr>SQN</abbr> Sequential Aspect
+* Aspect Rétrospectif <Term code="rtr" /> Retrospective Aspect
+* Aspect Prospectif <Term code="prs" /> Prospective Aspect
+* Aspect Habituel <Term code="hab" /> Habitual Aspect
+* Aspect Progressif <Term code="prg" /> Progressive Aspect
+* Aspect Imminent <Term code="imm" /> Imminent Aspect
+* Aspect Précessif <Term code="pcs" /> Precessive Aspect
+* Aspect Régulatif <Term code="reg" /> Regulative Aspect
+* Aspect Sommatif <Term code="smm" /> Summative Aspect
+* Aspect Anticipatoire <Term code="atp" /> Anticipatory Aspect
+* Aspect Résomptif <Term code="rsm" /> Resumptive Aspect
+* Aspect Cessatif <Term code="css" /> Cessative Aspect
+* Aspect Pausal <Term code="pau" /> Pausal Aspect
+* Aspect Régressif <Term code="rgr" /> Regressive Aspect
+* Aspect Préclusif <Term code="pcl" /> Preclusive Aspect
+* Aspect Continu <Term code="cnt" /> Continuative Aspect
+* Aspect Incessatif <Term code="ics" /> Incessative Aspect
+* Aspect Expérimental <Term code="exp" /> Experiential Aspect
+* Aspect Interruptif <Term code="irp" /> Interruptive Aspect
+* Aspect Préemptif <Term code="pmp" /> Preemptive Aspect
+* Aspect Climatique <Term code="clm" /> Climactic Aspect
+* Aspect Dilatoire <Term code="dlt" /> Dilatory Aspect
+* Aspect Temporaire <Term code="tmp" /> Temporary Aspect
+* Aspect Dépenditif <Term code="xpd" /> Expenditive Aspect
+* Aspect Limitatif <Term code="lim" /> Limitative Aspect
+* Aspect Expéditif <Term code="epd" /> Expeditive Aspect
+* Aspect Protractif <Term code="ptc" /> Protractive Aspect
+* Aspect Préparatoire <Term code="ppr" /> Preparatory Aspect
+* Aspect Disclusif <Term code="dcl" /> Disclusive Aspect
+* Aspect Conclusif <Term code="ccl" /> Conclusive Aspect
+* Aspect Culminatif <Term code="cul" /> Culminative Aspect
+* Aspect Intermédiatif <Term code="imd" /> Intermediative Aspect
+* Aspect Tardatif <Term code="trd" /> Tardative Aspect
+* Aspect Transitionnel <Term code="tns" /> Transitional Aspect
+* Aspect Intercommutatif <Term code="itc" /> Intercommutative Aspect
+* Aspect Motif <Term code="mtv" /> Motive Aspect
+* Aspect Séquentiel <Term code="sqn" /> Sequential Aspect
 
 Effets : Effects
 
-* Effet au Bénéfice du Locuteur <abbr>1:BEN</abbr> Beneficial to Speaker Effect
-* Effet au Bénéfice du Destinataire <abbr>2:BEN</abbr> Beneficial to Addressee Effect
-* Effet au Bénéfice de Troisième Personne <abbr>3:BEN</abbr> Beneficial to Third Party Effect
-* Effet au Bénéfice de Soi <abbr>SLF:BEN</abbr> Beneficial to Self Effect
-* Effet au Bénéfice Inconnu <abbr>UNK</abbr> Unknown Benefit Effect
-* Effet au Détriment de Soi <abbr>SLF:DET</abbr> Detrimental to Self Effect
-* Effet au Détriment de Troisième Personne <abbr>3:DET</abbr> Detrimental to Third Party Effect
-* Effet au Détriment du Destinataire <abbr>2:DET</abbr> Detrimental to Addressee Effect
-* Effet au Détriment du Locuteur <abbr>1:DET</abbr> Detrimental to Speaker Effect
+* Effet au Bénéfice du Locuteur <Term code="1:BEN" /> Beneficial to Speaker Effect
+* Effet au Bénéfice du Destinataire <Term code="2:BEN" /> Beneficial to Addressee Effect
+* Effet au Bénéfice de Troisième Personne <Term code="3:BEN" /> Beneficial to Third Party Effect
+* Effet au Bénéfice de Soi <Term code="SLF:BEN" /> Beneficial to Self Effect
+* Effet au Bénéfice Inconnu <Term code="unk" /> Unknown Benefit Effect
+* Effet au Détriment de Soi <Term code="SLF:DET" /> Detrimental to Self Effect
+* Effet au Détriment de Troisième Personne <Term code="3:DET" /> Detrimental to Third Party Effect
+* Effet au Détriment du Destinataire <Term code="2:DET" /> Detrimental to Addressee Effect
+* Effet au Détriment du Locuteur <Term code="1:DET" /> Detrimental to Speaker Effect
 
 Niveaux : Levels
 
 Chacun d’entre eux fait la distinction entre le Niveau Relatif et le Niveau Absolu.
 
-* Niveau Minimal <abbr>MIN</abbr> Minimal Level
-* Niveau Subéquatif <abbr>SBE</abbr> Subequative Level
-* Niveau Inférieur <abbr>IFR</abbr> Inferior Level
-* Niveau Déficient <abbr>DFT</abbr> Deficient Level
-* Niveau Équatif <abbr>EQU</abbr> Equative Level
-* Niveau Surpassif <abbr>SUR</abbr> Surpassive Level
-* Niveau Superlatif <abbr>SPL</abbr> Superlative Level
-* Niveau Superéquatif <abbr>SPQ</abbr> Superequative Level
-* Niveau Maximal <abbr>MAX</abbr> Maximal Level
+* Niveau Minimal <Term code="min" /> Minimal Level
+* Niveau Subéquatif <Term code="sbe" /> Subequative Level
+* Niveau Inférieur <Term code="ifr" /> Inferior Level
+* Niveau Déficient <Term code="dft" /> Deficient Level
+* Niveau Équatif <Term code="equ" /> Equative Level
+* Niveau Surpassif <Term code="sur" /> Surpassive Level
+* Niveau Superlatif <Term code="spl" /> Superlative Level
+* Niveau Superéquatif <Term code="spq" /> Superequative Level
+* Niveau Maximal <Term code="max" /> Maximal Level
 
 Phases : Phases
 
-* Phase Ponctuelle <abbr>PCT</abbr> Punctual Phase
-* Phase Itérative <abbr>ITR</abbr> Iterative Phase
-* Phase Répétitive <abbr>REP</abbr> Repetitive Phase
-* Phase Intermittentielle <abbr>ITM</abbr> Intermittent Phase
-* Phase Récurrentielle <abbr>RCT</abbr> Recurrent Phase
-* Phase Fréquentative <abbr>FRE</abbr> Frequentative Phase
-* Phase Fragmentative <abbr>FRG</abbr> Fragmentative Phase
-* Phase Vacillative <abbr>VAC</abbr> Vacillative Phase
-* Phase Fluctuative <abbr>FLC</abbr> Fluctuative Phase
+* Phase Ponctuelle <Term code="pct" /> Punctual Phase
+* Phase Itérative <Term code="itr" /> Iterative Phase
+* Phase Répétitive <Term code="rep" /> Repetitive Phase
+* Phase Intermittentielle <Term code="itm" /> Intermittent Phase
+* Phase Récurrentielle <Term code="rct" /> Recurrent Phase
+* Phase Fréquentative <Term code="fre" /> Frequentative Phase
+* Phase Fragmentative <Term code="frg" /> Fragmentative Phase
+* Phase Vacillative <Term code="vac" /> Vacillative Phase
+* Phase Fluctuative <Term code="flc" /> Fluctuative Phase
 
 Valences : Valences
 
-* Valence Monoactionnelle <abbr>MNO</abbr> Monoactive Valence
-* Valence Parallèle <abbr>PRL</abbr> Parallel Valence
-* Valence Corollaire <abbr>CRO</abbr> Corollary Valence
-* Valence Réciproque <abbr>RCP</abbr> Reciprocal Valence
-* Valence Complémentaire <abbr>CPL</abbr> Complementary Valence
-* Valence Duplicationnelle <abbr>DUP</abbr> Duplicative Valence
-* Valence Démonstrationnelle <abbr>DEM</abbr> Demonstrative Valence
-* Valence Contingentielle <abbr>CNG</abbr> Contingent Valence
-* Valence Participationnelle <abbr>PTI</abbr> Participative Valence
+* Valence Monoactionnelle <Term code="mno" /> Monoactive Valence
+* Valence Parallèle <Term code="prl" /> Parallel Valence
+* Valence Corollaire <Term code="cro" /> Corollary Valence
+* Valence Réciproque <Term code="rcp" /> Reciprocal Valence
+* Valence Complémentaire <Term code="cpl" /> Complementary Valence
+* Valence Duplicationnelle <Term code="dup" /> Duplicative Valence
+* Valence Démonstrationnelle <Term code="dem" /> Demonstrative Valence
+* Valence Contingentielle <Term code="cng" /> Contingent Valence
+* Valence Participationnelle <Term code="pti" /> Participative Valence
 
 Contextes : Contexts
 
-* Contexte Existentiel <abbr>EXS</abbr> Existential Context
-* Contexte Fonctionnel <abbr>FNC</abbr> Functional Context
-* Contexte Représentationnel <abbr>RPS</abbr> Representational Context
-* Contexte Amalgameationnel <abbr>AMG</abbr> Amalgamative Context
+* Contexte Existentiel <Term code="exs" /> Existential Context
+* Contexte Fonctionnel <Term code="fnc" /> Functional Context
+* Contexte Représentationnel <Term code="rps" /> Representational Context
+* Contexte Amalgameationnel <Term code="amg" /> Amalgamative Context
 
 Cas et formats : Cases & Formats
 
 * Cas Transrelationnels : Transrelative Cases
-  * Cas Thématique <abbr>THM</abbr> Thematic Case
-  * Cas Instrumental <abbr>INS</abbr> Instrumental Case
-  * Cas Absolutif <abbr>ABS</abbr> Absolutive Case
-  * Cas Affectif <abbr>AFF</abbr> Affective Case
-  * Cas Stimulatif <abbr>STM</abbr> Stimulative Case
-  * Cas Effectuatif <abbr>EFF</abbr> Effectuative Case
-  * Cas Ergatif <abbr>ERG</abbr> Ergative Case
-  * Cas Datif <abbr>DAT</abbr> Dative Case
-  * Cas Inductif <abbr>IND</abbr> Inducive Case
+  * Cas Thématique <Term code="thm" /> Thematic Case
+  * Cas Instrumental <Term code="ins" /> Instrumental Case
+  * Cas Absolutif <Term code="abs" /> Absolutive Case
+  * Cas Affectif <Term code="aff" /> Affective Case
+  * Cas Stimulatif <Term code="stm" /> Stimulative Case
+  * Cas Effectuatif <Term code="eff" /> Effectuative Case
+  * Cas Ergatif <Term code="erg" /> Ergative Case
+  * Cas Datif <Term code="dat" /> Dative Case
+  * Cas Inductif <Term code="ind" /> Inducive Case
 * Cas Appositifs : Appositive Cases
-  * Cas Possessif <abbr>POS</abbr> Possessive Case
-  * Cas Propriétaire <abbr>PRP</abbr> Proprietive Case
-  * Cas Génitif <abbr>GEN</abbr> Genitive Case
-  * Cas Attributif <abbr>ATT</abbr> Attributive Case
-  * Cas Productif <abbr>PDC</abbr> Productive Case
-  * Cas Onterprétatif <abbr>ITP</abbr> Interpretative Case
-  * Cas Originaire <abbr>OGN</abbr> Originative Case
-  * Cas Interdépendanciel <abbr>IDP</abbr> Interdependent Case
-  * Cas Partitif <abbr>PAR</abbr> Partitive Case
+  * Cas Possessif <Term code="pos" /> Possessive Case
+  * Cas Propriétaire <Term code="prp" /> Proprietive Case
+  * Cas Génitif <Term code="gen" /> Genitive Case
+  * Cas Attributif <Term code="att" /> Attributive Case
+  * Cas Productif <Term code="pdc" /> Productive Case
+  * Cas Onterprétatif <Term code="itp" /> Interpretative Case
+  * Cas Originaire <Term code="ogn" /> Originative Case
+  * Cas Interdépendanciel <Term code="idp" /> Interdependent Case
+  * Cas Partitif <Term code="par" /> Partitive Case
 * Cas Associatifs : Associative Cases
-  * Cas Applicatif <abbr>APL</abbr> Applicative Case
-  * Cas Intentionnel <abbr>PUR</abbr> Purposive Case
-  * Cas Transmissif <abbr>TRA</abbr> Transmissive Case
-  * Cas Différentiel <abbr>DFR</abbr> Deferential Case
-  * Cas Contrastif <abbr>CRS</abbr> Contrastive Case
-  * Cas Transpositif <abbr>TSP</abbr> Transpositive Case
-  * Cas Commutatif <abbr>CMM</abbr> Commutative Case
-  * Cas Comparatif <abbr>CMP</abbr> Comparative Case
-  * Cas Opinionnel <abbr>CSD</abbr> Considerative Case
+  * Cas Applicatif <Term code="apl" /> Applicative Case
+  * Cas Intentionnel <Term code="pur" /> Purposive Case
+  * Cas Transmissif <Term code="tra" /> Transmissive Case
+  * Cas Différentiel <Term code="dfr" /> Deferential Case
+  * Cas Contrastif <Term code="crs" /> Contrastive Case
+  * Cas Transpositif <Term code="tsp" /> Transpositive Case
+  * Cas Commutatif <Term code="cmm" /> Commutative Case
+  * Cas Comparatif <Term code="cmp" /> Comparative Case
+  * Cas Opinionnel <Term code="csd" /> Considerative Case
 * Cas Adverbiaux : Adverbial Cases
-  * Cas Fonctionnel <abbr>FUN</abbr> Functive Case
-  * Cas Transformative <abbr>TFM</abbr> Transformative Case
-  * Cas Classificatif <abbr>CLA</abbr> Classificative Case
-  * Cas Résultatif <abbr>RSL</abbr> Resultative Case
-  * Cas Consommationnel <abbr>CSM</abbr> Consumptive Case
-  * Cas Concessif <abbr>CON</abbr> Concessive Case
-  * Cas Aversionnel <abbr>AVR</abbr> Aversive Case
-  * Cas Conversif <abbr>CVS</abbr> Conversive Case
-  * Cas Situationnel <abbr>SIT</abbr> Situative Case
+  * Cas Fonctionnel <Term code="fun" /> Functive Case
+  * Cas Transformative <Term code="tfm" /> Transformative Case
+  * Cas Classificatif <Term code="cla" /> Classificative Case
+  * Cas Résultatif <Term code="rsl" /> Resultative Case
+  * Cas Consommationnel <Term code="csm" /> Consumptive Case
+  * Cas Concessif <Term code="con" /> Concessive Case
+  * Cas Aversionnel <Term code="avr" /> Aversive Case
+  * Cas Conversif <Term code="cvs" /> Conversive Case
+  * Cas Situationnel <Term code="sit" /> Situative Case
 * Cas Relationnel : Relational Cases
-  * Cas Pertinentiel <abbr>PRN</abbr> Pertinential Case
-  * Cas Descriptif <abbr>DSP</abbr> Descriptive Case
-  * Cas Corrélatif <abbr>COR</abbr> Correlative Case
-  * Cas Compositif <abbr>CPS</abbr> Compositive Case
-  * Cas Comitatif <abbr>COM</abbr> Comitative Case
-  * Cas Utilisationnel <abbr>UTL</abbr> Utilitative Case
-  * Cas Prédicatif <abbr>PRD</abbr> Predicative Case
-  * Cas Relatif <abbr>RLT</abbr> Relative Case
+  * Cas Pertinentiel <Term code="prn" /> Pertinential Case
+  * Cas Descriptif <Term code="dsp" /> Descriptive Case
+  * Cas Corrélatif <Term code="cor" /> Correlative Case
+  * Cas Compositif <Term code="cps" /> Compositive Case
+  * Cas Comitatif <Term code="com" /> Comitative Case
+  * Cas Utilisationnel <Term code="utl" /> Utilitative Case
+  * Cas Prédicatif <Term code="prd" /> Predicative Case
+  * Cas Relatif <Term code="rlt" /> Relative Case
 * Cas Affinitaires : Affinitive Cases
-  * Cas Modalitaire <abbr>ACT</abbr> Activative Case
-  * Cas Assimilatif <abbr>ASI</abbr> Assimilative Case
-  * Cas Essif <abbr>ESS</abbr> Essive Case
-  * Cas Terminatif <abbr>TRM</abbr> Terminative Case
-  * Cas Sélectif <abbr>SEL</abbr> Selective Case
-  * Cas Conformitaire <abbr>CFM</abbr> Conformative Case
-  * Cas Dépendanciel <abbr>DEP</abbr> Dependent Case
-  * Cas Vocatif <abbr>VOC</abbr> Vocative Case
+  * Cas Modalitaire <Term code="act" /> Activative Case
+  * Cas Assimilatif <Term code="asi" /> Assimilative Case
+  * Cas Essif <Term code="ess" /> Essive Case
+  * Cas Terminatif <Term code="trm" /> Terminative Case
+  * Cas Sélectif <Term code="sel" /> Selective Case
+  * Cas Conformitaire <Term code="cfm" /> Conformative Case
+  * Cas Dépendanciel <Term code="dep" /> Dependent Case
+  * Cas Vocatif <Term code="voc" /> Vocative Case
 * Cas Spatio-Temporels : Spatio-Temporal Cases
-  * Cas Locatif <abbr>LOC</abbr> Locative Case
-  * Cas Attendanciel <abbr>ATD</abbr> Attendant Case
-  * Cas Allatif <abbr>ALL</abbr> Allative Case
-  * Cas Ablatif <abbr>ABL</abbr> Ablative Case
-  * Cas Orientatif <abbr>ORI</abbr> Orientative Case
-  * Cas Interrelationnel <abbr>IRL</abbr> Interrelative Case
-  * Cas Intratif <abbr>INV</abbr> Intrative Case
-  * Cas Navigatif <abbr>NAV</abbr> Navigative Case
-  * Cas Concursif <abbr>CNR</abbr> Concursive Case
-  * Cas Rationnel <abbr>ASS</abbr> Assessive Case
-  * Cas Périodique <abbr>PER</abbr> Periodic Case
-  * Cas Prolapsif <abbr>PRO</abbr> Prolapsive Case
-  * Cas Précursif <abbr>PCV</abbr> Precursive Case
-  * Cas Postcursif <abbr>PCR</abbr> Postcursive Case
-  * Cas Elapsif <abbr>ELP</abbr> Elapsive Case
-  * Cas Anticipatif <abbr>PLM</abbr> Prolimitive Case
+  * Cas Locatif <Term code="loc" /> Locative Case
+  * Cas Attendanciel <Term code="atd" /> Attendant Case
+  * Cas Allatif <Term code="all" /> Allative Case
+  * Cas Ablatif <Term code="abl" /> Ablative Case
+  * Cas Orientatif <Term code="ori" /> Orientative Case
+  * Cas Interrelationnel <Term code="irl" /> Interrelative Case
+  * Cas Intratif <Term code="inv" /> Intrative Case
+  * Cas Navigatif <Term code="nav" /> Navigative Case
+  * Cas Concursif <Term code="cnr" /> Concursive Case
+  * Cas Rationnel <Term code="ass" /> Assessive Case
+  * Cas Périodique <Term code="per" /> Periodic Case
+  * Cas Prolapsif <Term code="pro" /> Prolapsive Case
+  * Cas Précursif <Term code="pcv" /> Precursive Case
+  * Cas Postcursif <Term code="pcr" /> Postcursive Case
+  * Cas Elapsif <Term code="elp" /> Elapsive Case
+  * Cas Anticipatif <Term code="plm" /> Prolimitive Case
 
 Scopage-de-Cas : Case-Scope
 
-* Scopage-de-Cas Naturel <abbr>CCN</abbr> Natural Case-Scope
-* Scopage-de-Cas Antécédentiel <abbr>CCA</abbr> Antecedent Case-Scope
-* Scopage-de-Cas Subalterne <abbr>CCS</abbr> Subaltern Case-Scope
-* Scopage-de-Cas Qualificateur <abbr>CCS</abbr> Qualifier Case-Scope
-* Scopage-de-Cas Précédentiel <abbr>CCS</abbr> Precedent Case-Scope
-* Scopage-de-Cas Successif <abbr>CCV</abbr> Successive Case-Scope
+* Scopage-de-Cas Naturel <Term code="ccn" /> Natural Case-Scope
+* Scopage-de-Cas Antécédentiel <Term code="cca" /> Antecedent Case-Scope
+* Scopage-de-Cas Subalterne <Term code="ccs" /> Subaltern Case-Scope
+* Scopage-de-Cas Qualificateur <Term code="ccs" /> Qualifier Case-Scope
+* Scopage-de-Cas Précédentiel <Term code="ccs" /> Precedent Case-Scope
+* Scopage-de-Cas Successif <Term code="ccv" /> Successive Case-Scope
 
 Modes : Moods
 
-* Mode Factuel <abbr>FAC</abbr> Factual Mood
-* Mode Subjonctif <abbr>SUB</abbr> Subjunctive Mood
-* Mode Présomptif <abbr>ASM</abbr> Assumptive Mood
-* Mode Spéculatif <abbr>SPC</abbr> Speculative Mood
-* Mode Contrefactuel <abbr>COU</abbr> Counterfactive Mood
-* Mode Hypothétique <abbr>HYP</abbr> Hypothetical Mood
+* Mode Factuel <Term code="fac" /> Factual Mood
+* Mode Subjonctif <Term code="sub" /> Subjunctive Mood
+* Mode Présomptif <Term code="asm" /> Assumptive Mood
+* Mode Spéculatif <Term code="spc" /> Speculative Mood
+* Mode Contrefactuel <Term code="cou" /> Counterfactive Mood
+* Mode Hypothétique <Term code="hyp" /> Hypothetical Mood
 
 Validations : Validations
 
-* Validation Observationnelle <abbr>OBS</abbr> Observational Validation
-* Validation récollective <abbr>REC</abbr> Recollective Validation
-* Validation Purportive <abbr>PUP</abbr> Purportive Validation
-* Validation Rapportaire <abbr>RPR</abbr> Reportive Validation
-* Validation Non Spécifiée <abbr>USP</abbr> Unspecified Validation
-* Validation Imaginaire <abbr>IMA</abbr> Imaginary Validation
-* Validation Conventionnelle <abbr>CVN</abbr> Conventional Validation
-* Validation Intuitive <abbr>ITU</abbr> Intuitive Validation
-* Validation Inférentielle <abbr>INF</abbr> Inferential Validation
+* Validation Observationnelle <Term code="obs" /> Observational Validation
+* Validation récollective <Term code="rec" /> Recollective Validation
+* Validation Purportive <Term code="pup" /> Purportive Validation
+* Validation Rapportaire <Term code="rpr" /> Reportive Validation
+* Validation Non Spécifiée <Term code="usp" /> Unspecified Validation
+* Validation Imaginaire <Term code="ima" /> Imaginary Validation
+* Validation Conventionnelle <Term code="cvn" /> Conventional Validation
+* Validation Intuitive <Term code="itu" /> Intuitive Validation
+* Validation Inférentielle <Term code="inf" /> Inferential Validation
 
 Illocutions : Illocutions
 
-* Illocution Assertive <abbr>ASR</abbr> Assertive Illocution
-* Illocution Directive <abbr>DIR</abbr> Directive Illocution
-* Illocution Déclarative <abbr>DEC</abbr> Declarative Illocution
-* Illocution Interrogative <abbr>IRG</abbr> Interrogative Illocution
-* Illocution Vérificative <abbr>VRF</abbr> Verificative Illocution
-* Illocution Admonitive <abbr>ADM</abbr> Admonitive Illocution
-* Illocution Potentielle <abbr>POT</abbr> Potentiative Illocution
-* Illocution Hortative <abbr>HOR</abbr> Hortative Illocution
-* Illocution Conjecturale <abbr>CNJ</abbr> Conjectural Illocution
+* Illocution Assertive <Term code="asr" /> Assertive Illocution
+* Illocution Directive <Term code="dir" /> Directive Illocution
+* Illocution Déclarative <Term code="dec" /> Declarative Illocution
+* Illocution Interrogative <Term code="irg" /> Interrogative Illocution
+* Illocution Vérificative <Term code="vrf" /> Verificative Illocution
+* Illocution Admonitive <Term code="adm" /> Admonitive Illocution
+* Illocution Potentielle <Term code="pot" /> Potentiative Illocution
+* Illocution Hortative <Term code="hor" /> Hortative Illocution
+* Illocution Conjecturale <Term code="cnj" /> Conjectural Illocution
 
 Biais : Bias
 
-* Biais Accidentiel <abbr>ACC</abbr> Accidental Bias
-* Biais Archétypal <abbr>ACH</abbr> Archetypal Bias
-* Biais Admissionnel <abbr>ADS</abbr> Admissive Bias
-* Biais Annunciationnel <abbr>ANN</abbr> Annunciative Bias
-* Biais Anticipationnel <abbr>ANP</abbr> Anticipative Bias
-* Biais Approbationnel <abbr>APB</abbr> Approbative Bias
-* Biais Appréhensionnel <abbr>APH</abbr> Apprehensive Bias
-* Biais Arbitraire <abbr>ARB</abbr> Arbitrary Bias
-* Biais Attentionnel <abbr>ATE</abbr> Attentive Bias
-* Biais Comique <abbr>CMD</abbr> Comedic Bias
-* Biais Contensionnel <abbr>CNV</abbr> Contensive Bias
-* Biais coïncidentiel <abbr>COI</abbr> Coincidental Bias
-* Biais Corruptionnel <abbr>CRP</abbr> Corruptive Bias
-* Biais Correctionnel <abbr>CRR</abbr> Corrective Bias
-* Biais Contemptionnel <abbr>CTP</abbr> Contemptive Bias
-* Biais Contemplationnel <abbr>CTV</abbr> Contemplative Bias
-* Biais Déconcertationnel <abbr>DCC</abbr> Disconcertive Bias
-* Biais Déjectif <abbr>DEJ</abbr> Dejective Bias
-* Biais Désespérationnel <abbr>DES</abbr> Desperative Bias
-* Biais Diffidentiel <abbr>DFD</abbr> Diffident Bias
-* Biais Dédramatisationnel <abbr>DIS</abbr> Dismissive Bias
-* Biais Délectatif <abbr>DLC</abbr> Delectative Bias
-* Biais Dolorositaire <abbr>DOL</abbr> Dolorous Bias
-* Biais Désapprobationnel <abbr>DPB</abbr> Disapprobative Bias
-* Biais Dérisionnel <abbr>DRS</abbr> Derisive Bias
-* Biais Dubitationnel <abbr>DUB</abbr> Dubitative Bias
-* Biais Euphorique <abbr>EUH</abbr> Euphoric Bias
-* Biais Euphémisationnel <abbr>EUP</abbr> Euphemistic Bias
-* Biais Exaspérationnel <abbr>EXA</abbr> Exasperative Bias
-* Biais Exigentiel <abbr>EXG</abbr> Exigent Bias
-* Biais Fortuitositaire <abbr>FOR</abbr> Fortuitous Bias
-* Biais Fascinationnel <abbr>FSC</abbr> Fascinative Bias
-* Biais Gratificationnel <abbr>GRT</abbr> Gratificative Bias
-* Biais Indignationnel <abbr>IDG</abbr> Indignative Bias
-* Biais Infatuationnel <abbr>IFT</abbr> Infatuative Bias
-* Biais Implicationnel <abbr>IPL</abbr> Implicative Bias
-* Biais Impatientiel <abbr>IPT</abbr> Impatient Bias
-* Biais Ironique <abbr>IRO</abbr> Ironic Bias
-* Biais Insipiditaire <abbr>ISP</abbr> Insipid Bias
-* Biais Invidiositaire <abbr>IVD</abbr> Invidious Bias
-* Biais Obligationnel <abbr>MND</abbr> Mandatory Bias
-* Biais Manifestionnel <abbr>MNF</abbr> Manifestive Bias
-* Biais Optimalitaire <abbr>OPT</abbr> Optimal Bias
-* Biais Pessimistique <abbr>PES</abbr> Pessimistic Bias
-* Biais Propitiositaire <abbr>PPT</abbr> Propitious Bias
-* Biais Perplexionnel <abbr>PPX</abbr> Perplexive Bias
-* Biais Propositionnel  <abbr>PPV</abbr> Propositive Bias
-* Biais Prosaïcitaire <abbr>PSC</abbr> Prosaic Bias
-* Biais Présomptionnel <abbr>PSM</abbr> Presumptive Bias
-* Biais Réactionnel <abbr>RAC</abbr> Reactive Bias
-* Biais Réflexionnel <abbr>RFL</abbr> Reflective Bias
-* Biais Résignationnel <abbr>RSG</abbr> Resignative Bias
-* Biais Répulsionnel <abbr>RPU</abbr> Repulsive Bias
-* Biais Révélationnel <abbr>RVL</abbr> Revelative Bias
-* Biais Satiétaire <abbr>SAT</abbr> Satiative Bias
-* Biais Suggestionnel <abbr>SGS</abbr> Suggestive Bias
-* Biais Scepticitaire <abbr>SKP</abbr> Skeptical Bias
-* Biais Sollicitationnel <abbr>SOL</abbr> Solicitative Bias
-* Biais Stupéfactionnel <abbr>STU</abbr> Stupefactive Bias
-* Biais Trépidationnel <abbr>TRP</abbr> Trepidative Bias
-* Biais Vexationnel <abbr>VEX</abbr> Vexative Bias
+* Biais Accidentiel <Term code="acc" /> Accidental Bias
+* Biais Archétypal <Term code="ach" /> Archetypal Bias
+* Biais Admissionnel <Term code="ads" /> Admissive Bias
+* Biais Annunciationnel <Term code="ann" /> Annunciative Bias
+* Biais Anticipationnel <Term code="anp" /> Anticipative Bias
+* Biais Approbationnel <Term code="apb" /> Approbative Bias
+* Biais Appréhensionnel <Term code="aph" /> Apprehensive Bias
+* Biais Arbitraire <Term code="arb" /> Arbitrary Bias
+* Biais Attentionnel <Term code="ate" /> Attentive Bias
+* Biais Comique <Term code="cmd" /> Comedic Bias
+* Biais Contensionnel <Term code="cnv" /> Contensive Bias
+* Biais coïncidentiel <Term code="coi" /> Coincidental Bias
+* Biais Corruptionnel <Term code="crp" /> Corruptive Bias
+* Biais Correctionnel <Term code="crr" /> Corrective Bias
+* Biais Contemptionnel <Term code="ctp" /> Contemptive Bias
+* Biais Contemplationnel <Term code="ctv" /> Contemplative Bias
+* Biais Déconcertationnel <Term code="dcc" /> Disconcertive Bias
+* Biais Déjectif <Term code="dej" /> Dejective Bias
+* Biais Désespérationnel <Term code="des" /> Desperative Bias
+* Biais Diffidentiel <Term code="dfd" /> Diffident Bias
+* Biais Dédramatisationnel <Term code="dis" /> Dismissive Bias
+* Biais Délectatif <Term code="dlc" /> Delectative Bias
+* Biais Dolorositaire <Term code="dol" /> Dolorous Bias
+* Biais Désapprobationnel <Term code="dpb" /> Disapprobative Bias
+* Biais Dérisionnel <Term code="drs" /> Derisive Bias
+* Biais Dubitationnel <Term code="dub" /> Dubitative Bias
+* Biais Euphorique <Term code="euh" /> Euphoric Bias
+* Biais Euphémisationnel <Term code="eup" /> Euphemistic Bias
+* Biais Exaspérationnel <Term code="exa" /> Exasperative Bias
+* Biais Exigentiel <Term code="exg" /> Exigent Bias
+* Biais Fortuitositaire <Term code="for" /> Fortuitous Bias
+* Biais Fascinationnel <Term code="fsc" /> Fascinative Bias
+* Biais Gratificationnel <Term code="grt" /> Gratificative Bias
+* Biais Indignationnel <Term code="idg" /> Indignative Bias
+* Biais Infatuationnel <Term code="ift" /> Infatuative Bias
+* Biais Implicationnel <Term code="ipl" /> Implicative Bias
+* Biais Impatientiel <Term code="ipt" /> Impatient Bias
+* Biais Ironique <Term code="iro" /> Ironic Bias
+* Biais Insipiditaire <Term code="isp" /> Insipid Bias
+* Biais Invidiositaire <Term code="ivd" /> Invidious Bias
+* Biais Obligationnel <Term code="mnd" /> Mandatory Bias
+* Biais Manifestionnel <Term code="mnf" /> Manifestive Bias
+* Biais Optimalitaire <Term code="opt" /> Optimal Bias
+* Biais Pessimistique <Term code="pes" /> Pessimistic Bias
+* Biais Propitiositaire <Term code="ppt" /> Propitious Bias
+* Biais Perplexionnel <Term code="ppx" /> Perplexive Bias
+* Biais Propositionnel  <Term code="ppv" /> Propositive Bias
+* Biais Prosaïcitaire <Term code="psc" /> Prosaic Bias
+* Biais Présomptionnel <Term code="psm" /> Presumptive Bias
+* Biais Réactionnel <Term code="rac" /> Reactive Bias
+* Biais Réflexionnel <Term code="rfl" /> Reflective Bias
+* Biais Résignationnel <Term code="rsg" /> Resignative Bias
+* Biais Répulsionnel <Term code="rpu" /> Repulsive Bias
+* Biais Révélationnel <Term code="rvl" /> Revelative Bias
+* Biais Satiétaire <Term code="sat" /> Satiative Bias
+* Biais Suggestionnel <Term code="sgs" /> Suggestive Bias
+* Biais Scepticitaire <Term code="skp" /> Skeptical Bias
+* Biais Sollicitationnel <Term code="sol" /> Solicitative Bias
+* Biais Stupéfactionnel <Term code="stu" /> Stupefactive Bias
+* Biais Trépidationnel <Term code="trp" /> Trepidative Bias
+* Biais Vexationnel <Term code="vex" /> Vexative Bias
 
 Relations : Relations
 
@@ -540,12 +540,12 @@ Affixe d’Empilage de Cas : Case-Stacking Affix
 
 Registres : Registers
 
-* Registre Narrationnel <abbr>NRR</abbr> Narrative Register
-* Registre Discursionnel <abbr>DSV</abbr> Discursive Register
-* Registre Parenthétique <abbr>PNT</abbr> Parenthetical Register
-* Registre Spécificationnel <abbr>SPF</abbr> Specificative Register
-* Registre Exemplificationnel <abbr>EXM</abbr> Exemplificative Register
-* Registre Cogitantiel <abbr>COG</abbr> Cogitant Register
-* Registre à Fin de Porteur <abbr>END</abbr> Carrier-End Register
+* Registre Narrationnel <Term code="nrr" /> Narrative Register
+* Registre Discursionnel <Term code="dsv" /> Discursive Register
+* Registre Parenthétique <Term code="pnt" /> Parenthetical Register
+* Registre Spécificationnel <Term code="spf" /> Specificative Register
+* Registre Exemplificationnel <Term code="exm" /> Exemplificative Register
+* Registre Cogitantiel <Term code="cog" /> Cogitant Register
+* Registre à Fin de Porteur <Term code="end" /> Carrier-End Register
 
 :::

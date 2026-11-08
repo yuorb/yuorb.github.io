@@ -1,0 +1,6 @@
+{
+  "official":  { "en": "Official",  "zh": "官方",   "ja": "公式" },
+  "revisor":   { "en": "Revisor",   "zh": "审议员", "ja": "レビュアー" },
+  "editor":    { "en": "Editor",    "zh": "编辑",   "ja": "エディター" },
+  "annotator": { "en": "Annotator", "zh": "注疏者", "ja": "注釈者" }
+}

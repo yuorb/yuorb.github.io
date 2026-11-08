@@ -201,7 +201,7 @@ Note that this stress marking may be different from the actual situation in Japa
 
 # Provinces of the Korean Peninsula
 
-The abbreviation <abbr>NK</abbr> stands for North Korean standard language, while <abbr>SK</abbr> refers to South Korean standard language.
+The abbreviation <Term code="nk" /> stands for North Korean standard language, while <Term code="sk" /> refers to South Korean standard language.
 
 * Chungcheong 충청도 忠淸道 čhuňčhëň [t͡ɕʰuŋt͡ɕʰʌ̹ŋdo̞]
   * Gongju 공주 公州 koňju [ko̞ŋd͡ʑu]
@@ -214,8 +214,8 @@ The abbreviation <abbr>NK</abbr> stands for North Korean standard language, whil
 * Hamgyŏng 함경도 咸鏡道 hamgyëň [ha̠mɡjʌ̹ŋdo̞]
   * Hamhŭng 함흥시 咸興市 hamřuň [ha̠mɣɯŋ]
 * Hwanghae 황해도 黃海道 fwaňřä [ɸwa̠ŋɦɛ] ~ [ɸwa̠ŋɦe̞]
-  * Haeju 해주시 海州市 <abbr>NK</abbr> häżu [hɛd͡zu] <abbr>SK</abbr> häju [ˈhɛ(ː)d͡ʑu] ~ [ˈhe̞(ː)d͡ʑu]
+  * Haeju 해주시 海州市 <Term code="nk" /> häżu [hɛd͡zu] <Term code="sk" /> häju [ˈhɛ(ː)d͡ʑu] ~ [ˈhe̞(ː)d͡ʑu]
 * Jeolla 전라도 全羅道 čëlla [t͡ɕʌ̹ɭɭa̠do̞]
   * Jeonju 전주시 全州市 čënju [t͡ɕʌ̹ɲd͡ʑu]
-* P’yŏngan 평안도 平安道 <abbr>NK</abbr> pçoňan [pʰjɔŋa̠ndo̞] <abbr>SK</abbr> pçëňan [pʰjʌ̹ŋa̠ndo̞]
+* P’yŏngan 평안도 平安道 <Term code="nk" /> pçoňan [pʰjɔŋa̠ndo̞] <Term code="sk" /> pçëňan [pʰjʌ̹ŋa̠ndo̞]
   * P’yŏngyang 평양시 平壤市 pçëňyaň [pʰjʌ̹ŋja̠ŋ]

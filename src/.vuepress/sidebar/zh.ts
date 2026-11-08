@@ -15,22 +15,13 @@ export const zhSidebar = sidebar({
       ],
     },
   ],
-    "/turorial": [
+    "/tutorial": [
   {
       text: "同人教学",
       link: "",
       children: [
         "beginner","numerals","loanwords","idioms","old"
       ],
-    },
-  ],
-  "/en/sup": [
-    {
-      text: "社区补助",
-      link: "en/sup/",
-      // children: [
-      //   "beginner","numerals","loanwords","idioms","old"
-      // ],
     },
   ],
 });

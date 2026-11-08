@@ -16,7 +16,7 @@ export const jaSidebar = sidebar({
       ],
     },
   ],
-  "/turorial": [
+  "/tutorial": [
   {
       text: "チュートリアル",
       link: "",
@@ -24,8 +24,5 @@ export const jaSidebar = sidebar({
         "beginner","numerals","loanwords","idioms","old"
       ],
     },
-  ],
-  "/en/sup": [
-    "",
   ],
 });

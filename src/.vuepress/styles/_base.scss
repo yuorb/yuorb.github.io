@@ -1,0 +1,64 @@
+body {
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 75;
+  &.center, .center & {
+    display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0.25em;
+  }
+  a.header-anchor { display: inline-block; vertical-align: middle; margin-right: 0.25em; }
+}
+h1, h2 { font-weight: 900; }
+h3, h4 { font-weight: 700; }
+
+strong, .t, mark { font-weight: 900; }
+
+em {
+  margin: 0 0.2em;
+  color: var(--vp-c-accent);
+  font-family: var(--cjkfonts);
+  font-synthesis-style: none;
+  & > strong { text-decoration: underline wavy var(--vp-c-accent); text-underline-offset: 0.2em; }
+}
+li > em, .hint-container > p > em { color: var(--warning-ink); }
+
+:not(pre) > code {
+  font-family: var(--basefonts), var(--font-family-mono);
+  font-variant-caps: small-caps;
+  font-feature-settings: "smcp";
+  font-size: 0.85em;
+  font-weight: inherit;
+  margin: 0 0.12em;
+  padding: 0.04em 0.22em;
+  border-radius: 3px;
+  line-height: normal;
+  vertical-align: 0.03em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+pre code { font-variant-caps: normal; font-feature-settings: normal; font-family: var(--font-family-mono), monospace; }
+
+q, i { font-family: var(--examfont); font-synthesis-style: none; }
+q { font-style: italic; margin: 0 0.2em; font-weight: bold; }
+
+abbr {
+  font-family: var(--basefonts); font-weight: inherit; background: transparent; color: inherit; border: none; text-decoration: none; cursor: help; padding: 0.02em; border-radius: 3px; margin: 0 0.02em; line-height: 1.4 !important; display: inline-block !important; vertical-align: 0.03em; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+
+del, ins {
+  color: var(--ic-text); padding: 0.05em 0.25em; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; white-space: pre-line;
+}
+del { text-decoration: line-through; background-color: var(--del-color); }
+ins { text-decoration: none; background-color: var(--ins-color); }
+ins :is(em, a) { color: var(--ins-nested-color); }
+ins .ithkuil-word-container .ithkuil-inline-text { color: var(--ins-nested-color); }
+
+.note { color: var(--warning-ink); }
+.vp-card-desc { color: var(--ic-text-subtle); }
+#app .page-tag-item[class*="color"], #app .page-category-item[class*="color"] { color: var(--ic-text); }
+.reveal .slide-number { background-color: rgba(0, 0, 0, 0.75); color: #ffffff; }

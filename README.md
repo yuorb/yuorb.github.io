@@ -46,5 +46,3 @@ pnpm docs:dev
 ```
 
 VuePress will initiate a hot-reloading development server accessible at http://localhost:8080. Any modifications made to your markdown files will automatically update the content in the browser.
-
-

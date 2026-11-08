@@ -1,0 +1,90 @@
+@use 'sass:map';
+@use 'palette' as *;
+
+:root {
+  /* 字体族定义 */
+  --examfont: 'Ysabeau', 'Andika', 'EB Garamond', 'Arsenal', "Minion 3", 'Noto Serif', "LXGW WenKai TC", serif;
+  --basefonts: 'Andika', var(--examfont), var(--font-family);
+  --cjkfonts: "Iosevka Etoile Web", "Sarasa Gothic CL", "Sarasa Gothic SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans SC", STHeiti, "Microsoft YaHei", SimSun;
+  --font-family-heading: #{$font-family-heading};
+  --font-family: #{$font-family};
+  --font-family-mono: #{$font-family-mono};
+
+  /* 主题与品牌色 */
+  --theme-color: #{$theme-color};
+  --vp-c-accent: #{$vp-c-accent};
+  --vp-c-accent-bg: #{$vp-c-accent-bg};
+  --vp-c-accent-hover: #{$vp-c-accent-hover};
+  --vp-c-accent-soft: #{$vp-c-accent-soft};
+
+  /* 状态与语义对比色 (Light) */
+  --del-color: #{map.get($del-color, light)};
+  --ins-color: #{map.get($ins-color, light)};
+  --warning-color: #{map.get($warning-color, light)};
+  --warning-text-color: #000000;
+  --warning-ink: #8a5a00;
+  --ins-nested-color: #4c1d95;
+  --vp-c-blue-text: #155e75;
+
+  /* 组件通用抽象变量 (Light) */
+  --ic-bg-container: var(--vp-c-bg, #ffffff);
+  --ic-bg-card: var(--vp-c-bg-soft, #f6f6f7);
+  --ic-border: var(--vp-c-divider, #e2e8f0);
+  --ic-text: var(--vp-c-text-1, #2c3e50);
+  --ic-text-subtle: #5f6673;
+  --ic-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+  /* 辅助调色板 */
+  --text-blue: #2563eb;
+  --text-gray: #6b7280;
+
+  /* 依存结构图 — Light */
+  --dg-fill: color-mix(in srgb, var(--vp-c-accent) 5%, var(--vp-c-bg, #ffffff));
+  --dg-stroke: color-mix(in srgb, var(--vp-c-text-1, #2c3e50) 42%, var(--vp-c-bg, #ffffff));
+  --dg-edge: color-mix(in srgb, var(--vp-c-text-1, #2c3e50) 72%, var(--vp-c-bg, #ffffff));
+  --dg-text: var(--vp-c-text-1, #2c3e50);
+  --dg-rule: color-mix(in srgb, var(--vp-c-text-1, #2c3e50) 30%, var(--vp-c-bg, #ffffff));
+  --dg-mute: color-mix(in srgb, var(--vp-c-text-1, #2c3e50) 68%, var(--vp-c-bg, #ffffff));
+
+  /* 表格通用变量 */
+  --table-bg: var(--vp-c-bg, #ffffff);
+  --table-bg-soft: var(--vp-c-bg-soft, #f6f6f7);
+  --table-divider: var(--vp-c-divider, #e2e8f0);
+  --table-header: color-mix(in srgb, var(--vp-c-accent) 7%, var(--table-bg));
+  --table-cross-strong: color-mix(in srgb, var(--vp-c-accent) 22%, var(--table-bg));
+  --table-text-mute: color-mix(in srgb, var(--vp-c-text, #2c3e50) 88%, var(--table-bg));
+  --table-radius: 8px;
+}
+
+html[data-theme="dark"],
+:root[data-theme="dark"],
+html.dark {
+  --vp-c-accent: #b9a0ef;
+  --vp-c-accent-bg: #a07dde;
+  --vp-c-accent-hover: #b9a0ef;
+
+  --del-color: #{map.get($del-color, dark)};
+  --ins-color: #{map.get($ins-color, dark)};
+  --warning-color: #{map.get($warning-color, dark)};
+  --warning-text-color: #000000;
+  --warning-ink: #fbbf24;
+  --ins-nested-color: #b9a0ef;
+  --vp-c-blue-text: #7dd3fc;
+
+  --ic-bg-container: var(--vp-c-bg, #1a1a2e);
+  --ic-bg-card: var(--vp-c-bg-soft, rgba(255, 255, 255, 0.04));
+  --ic-border: var(--vp-c-divider, rgba(255, 255, 255, 0.12));
+  --ic-text: var(--vp-c-text-1, #cdd6f4);
+  --ic-text-subtle: var(--vp-c-text-2, #a6adc8);
+  --ic-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+
+  --text-blue: #60a5fa;
+  --text-gray: #9ca3af;
+
+  --dg-fill: color-mix(in srgb, var(--vp-c-accent) 10%, var(--vp-c-bg, #1a1a2e));
+  --dg-stroke: color-mix(in srgb, var(--vp-c-text-1, #cdd6f4) 38%, var(--vp-c-bg, #1a1a2e));
+  --dg-edge: color-mix(in srgb, var(--vp-c-text-1, #cdd6f4) 78%, var(--vp-c-bg, #1a1a2e));
+  --dg-text: var(--vp-c-text-1, #cdd6f4);
+  --dg-rule: color-mix(in srgb, var(--vp-c-text-1, #cdd6f4) 26%, var(--vp-c-bg, #1a1a2e));
+  --dg-mute: color-mix(in srgb, var(--vp-c-text-1, #cdd6f4) 70%, var(--vp-c-bg, #1a1a2e));
+}

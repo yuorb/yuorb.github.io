@@ -11,3 +11,10 @@ src/en/assets
 archive_compare.patch
 check_links.log
 build.log
+
+# 构建日志、备份与临时产物
+build*.log
+build*.err
+check_links.log
+sync-diff-report.log
+*.bak

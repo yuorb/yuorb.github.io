@@ -1,0 +1,77 @@
+{
+  "1m": {
+    "label": { "en": "monadic speaker", "zh": "单数说话者" },
+    "pronoun": { "en": "“I”", "zh": "我" },
+    "effects": {
+      "unk": "l",
+      "ben": "r",
+      "det": "ř"
+    }
+  },
+  "2m": {
+    "label": { "en": "monadic addressee", "zh": "单数受话者" },
+    "pronoun": { "en": "“you (sg.)”", "zh": "你（单数）" },
+    "effects": { "unk": "s", "ben": "š", "det": "ž" }
+  },
+  "2p": {
+    "label": { "en": "polyadic addressee", "zh": "复数受话者" },
+    "pronoun": { "en": "“you (pl.)”", "zh": "你们" },
+    "effects": { "unk": "n", "ben": "t", "det": "d" }
+  },
+  "ma": {
+    "label": { "en": "monadic animate 3rd party", "zh": "单数有生第三方" },
+    "pronoun": { "en": "“he” / “she” / “they (sg.)”", "zh": "他 / 她 / TA（单数）" },
+    "effects": { "unk": "m", "ben": "p", "det": "b" }
+  },
+  "pa": {
+    "label": { "en": "polyadic animate 3rd party", "zh": "复数有生第三方" },
+    "pronoun": { "en": "“they (pl.)”", "zh": "他们" },
+    "effects": { "unk": "ň", "ben": "k", "det": "g" }
+  },
+  "mi": {
+    "label": { "en": "monadic inanimate 3rd party", "zh": "单数无生第三方" },
+    "pronoun": { "en": "“it”", "zh": "它" },
+    "effects": { "unk": "z", "ben": "ţ", "det": "ḑ" }
+  },
+  "pi": {
+    "label": { "en": "polyadic inanimate 3rd party", "zh": "复数无生第三方" },
+    "pronoun": { "en": "“these things / those things”", "zh": "这些 / 那些" },
+    "effects": { "unk": "ż", "ben": "f", "det": "v" }
+  },
+  "Mx": {
+    "label": { "en": "mixed animate/inanimate 3rd party", "zh": "混合有生/无生第三方" },
+    "pronoun": { "en": "mixed animate+inanimate", "zh": "有生+无生混合" },
+    "effects": { "unk": "c", "ben": "č", "det": "j" }
+  },
+  "Rdp": {
+    "label": { "en": "Reduplicative (i.e., resumptive)", "zh": "重叠（复指）" },
+    "pronoun": { "en": "referring back to the antecedent/previously named party (often used with SWR affix)", "zh": "指回前文先行词/已指称的对象（常与 SWR 词缀同用）" },
+    "effects": { "unk": "th", "ben": "ph", "det": "kh" }
+  },
+  "Obv": {
+    "label": { "en": "Obviative", "zh": "旁指" },
+    "pronoun": { "en": "3rd-party other than one previously referenced", "zh": "被提及者之外的第三方" },
+    "effects": {
+      "unk": "ll / lç*",
+      "ben": "rr / rç*",
+      "det": "řř / řç*"
+    },
+    "note": {
+      "en": "Alternate forms are used in Referential Affixes to avoid ambiguity with geminated Ca forms.",
+      "zh": "备用形态用于指称词缀，以避免与双写 Ca 形式混淆。"
+    }
+  },
+  "PVS": {
+    "label": { "en": "Provisional", "zh": "暂定" },
+    "pronoun": { "en": "“whatever”", "zh": "无论谁/什么" },
+    "effects": {
+      "unk": "mm / mç*",
+      "ben": "nn / nç*",
+      "det": "ňň / ňç*"
+    },
+    "note": {
+      "en": "Alternate forms are used in Referential Affixes to avoid ambiguity with geminated Ca forms.",
+      "zh": "备用形态用于指称词缀，以避免与双写 Ca 形式混淆。"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import { defineUserConfig } from "vuepress";
 import { hopeTheme } from "vuepress-theme-hope";
-import { zhNavbar, enNavbar, jaNavbar, esNavbar } from "./navbar/index.ts";
-import { zhSidebar, enSidebar, jaSidebar, esSidebar } from "./sidebar/index.ts";
+import { zhNavbar, enNavbar, jaNavbar, frNavbar, esNavbar } from "./navbar/index.ts";
+import { zhSidebar, enSidebar, jaSidebar, frSidebar, esSidebar } from "./sidebar/index.ts";
 
 export default hopeTheme({
   hostname: "https://yuorb.github.io",
@@ -41,7 +41,7 @@ export default hopeTheme({
       // sidebar
       sidebar: enSidebar,
 
-      footer: "Yuorb: Yuorb : L’organisation non officielle visant à fournir le service S·T·I (Signification, Traduction, ou Interprétation) pour Nouvel Ithkuil.",
+      footer: "Yuorb: The unofficial organization aiming to provide the S·T·I (Signification, Translation, Interpretation) service for New Ithkuil.",
 
       displayFooter: true,
 
@@ -52,12 +52,12 @@ export default hopeTheme({
     },
     "/fr/": {
       // navbar
-      navbar: enNavbar,
+      navbar: frNavbar,
 
       // sidebar
-      sidebar: enSidebar,
+      sidebar: frSidebar,
 
-      footer: "Yuorb: The unofficial organization aiming to provide the S·T·I (Signification, Translation, Interpretation) service for New Ithkuil.",
+      footer: "Yuorb : L’organisation non officielle visant à fournir le service S·T·I (Signification, Traduction, ou Interprétation) pour Nouvel Ithkuil.",
 
       displayFooter: true,
 
@@ -100,16 +100,14 @@ export default hopeTheme({
     },
   },
 
-  encrypt: {
-    config: {
-      "/fr/": ["1234"],
-    },
-  },
 
   plugins: {
 
     icon: {
-      assets: ["fontawesome-with-brands", "fontawesome", "iconify"],
+      assets: ["fontawesome-with-brands", "fontawesome"],
+      type: "fontawesome",
+      // 本地打包实际用到的 FontAwesome 图标，使主题注入的 scan 参数生效
+      offline: true,
     },
 
     docsearch: {
@@ -290,18 +288,24 @@ export default hopeTheme({
     },
 
     components: {
-      // 你想使用的组件
+      // 非媒体组件仍由 vuepress-plugin-components 注册
       components: [
         "Badge",
-        "BiliBili",
         "CodePen",
-        "PDF",
         "Share",
         "SiteInfo",
         "StackBlitz",
-        "VidStack",
         "VPCard",
       ],
+    },
+
+    // 媒体组件已迁移至 @vuepress/plugin-media
+    // 目前使用 PDFViewer；B 站嵌入无需额外依赖
+    media: {
+      pdf: true,
+      embeds: ["bilibili"],
+      // 镜像站启用音频播放器前，先安装 @videojs/html，再取消下一行注释
+      // videojsAudio: true,
     },
 
     // uncomment these if you want a pwa

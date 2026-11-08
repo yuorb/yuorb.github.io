@@ -44,7 +44,7 @@ I bid you greetings and may there be peace through fellowship between us.
 
 ### 你好吗？
 
-使用词干 -ažf- 「身心健康状况」加词缀 <abbr>QUA</abbr> -ëith 「还好/还过得去」 以询问对方的安否。词缀 -ëith 也可用作词缀小词，作为简略的非正式表达。也可以使用 <abbr>HEA</abbr> -ažf 表示「无恙」
+使用词干 -ažf- 「身心健康状况」加词缀 <Term code="qua" /> -ëith 「还好/还过得去」 以询问对方的安否。词缀 -ëith 也可用作词缀小词，作为简略的非正式表达。也可以使用 <Term code="hea" /> -ažf 表示「无恙」
 
 Si wažféu?
 Are you healthy?
@@ -209,5 +209,5 @@ Which one is your school?
 
 ----
 
-以上例句只用于对方是一个人时。如对方是类聚界或其他构型的人，则相应的指代词须作改变。例如： nü <abbr>2p-AFF</abbr>、luwün <abbr>1m-IND-DAT-2p</abbr>、süxüöţ <abbr>2m-DAT-(MDS)</abbr>、neu <abbr>2p-ATT</abbr> 等。
+以上例句只用于对方是一个人时。如对方是类聚界或其他构型的人，则相应的指代词须作改变。例如： nü <Term code="2p-AFF" />、luwün <Term code="1m-IND-DAT-2p" />、süxüöţ <Term code="2m-DAT-(MDS)" />、neu <Term code="2p-ATT" /> 等。
 

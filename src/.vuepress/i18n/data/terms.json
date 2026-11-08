@@ -1,0 +1,1223 @@
+{
+  "thm": {
+    "en": "Thematic Case/Format",
+    "zh": "主事格(式)",
+    "ja": "主題格"
+  },
+  "ins": {
+    "en": "Instrumental Case/Format",
+    "zh": "工具格(式)"
+  },
+  "abs": {
+    "en": "Absolutive Case/Format",
+    "zh": "受事格(式)"
+  },
+  "aff": {
+    "en": "Affective Case/Format",
+    "zh": "感事格(式)"
+  },
+  "1:ben": {
+    "en": "Beneficial to Speaker Effect",
+    "zh": "利我效"
+  },
+  "1:det": {
+    "en": "Detrimental to Speaker Effect",
+    "zh": "害我效"
+  },
+  "2:ben": {
+    "en": "Beneficial to Addressee Effect",
+    "zh": "利尔效"
+  },
+  "2:det": {
+    "en": "Detrimental to Addressee Effect",
+    "zh": "害尔效"
+  },
+  "3:ben": {
+    "en": "Beneficial to Third Party Effect",
+    "zh": "利他效"
+  },
+  "3:det": {
+    "en": "Detrimental to Third Party Effect",
+    "zh": "害他效"
+  },
+  "a": {
+    "en": "Abstract Perspective",
+    "zh": "无形界"
+  },
+  "abl": {
+    "en": "Ablative Case/Format",
+    "zh": "离格(式)"
+  },
+  "acc": {
+    "en": "Accidental Bias",
+    "zh": "幸运观"
+  },
+  "ach": {
+    "en": "Archetypal Bias",
+    "zh": "原型观"
+  },
+  "act": {
+    "en": "Activative Case/Format",
+    "zh": "意能格(式)"
+  },
+  "adm": {
+    "en": "Admonitive Illocution",
+    "zh": "劝示语为"
+  },
+  "ads": {
+    "en": "Admissive Bias",
+    "zh": "承认观"
+  },
+  "all": {
+    "en": "Allative Case/Format",
+    "zh": "向格(式)"
+  },
+  "amg": {
+    "en": "Amalgamative Context",
+    "zh": "融合语境"
+  },
+  "ann": {
+    "en": "Annunciative Bias",
+    "zh": "宣布观"
+  },
+  "anp": {
+    "en": "Anticipative Bias",
+    "zh": "期盼观"
+  },
+  "apb": {
+    "en": "Approbative Bias",
+    "zh": "赞同观"
+  },
+  "aph": {
+    "en": "Apprehensive Bias",
+    "zh": "担忧观"
+  },
+  "apl": {
+    "en": "Applicative Case/Format",
+    "zh": "应用格(式)"
+  },
+  "arb": {
+    "en": "Arbitrary Bias",
+    "zh": "任意观"
+  },
+  "asi": {
+    "en": "Assimilative Case/Format",
+    "zh": "如同格(式)"
+  },
+  "asm": {
+    "en": "Assumptive Mood",
+    "zh": "假定式"
+  },
+  "aso": {
+    "en": "Associative Affiliation",
+    "zh": "一致属"
+  },
+  "asr": {
+    "en": "Assertive Illocution",
+    "zh": "表述语为"
+  },
+  "ass": {
+    "en": "Assessive Case/Format",
+    "zh": "比例格(式)"
+  },
+  "atd": {
+    "en": "Attendant Case/Format",
+    "zh": "当场格(式)"
+  },
+  "ate": {
+    "en": "Attentive Bias",
+    "zh": "敬畏观"
+  },
+  "atp": {
+    "en": "Anticipatory Aspect",
+    "zh": "预期体"
+  },
+  "att": {
+    "en": "Attributive Case/Format",
+    "zh": "体验格(式)"
+  },
+  "atv": {
+    "en": "Attenuative Extension",
+    "zh": "终止域"
+  },
+  "avr": {
+    "en": "Aversive Case/Format",
+    "zh": "避免格(式)"
+  },
+  "bsc": {
+    "en": "Basic Specification",
+    "zh": "基本述"
+  },
+  "car": {
+    "en": "Carrier Adjunct",
+    "zh": "载小词"
+  },
+  "cca": {
+    "en": "Antecedent Case-Scope",
+    "zh": "先行辖"
+  },
+  "ccl": {
+    "en": "Conclusive Aspect",
+    "zh": "结果体"
+  },
+  "ccn": {
+    "en": "Natural Case-Scope",
+    "zh": "自然辖"
+  },
+  "ccp": {
+    "en": "Precedent Case-Scope",
+    "zh": "前行辖"
+  },
+  "ccq": {
+    "en": "Qualifier Case-Scope",
+    "zh": "修饰辖"
+  },
+  "ccs": {
+    "en": "Subaltern Case-Scope",
+    "zh": "从属辖"
+  },
+  "ccv": {
+    "en": "Successive Case-Scope",
+    "zh": "接连辖"
+  },
+  "cfm": {
+    "en": "Conformative Case/Format",
+    "zh": "根据格(式)"
+  },
+  "cgt": {
+    "en": "Cogitant Register",
+    "zh": "思索域"
+  },
+  "cla": {
+    "en": "Classificative Case/Format",
+    "zh": "分类格(式)"
+  },
+  "clm": {
+    "en": "Climactic Aspect",
+    "zh": "最终体"
+  },
+  "cmd": {
+    "en": "Comedic Bias",
+    "zh": "好笑观"
+  },
+  "cmm": {
+    "en": "Commutative Case/Format",
+    "zh": "交换格(式)"
+  },
+  "cmp": {
+    "en": "Comparative Case/Format",
+    "zh": "对比格(式)"
+  },
+  "cng": {
+    "en": "Contingent Valence",
+    "zh": "接动价"
+  },
+  "cnj": {
+    "en": "Conjectural Illocution",
+    "zh": "假设语为"
+  },
+  "cnr": {
+    "en": "Concursive Case/Format",
+    "zh": "时段格(式)"
+  },
+  "cnt": {
+    "en": "Continuative Aspect",
+    "zh": "继续体"
+  },
+  "cnv": {
+    "en": "Contensive Bias",
+    "zh": "断言观"
+  },
+  "coa": {
+    "en": "Coalescent Affiliation",
+    "zh": "协同属"
+  },
+  "coi": {
+    "en": "Coincidental Bias",
+    "zh": "偶运观"
+  },
+  "con": {
+    "en": "Concessive Case/Format",
+    "zh": "让步格(式)"
+  },
+  "cou": {
+    "en": "Counterfactive Mood",
+    "zh": "违实式"
+  },
+  "cpl": {
+    "en": "Complementary Valence",
+    "zh": "补动价"
+  },
+  "cpt": {
+    "en": "Completive Version",
+    "zh": "完成版"
+  },
+  "cro": {
+    "en": "Corollary Valence",
+    "zh": "各动价"
+  },
+  "crp": {
+    "en": "Corruptive Bias",
+    "zh": "败坏观"
+  },
+  "crr": {
+    "en": "Corrective Bias",
+    "zh": "纠正观"
+  },
+  "crs": {
+    "en": "Contrastive Case/Format",
+    "zh": "对立格(式)"
+  },
+  "csd": {
+    "en": "Considerative Case/Format",
+    "zh": "观念格(式)"
+  },
+  "csl": {
+    "en": "Consolidative Affiliation",
+    "zh": "自然属"
+  },
+  "csm": {
+    "en": "Consumptive Case/Format",
+    "zh": "消耗格(式)"
+  },
+  "css": {
+    "en": "Cessative Aspect",
+    "zh": "停止体"
+  },
+  "csv": {
+    "en": "Constitutive Specification",
+    "zh": "构成述"
+  },
+  "cte": {
+    "en": "Contential Specification",
+    "zh": "内容述"
+  },
+  "ctp": {
+    "en": "Contemptive Bias",
+    "zh": "鄙视观"
+  },
+  "ctv": {
+    "en": "Contemplative Bias",
+    "zh": "思惑观"
+  },
+  "cul": {
+    "en": "Culminative Aspect",
+    "zh": "结局体"
+  },
+  "cvn": {
+    "en": "Conventional Validation",
+    "zh": "公认据"
+  },
+  "cvs": {
+    "en": "Conversive Case/Format",
+    "zh": "若非格(式)"
+  },
+  "dat": {
+    "en": "Dative Case/Format",
+    "zh": "领事格(式)"
+  },
+  "dcc": {
+    "en": "Disconcertive Bias",
+    "zh": "不安观"
+  },
+  "dcl": {
+    "en": "Disclusive Aspect",
+    "zh": "显发体"
+  },
+  "ddc": {
+    "en": "Duplex-Dissimilar-Connected Configuration",
+    "zh": "双异连"
+  },
+  "ddf": {
+    "en": "Duplex-Dissimilar-Fused Configuration",
+    "zh": "双异合"
+  },
+  "dds": {
+    "en": "Duplex-Dissimilar-Separate Configuration",
+    "zh": "双异离"
+  },
+  "dec": {
+    "en": "Declarative Illocution",
+    "zh": "宣示语为"
+  },
+  "dej": {
+    "en": "Dejective Bias",
+    "zh": "沮丧观"
+  },
+  "del": {
+    "en": "Delimitive Extension",
+    "zh": "全限域"
+  },
+  "dem": {
+    "en": "Demonstrative Valence",
+    "zh": "示动价"
+  },
+  "dep": {
+    "en": "Dependent Case/Format",
+    "zh": "依赖格(式)"
+  },
+  "des": {
+    "en": "Desperative Bias",
+    "zh": "无奈观"
+  },
+  "dfc": {
+    "en": "Duplex-Fuzzy-Connected Configuration",
+    "zh": "双混连"
+  },
+  "dfd": {
+    "en": "Diffident Bias",
+    "zh": "羞怯观"
+  },
+  "dff": {
+    "en": "Duplex-Fuzzy-Fused Configuration",
+    "zh": "双混合"
+  },
+  "dfr": {
+    "en": "Deferential Case/Format",
+    "zh": "重视格(式)"
+  },
+  "dfs": {
+    "en": "Duplex-Fuzzy-Separate Configuration",
+    "zh": "双混离"
+  },
+  "dft": {
+    "en": "Deficient Level",
+    "zh": "较低级"
+  },
+  "dir": {
+    "en": "Directive Illocution",
+    "zh": "意使语为"
+  },
+  "dis": {
+    "en": "Dismissive Bias",
+    "zh": "轻淡观"
+  },
+  "dlc": {
+    "en": "Delectative Bias",
+    "zh": "愉悦观"
+  },
+  "dlt": {
+    "en": "Dilatory Aspect",
+    "zh": "久延体"
+  },
+  "dol": {
+    "en": "Dolorous Bias",
+    "zh": "疼痛观"
+  },
+  "dpb": {
+    "en": "Disapprobative Bias",
+    "zh": "反感观"
+  },
+  "dpl": {
+    "en": "Depletive Extension",
+    "zh": "渐消域"
+  },
+  "dpx": {
+    "en": "Duplex Configuration",
+    "zh": "双构型"
+  },
+  "drs": {
+    "en": "Derisive Bias",
+    "zh": "嘲讽观"
+  },
+  "dsc": {
+    "en": "Duplex-Similar-Connected Configuration",
+    "zh": "双似连"
+  },
+  "dsf": {
+    "en": "Duplex-Similar-Fused Configuration",
+    "zh": "双似合"
+  },
+  "dss": {
+    "en": "Duplex-Similar-Separate Configuration",
+    "zh": "双似离"
+  },
+  "dsv": {
+    "en": "Discursive Register",
+    "zh": "直言域"
+  },
+  "dub": {
+    "en": "Dubitative Bias",
+    "zh": "怀疑观"
+  },
+  "dup": {
+    "en": "Duplicative Valence",
+    "zh": "复动价"
+  },
+  "dyn": {
+    "en": "Dynamic Function",
+    "zh": "动态功能"
+  },
+  "eff": {
+    "en": "Effectuative Case/Format",
+    "zh": "使然格(式)"
+  },
+  "elp": {
+    "en": "Elapsive Case/Format",
+    "zh": "经过格(式)"
+  },
+  "end": {
+    "en": "Carrier-End Register",
+    "zh": "载止域"
+  },
+  "epd": {
+    "en": "Expeditive Aspect",
+    "zh": "匆忙体"
+  },
+  "equ": {
+    "en": "Equative Level",
+    "zh": "相等级"
+  },
+  "erg": {
+    "en": "Ergative Case/Format",
+    "zh": "施事格(式)"
+  },
+  "ess": {
+    "en": "Essive Case/Format",
+    "zh": "作为格(式)"
+  },
+  "euh": {
+    "en": "Euphoric Bias",
+    "zh": "狂喜观"
+  },
+  "eup": {
+    "en": "Euphemistic Bias",
+    "zh": "委婉观"
+  },
+  "exa": {
+    "en": "Exasperative Bias",
+    "zh": "恼嘲观"
+  },
+  "exg": {
+    "en": "Exigent Bias",
+    "zh": "紧迫观"
+  },
+  "exm": {
+    "en": "Exemplificative Register",
+    "zh": "举例域"
+  },
+  "exp": {
+    "en": "Experiential Aspect",
+    "zh": "曾经体"
+  },
+  "exs": {
+    "en": "Existential Context",
+    "zh": "存在语境"
+  },
+  "fac": {
+    "en": "Factual Mood",
+    "zh": "事实式"
+  },
+  "flc": {
+    "en": "Fluctuative Phase",
+    "zh": "随机相"
+  },
+  "fnc": {
+    "en": "Functional Context",
+    "zh": "意味语境"
+  },
+  "for": {
+    "en": "Fortuitous Bias",
+    "zh": "顺受观"
+  },
+  "fre": {
+    "en": "Frequentative Phase",
+    "zh": "频繁相"
+  },
+  "frg": {
+    "en": "Fragmentative Phase",
+    "zh": "断续相"
+  },
+  "fsc": {
+    "en": "Fascinative Bias",
+    "zh": "着迷观"
+  },
+  "fun": {
+    "en": "Functive Case/Format",
+    "zh": "方式格(式)"
+  },
+  "g": {
+    "en": "Agglomerative Perspective",
+    "zh": "类聚界"
+  },
+  "gen": {
+    "en": "Genitive Case/Format",
+    "zh": "生有格(式)"
+  },
+  "gra": {
+    "en": "Graduative Extension",
+    "zh": "渐长域"
+  },
+  "grt": {
+    "en": "Gratificative Bias",
+    "zh": "满意观"
+  },
+  "hab": {
+    "en": "Habitual Aspect",
+    "zh": "习惯体"
+  },
+  "hor": {
+    "en": "Hortative Illocution",
+    "zh": "但愿语为"
+  },
+  "hyp": {
+    "en": "Hypothetical Mood",
+    "zh": "假设式"
+  },
+  "icp": {
+    "en": "Inceptive Extension",
+    "zh": "起始域"
+  },
+  "ics": {
+    "en": "Incessative Aspect",
+    "zh": "持续体"
+  },
+  "idg": {
+    "en": "Indignative Bias",
+    "zh": "愠怒观"
+  },
+  "idp": {
+    "en": "Interdependent Case/Format",
+    "zh": "相依格(式)"
+  },
+  "ifr": {
+    "en": "Inferior Level",
+    "zh": "最低级"
+  },
+  "ift": {
+    "en": "Infatuative Bias",
+    "zh": "迷恋观"
+  },
+  "ima": {
+    "en": "Imaginary Validation",
+    "zh": "想象据"
+  },
+  "imd": {
+    "en": "Intermediative Aspect",
+    "zh": "某刻体"
+  },
+  "imm": {
+    "en": "Imminent Aspect",
+    "zh": "将近体"
+  },
+  "ind": {
+    "en": "Inducive Case/Format",
+    "zh": "自发格(式)"
+  },
+  "inf": {
+    "en": "Inferential Validation",
+    "zh": "推论据"
+  },
+  "inv": {
+    "en": "Intrative Case/Format",
+    "zh": "起止格(式)"
+  },
+  "ipl": {
+    "en": "Implicative Bias",
+    "zh": "当然观"
+  },
+  "ipt": {
+    "en": "Impatient Bias",
+    "zh": "催促观"
+  },
+  "irg": {
+    "en": "Interrogative Illocution",
+    "zh": "询问语为"
+  },
+  "irl": {
+    "en": "Interrelative Case/Format",
+    "zh": "相对格(式)"
+  },
+  "iro": {
+    "en": "Ironic Bias",
+    "zh": "讽刺观"
+  },
+  "irp": {
+    "en": "Interruptive Aspect",
+    "zh": "中断体"
+  },
+  "isp": {
+    "en": "Insipid Bias",
+    "zh": "乏味观"
+  },
+  "itc": {
+    "en": "Intercommutative Aspect",
+    "zh": "回施体"
+  },
+  "itm": {
+    "en": "Intermittent Phase",
+    "zh": "间歇相"
+  },
+  "itp": {
+    "en": "Interpretative Case/Format",
+    "zh": "诠释格(式)"
+  },
+  "itr": {
+    "en": "Iterative Phase",
+    "zh": "点复相"
+  },
+  "itu": {
+    "en": "Intuitive Validation",
+    "zh": "直觉据"
+  },
+  "ivd": {
+    "en": "Invidious Bias",
+    "zh": "不满观"
+  },
+  "lim": {
+    "en": "Limitative Aspect",
+    "zh": "及时体"
+  },
+  "loc": {
+    "en": "Locative Case/Format",
+    "zh": "位格(式)"
+  },
+  "m": {
+    "en": "Monadic Perspective",
+    "zh": "个例界"
+  },
+  "man": {
+    "en": "Mandatory Bias",
+    "zh": "强制观"
+  },
+  "max": {
+    "en": "Maximal Level",
+    "zh": "最大级"
+  },
+  "mdc": {
+    "en": "Multiplex-Dissimilar-Connected Configuration",
+    "zh": "复异连"
+  },
+  "mdf": {
+    "en": "Multiplex-Dissimilar-Fused Configuration",
+    "zh": "复异合"
+  },
+  "mds": {
+    "en": "Multiplex-Dissimilar-Separate Configuration",
+    "zh": "复异离"
+  },
+  "mfc": {
+    "en": "Multiplex-Fuzzy-Connected Configuration",
+    "zh": "复混连"
+  },
+  "mff": {
+    "en": "Multiplex-Fuzzy-Fused Configuration",
+    "zh": "复混合"
+  },
+  "mfs": {
+    "en": "Multiplex-Fuzzy-Separate Configuration",
+    "zh": "复混离"
+  },
+  "min": {
+    "en": "Minimal Level",
+    "zh": "最小级"
+  },
+  "mnf": {
+    "en": "Manifestive Bias",
+    "zh": "明示观"
+  },
+  "mno": {
+    "en": "Monoactive Valence",
+    "zh": "独动价"
+  },
+  "msc": {
+    "en": "Multiplex-Similar-Connected Configuration",
+    "zh": "复似连"
+  },
+  "msf": {
+    "en": "Multiplex-Similar-Fused Configuration",
+    "zh": "复似合"
+  },
+  "mss": {
+    "en": "Multiplex-Similar-Separate Configuration",
+    "zh": "复似离"
+  },
+  "mtv": {
+    "en": "Motive Aspect",
+    "zh": "去往体"
+  },
+  "n": {
+    "en": "Nomic Perspective",
+    "zh": "宇宙界"
+  },
+  "nam": {
+    "en": "Naming Adjunct",
+    "zh": "名小词"
+  },
+  "nav": {
+    "en": "Navigative Case/Format",
+    "zh": "路径格(式)"
+  },
+  "nrm": {
+    "en": "Normal Essence",
+    "zh": "正常本质"
+  },
+  "nrr": {
+    "en": "Narrative Register",
+    "zh": "叙事域"
+  },
+  "obj": {
+    "en": "Objective Specification",
+    "zh": "对象述"
+  },
+  "obs": {
+    "en": "Observational Validation",
+    "zh": "观察据"
+  },
+  "ogn": {
+    "en": "Originative Case/Format",
+    "zh": "来源格(式)"
+  },
+  "opt": {
+    "en": "Optimal Bias",
+    "zh": "夸张观"
+  },
+  "ori": {
+    "en": "Orientative Case/Format",
+    "zh": "定向格(式)"
+  },
+  "par": {
+    "en": "Partitive Case/Format",
+    "zh": "部分格(式)"
+  },
+  "pau": {
+    "en": "Pausal Aspect",
+    "zh": "暂停体"
+  },
+  "pcl": {
+    "en": "Preclusive Aspect",
+    "zh": "专一体"
+  },
+  "pcr": {
+    "en": "Postcursive Case/Format",
+    "zh": "之后格(式)"
+  },
+  "pcs": {
+    "en": "Precessive Aspect",
+    "zh": "刚才体"
+  },
+  "pct": {
+    "en": "Punctual Phase",
+    "zh": "点瞬相"
+  },
+  "pcv": {
+    "en": "Precursive Case/Format",
+    "zh": "之前格(式)"
+  },
+  "pdc": {
+    "en": "Productive Case/Format",
+    "zh": "作者格(式)"
+  },
+  "per": {
+    "en": "Periodic Case/Format",
+    "zh": "时期格(式)"
+  },
+  "pes": {
+    "en": "Pessimistic Bias",
+    "zh": "悲观观"
+  },
+  "phr": {
+    "en": "Phrasal Adjunct",
+    "zh": "短语小词"
+  },
+  "plm": {
+    "en": "Prolimitive Case/Format",
+    "zh": "到时格(式)"
+  },
+  "pmp": {
+    "en": "Preemptive Aspect",
+    "zh": "首发体"
+  },
+  "pnt": {
+    "en": "Parenthetical Register",
+    "zh": "附注域"
+  },
+  "pos": {
+    "en": "Possessive Case/Format",
+    "zh": "暂有格(式)"
+  },
+  "pot": {
+    "en": "Potentiative Illocution",
+    "zh": "祈愿语为"
+  },
+  "ppr": {
+    "en": "Preparatory Aspect",
+    "zh": "预备体"
+  },
+  "ppt": {
+    "en": "Propitious Bias",
+    "zh": "奇异观"
+  },
+  "ppv": {
+    "en": "Propositive Bias",
+    "zh": "提议观"
+  },
+  "ppx": {
+    "en": "Perplexive Bias",
+    "zh": "困惘观"
+  },
+  "prc": {
+    "en": "Processual Version",
+    "zh": "进程版"
+  },
+  "prg": {
+    "en": "Progressive Aspect",
+    "zh": "进行体"
+  },
+  "prl": {
+    "en": "Parallel Valence",
+    "zh": "共动价"
+  },
+  "pro": {
+    "en": "Prolapsive Case/Format",
+    "zh": "时长格(式)"
+  },
+  "prp": {
+    "en": "Proprietive Case/Format",
+    "zh": "物主格(式)"
+  },
+  "prs": {
+    "en": "Prospective Aspect",
+    "zh": "展望体"
+  },
+  "prx": {
+    "en": "Proximal Extension",
+    "zh": "近限域"
+  },
+  "psc": {
+    "en": "Prosaic Bias",
+    "zh": "平淡观"
+  },
+  "psm": {
+    "en": "Presumptive Bias",
+    "zh": "推定观"
+  },
+  "ptc": {
+    "en": "Protractive Aspect",
+    "zh": "延长体"
+  },
+  "pti": {
+    "en": "Participative Valence",
+    "zh": "参动价"
+  },
+  "pup": {
+    "en": "Purportive Validation",
+    "zh": "声称据"
+  },
+  "pur": {
+    "en": "Purposive Case/Format",
+    "zh": "意图格(式)"
+  },
+  "quo": {
+    "en": "Quotative Adjunct",
+    "zh": "引小词"
+  },
+  "rac": {
+    "en": "Reactive Bias",
+    "zh": "意外观"
+  },
+  "rcp": {
+    "en": "Reciprocal Valence",
+    "zh": "互动价"
+  },
+  "rct": {
+    "en": "Recurrent Phase",
+    "zh": "反复相"
+  },
+  "rec": {
+    "en": "Recollective Validation",
+    "zh": "回忆据"
+  },
+  "reg": {
+    "en": "Regulative Aspect",
+    "zh": "规律体"
+  },
+  "rep": {
+    "en": "Repetitive Phase",
+    "zh": "重复相"
+  },
+  "rfl": {
+    "en": "Reflective Bias",
+    "zh": "表观观"
+  },
+  "rgr": {
+    "en": "Regressive Aspect",
+    "zh": "重返体"
+  },
+  "rpr": {
+    "en": "Reportive Validation",
+    "zh": "报告据"
+  },
+  "rps": {
+    "en": "Representational Context",
+    "zh": "喻意语境"
+  },
+  "rpu": {
+    "en": "Repulsive Bias",
+    "zh": "厌恶观"
+  },
+  "rpv": {
+    "en": "Representative Essence",
+    "zh": "假想本质"
+  },
+  "rsg": {
+    "en": "Resignative Bias",
+    "zh": "弃绝观"
+  },
+  "rsl": {
+    "en": "Resultative Case/Format",
+    "zh": "结果格(式)"
+  },
+  "rsm": {
+    "en": "Resumptive Aspect",
+    "zh": "接续体"
+  },
+  "rtr": {
+    "en": "Retrospective Aspect",
+    "zh": "回顾体"
+  },
+  "rvl": {
+    "en": "Revelative Bias",
+    "zh": "发现观"
+  },
+  "sat": {
+    "en": "Satiative Bias",
+    "zh": "满足观"
+  },
+  "sbe": {
+    "en": "Subequative Level",
+    "zh": "低等级"
+  },
+  "sel": {
+    "en": "Selective Case/Format",
+    "zh": "每逢格(式)"
+  },
+  "sgs": {
+    "en": "Suggestive Bias",
+    "zh": "建议观"
+  },
+  "sit": {
+    "en": "Situative Case/Format",
+    "zh": "处境格(式)"
+  },
+  "skp": {
+    "en": "Skeptical Bias",
+    "zh": "质疑观"
+  },
+  "slf:ben": {
+    "en": "Beneficial to Self Effect",
+    "zh": "利己效"
+  },
+  "slf:det": {
+    "en": "Detrimental to Self Effect",
+    "zh": "害己效"
+  },
+  "smm": {
+    "en": "Summative Aspect",
+    "zh": "已然体"
+  },
+  "sol": {
+    "en": "Solicitative Bias",
+    "zh": "请催观"
+  },
+  "spc": {
+    "en": "Speculative Mood",
+    "zh": "推测式"
+  },
+  "spf": {
+    "en": "Specificative Register",
+    "zh": "详述域"
+  },
+  "spl": {
+    "en": "Superlative Level",
+    "zh": "最高级"
+  },
+  "spq": {
+    "en": "Superequative Level",
+    "zh": "高等级"
+  },
+  "sqn": {
+    "en": "Sequential Aspect",
+    "zh": "依序体"
+  },
+  "sta": {
+    "en": "Stative Function",
+    "zh": "静态功能"
+  },
+  "stm": {
+    "en": "Stimulative Case/Format",
+    "zh": "刺激格(式)"
+  },
+  "stu": {
+    "en": "Stupefactive Bias",
+    "zh": "恍然观"
+  },
+  "sub": {
+    "en": "Subjunctive Mood",
+    "zh": "虚拟式"
+  },
+  "sur": {
+    "en": "Surpassive Level",
+    "zh": "较高级"
+  },
+  "tfm": {
+    "en": "Transformative Case/Format",
+    "zh": "转化格(式)"
+  },
+  "tmp": {
+    "en": "Temporary Aspect",
+    "zh": "暂时体"
+  },
+  "tns": {
+    "en": "Transitional Aspect",
+    "zh": "过渡体"
+  },
+  "tra": {
+    "en": "Transmissive Case/Format",
+    "zh": "蒙受格(式)"
+  },
+  "trd": {
+    "en": "Tardative Aspect",
+    "zh": "减退体"
+  },
+  "trm": {
+    "en": "Terminative Case/Format",
+    "zh": "目标格(式)"
+  },
+  "trp": {
+    "en": "Trepidative Bias",
+    "zh": "惊恐观"
+  },
+  "tsp": {
+    "en": "Transpositive Case/Format",
+    "zh": "代表格(式)"
+  },
+  "unk": {
+    "en": "Unknown Benefit Effect",
+    "zh": "未知效"
+  },
+  "upx": {
+    "en": "Uniplex Configuration",
+    "zh": "单构型"
+  },
+  "usp": {
+    "en": "Unspecified Validation",
+    "zh": "未定据"
+  },
+  "vac": {
+    "en": "Vacillative Phase",
+    "zh": "摇摆相"
+  },
+  "var": {
+    "en": "Variative Affiliation",
+    "zh": "分化属"
+  },
+  "ver": {
+    "en": "Verificative Illocution",
+    "zh": "确认语为"
+  },
+  "vex": {
+    "en": "Vexative Bias",
+    "zh": "恼火观"
+  },
+  "voc": {
+    "en": "Vocative Case/Format",
+    "zh": "呼格(式)"
+  },
+  "xpd": {
+    "en": "Expenditive Aspect",
+    "zh": "耗时体"
+  },
+  "t1": {
+    "en": "Type-1 Concatenation",
+    "zh": "甲型联接"
+  },
+  "t2": {
+    "en": "Type-2 Concatenation",
+    "zh": "乙型联接"
+  },
+  "s0": {
+    "en": "Stem 0",
+    "zh": "词干零"
+  },
+  "s1": {
+    "en": "Stem 1",
+    "zh": "词干一"
+  },
+  "s2": {
+    "en": "Stem 2",
+    "zh": "词干二"
+  },
+  "s3": {
+    "en": "Stem 3",
+    "zh": "词干三"
+  },
+  "prn": {
+    "en": "Pertinential Case/Format",
+    "zh": "关于格(式)"
+  },
+  "dsp": {
+    "en": "Descriptive Case/Format",
+    "zh": "描述格(式)"
+  },
+  "cor": {
+    "en": "Correlative Case/Format",
+    "zh": "相关格(式)"
+  },
+  "cps": {
+    "en": "Compositive Case/Format",
+    "zh": "成分格(式)"
+  },
+  "com": {
+    "en": "Comitative Case/Format",
+    "zh": "伴随格(式)"
+  },
+  "utl": {
+    "en": "Utilitative Case/Format",
+    "zh": "持用格(式)"
+  },
+  "prd": {
+    "en": "Predicative Case/Format",
+    "zh": "基于格(式)"
+  },
+  "rlt": {
+    "en": "Relative Case/Format",
+    "zh": "关系格(式)"
+  },
+  "u-": {
+    "en": "Uniplex",
+    "zh": "单构"
+  },
+  "d-": {
+    "en": "Duplex",
+    "zh": "双构"
+  },
+  "m-": {
+    "en": "Multiplex",
+    "zh": "复构"
+  },
+  "-s-": {
+    "en": "Similar",
+    "zh": "相似"
+  },
+  "-d-": {
+    "en": "Dissimilar",
+    "zh": "各异"
+  },
+  "-f-": {
+    "en": "Fuzzy",
+    "zh": "含混"
+  },
+  "-s": {
+    "en": "Separate",
+    "zh": "相离"
+  },
+  "-c": {
+    "en": "Connected",
+    "zh": "相连"
+  },
+  "-f": {
+    "en": "Fused",
+    "zh": "相合"
+  }
+}

@@ -1,0 +1,471 @@
+@use 'sass:list';
+
+div[class^="table-"] {
+  margin: auto;
+
+  table td {
+    text-align: center;
+  }
+}
+
+.table-2,
+.table-5,
+.table-11 {
+  width: 80%;
+}
+
+$table-column-widths: (
+  table-1: (3%, 6%, 6%, 10%, 6%, 6%, 6%, 6%, 6%, 6%, 6%, 6%, 6%),
+  table-2: (5%, 5%, 5%, 5%),
+  table-3: (10%, 10%, 10%, 10%, 10%),
+  table-4: (3%, 6%, 18%, 16%),
+  table-5: (20%, 30%, 30%),
+  table-6: (25%, 25%, 25%),
+  table-7: (12%, 18%, 17.5%, 17.5%, 17.5%, 17.5%),
+  table-8: (3%, 10%, 15%, 10%),
+  table-9: (10%, 15%, 15%, 15%, 40%),
+  table-10: (50%, 50%),
+  table-12: (auto, 10%, null, 10%, null, 10%, 10%)
+);
+
+@each $class-name, $widths in $table-column-widths {
+  .#{$class-name} {
+    @for $i from 1 through list.length($widths) {
+      $w: list.nth($widths, $i);
+
+      @if $w !=null {
+
+        table th:nth-child(#{$i}),
+        table td:nth-child(#{$i}) {
+          width: $w;
+        }
+      }
+    }
+  }
+}
+
+/* 滚动容器 */
+#markdown-content .table-scroll {
+  overflow: hidden;
+  border-radius: var(--table-radius);
+  border: 1px solid var(--table-divider);
+  background: var(--table-bg);
+}
+
+#markdown-content .table-scroll:focus-visible {
+  outline: 2px solid var(--vp-c-accent);
+  outline-offset: -2px;
+}
+
+/* ==========================================
+   表格基础样式 (利用 #markdown-content 提升权重)
+   ========================================== */
+#markdown-content .table-scroll>table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+  background: transparent;
+
+  /* 消除主题斑马纹 */
+  tbody tr,
+  tbody td,
+  tbody th {
+    background: transparent;
+  }
+
+  th,
+  td {
+    border: 0;
+    border-bottom: 1px solid var(--table-divider);
+    border-right: 1px solid var(--table-divider);
+    padding: 10px 14px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.45;
+    transition: background 0.15s ease;
+    border-radius: 0;
+  }
+
+  tr>*:last-child {
+    border-right: 0;
+  }
+
+  tr:last-child>* {
+    border-bottom: 0;
+  }
+
+  /* 统一表头浅紫 */
+  thead th,
+  tbody th {
+    background: var(--table-header);
+    font-weight: 700;
+    color: var(--vp-c-text-1);
+  }
+
+  /* 单格局部悬停高亮 */
+  tbody tr> :is(th, td):hover {
+    background: var(--table-cross-strong);
+  }
+}
+
+/* 图例与标头条 */
+.table-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 12px;
+  padding: 7px 12px;
+  border: 1px solid var(--table-divider);
+  border-bottom: 0;
+  border-radius: var(--table-radius) var(--table-radius) 0 0;
+  background: var(--table-header);
+  color: var(--table-text-mute);
+  font-size: 11px;
+}
+
+.table-legend__item {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  gap: 5px;
+}
+
+.table-legend+.table-scroll {
+  border-top: 0;
+  border-radius: 0 0 var(--table-radius) var(--table-radius);
+}
+
+.table-caption {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 10px;
+  margin-top: 1.5rem;
+  padding: 9px 14px;
+  border: 1px solid var(--table-divider);
+  border-bottom: 0;
+  border-radius: var(--table-radius) var(--table-radius) 0 0;
+  background: var(--table-header);
+}
+
+.table-caption__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.table-caption__title {
+  margin: 0;
+  font-size: 0.95em;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.table-caption__sub {
+  margin-top: 2px;
+  color: var(--table-text-mute);
+  font-size: 11px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.table-caption__type {
+  flex: none;
+  margin-left: auto;
+  padding: 2px 7px;
+  border: 1px solid var(--table-divider);
+  border-radius: 999px;
+  color: var(--table-text-mute);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+caption.table-caption-src {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.table-caption+.table-legend {
+  border-top: 1px solid var(--table-divider);
+  border-radius: 0;
+}
+
+.table-caption+.table-scroll {
+  border-top: 1px solid var(--table-divider);
+  border-radius: 0 0 var(--table-radius) var(--table-radius);
+}
+
+/* Tabs 标题 */
+.tabs-caption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 1.5rem 0 0;
+  padding: 9px 14px;
+  border: 1px solid var(--vp-c-border);
+  border-bottom: 0;
+  border-radius: var(--tab-border-radius, 0.5rem) var(--tab-border-radius, 0.5rem) 0 0;
+  background: var(--tab-c-bg-nav, var(--vp-c-grey-bg));
+}
+
+.tabs-caption__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tabs-caption__title {
+  margin: 0;
+  font-size: 0.95em;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.tabs-caption__sub {
+  margin-top: 2px;
+  color: var(--table-text-mute);
+  font-size: 11px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabs-caption__type {
+  flex: none;
+  margin-left: auto;
+  padding: 2px 7px;
+  border: 1px solid var(--table-divider);
+  border-radius: 999px;
+  color: var(--table-text-mute);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.tabs-caption+.vp-tabs {
+  margin-top: 0;
+  border-top: 0;
+}
+
+.tabs-caption+.vp-tabs .vp-tabs-nav {
+  border-top: 1px solid var(--vp-c-border);
+  border-radius: 0;
+}
+
+/* ==========================================
+   Tabs 融合 (is-sheet) - 纯精准选择器覆盖
+   ========================================== */
+.tabs-caption.is-sheet {
+  border-color: var(--table-divider);
+  border-bottom: 0;
+  border-radius: var(--table-radius) var(--table-radius) 0 0;
+  background: var(--table-header);
+}
+
+/* 利用 ID + 多类名提升权重，干掉 table-scroll 的边框 */
+#markdown-content .vp-tabs.is-sheet .table-scroll,
+#markdown-content .vp-tabs.is-sheet .table-scroll>table {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#markdown-content .vp-tabs.is-sheet .table-scroll {
+  width: 100%;
+  display: block;
+}
+
+#markdown-content .vp-tabs.is-sheet table {
+  width: 100%;
+  display: table;
+}
+
+.vp-tabs.is-sheet .table-manner table th:nth-child(1),
+.vp-tabs.is-sheet .table-manner table td:nth-child(1) {
+  width: 46%;
+}
+
+/* 解除裁剪，解救 Tooltip */
+#markdown-content .vp-tabs.is-sheet,
+#markdown-content .vp-tabs.is-sheet .vp-tab,
+#markdown-content .vp-tabs.is-sheet .table-scroll {
+  overflow: visible;
+}
+
+/* 三明治拼接逻辑 */
+.tabs-caption.is-sheet+.table-legend {
+  border-top: 1px solid var(--table-divider);
+  border-bottom: 0;
+  border-radius: 0;
+  background: var(--table-header);
+}
+
+.tabs-caption.is-sheet+.vp-tabs.is-sheet,
+.tabs-caption.is-sheet+.table-legend+.vp-tabs.is-sheet {
+  margin-top: 0;
+  border-top: 0;
+  border-radius: 0 0 var(--table-radius) var(--table-radius);
+}
+
+.tabs-caption.is-sheet+.vp-tabs.is-sheet .vp-tabs-nav,
+.tabs-caption.is-sheet+.table-legend+.vp-tabs.is-sheet .vp-tabs-nav {
+  border-top: 1px solid var(--table-divider);
+  border-radius: 0;
+}
+
+.vp-tabs.is-sheet {
+  border: 1px solid var(--table-divider);
+  background: var(--table-bg);
+}
+
+.vp-tabs.is-sheet .vp-tabs-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--table-divider);
+  border-radius: 0;
+  background: var(--table-header);
+}
+
+.vp-tabs.is-sheet .vp-tab-nav {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 0;
+  color: var(--table-text-mute);
+  font-weight: 600;
+}
+
+.vp-tabs.is-sheet .vp-tab-nav:hover,
+.vp-tabs.is-sheet .vp-tab-nav.active {
+  color: var(--vp-c-text);
+}
+
+.vp-tabs.is-sheet .vp-tab-nav.active {
+  margin-bottom: -1px;
+  padding-bottom: 10px;
+  background: var(--table-bg);
+}
+
+.vp-tabs.is-sheet .vp-tab {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.vp-tab-nav mark {
+  margin-inline-end: 6px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--vp-c-accent) 14%, transparent);
+  color: var(--vp-c-accent);
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.vp-tab-nav:last-child mark {
+  margin-inline-end: 0;
+}
+
+.vp-tab-nav[data-em="1"] {
+  color: var(--vp-c-accent);
+}
+
+.vp-tab-nav[data-em="1"].active {
+  box-shadow: inset 0 2px 0 var(--vp-c-accent);
+}
+
+table tr.is-zero>* {
+  border-top: 2px solid var(--table-divider);
+}
+
+table tr.is-zero>th:first-child {
+  box-shadow: inset 3px 0 0 var(--vp-c-accent);
+}
+
+/* 附注模块 */
+.ca-notes-grid {
+  margin-top: 1.5rem;
+  background: var(--vp-c-bg-soft);
+  border-left: 4px solid var(--vp-c-accent);
+  border-radius: 0 8px 8px 0;
+  padding: 20px;
+  font-size: 0.9em;
+
+  .z-sub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+    font-family: var(--font-family-mono);
+
+    @media (max-width: 600px) {
+      grid-template-columns: 1fr;
+    }
+
+    .z-sub-item {
+      background: var(--vp-c-bg);
+      padding: 8px;
+      border-radius: 4px;
+      border: 1px solid var(--vp-c-divider);
+      text-align: center;
+    }
+  }
+}
+
+/* 打印：表头续页、行不截断、滚动容器展开 */
+@media print {
+  #markdown-content {
+    .table-scroll {
+      overflow: visible;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    .table-scroll>table {
+      min-width: 0;
+    }
+
+    .table-caption {
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    table thead {
+      display: table-header-group;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+  }
+}

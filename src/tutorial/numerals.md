@@ -4,111 +4,48 @@ title: 数词应用
 
 数字读法是用上述构形词加以下所需变化：
 
-基位数（百-万-亿…）用部分格（-ui），随后较大数（1\~99）用伴随格（-ëi+ʼ-），较小数（1\~99）加 <abbr>COO</abbr> 词缀「附加並列」(-ň)。
+基位数（百-万-亿…）用部分格（-ui），随后较大数（1\~99）用伴随格（-ëi+ʼ-），较小数（1\~99）加 <Term code="coo" /> 词缀「附加並列」(-ň)。
 
 超过 199 的数常省略 wa<b>gz</b>ui（百-部分格），类似英语口语习惯说<q>three twelve</q>代替<q>three hundred and twelve</q>。但 New Ithkuil 里这种省略是首选，wagzui 只出现在较大数目中为免模糊。
 
 例：
 
 <div class="indent">
-  <dl class="gloss">
-    <dt>ksalirsa</dt>
-    <dd>S1​-“set​/group of two entities”​-TNX​/4₁</dd>
-    <dd>42</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>(gzalui)</dt>
-    <dd>S1​-“set​/group of hundred entities”​-PAR</dd>
-    <dd>百</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>walẓärs</dt>
-    <dd>S1​-“set​/group of nine entities”​-TNX​/2₁</dd>
-    <dd>29</dd>
-  </dl>
-  <div class="glend">42,29 或 4229</div>
+  <GlossGroup :quote="false">
+    <GlossEntry word="ksalirsa" gloss="S1​-“set​/group of two entities”​-TNX​/4₁" meaning="42" />
+    <GlossEntry word="(gzalui)" gloss="S1​-“set​/group of hundred entities”​-PAR" meaning="百" />
+    <GlossEntry word="walẓärs" gloss="S1​-“set​/group of nine entities”​-TNX​/2₁" meaning="29" />
+    <template #translation>42,29 或 4229</template>
+  </GlossGroup>
   <div class="expln">四<sub>十</sub>二（百）廿九</div>
-  <dl class="gloss">
-    <dt>cpalärsa</dt>
-    <dd>S1​-“set​/group of six entities”​-TNX​/2₁</dd>
-    <dd>26</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>wapcui</dt>
-    <dd>S1​-“set​/group of myriad entities”​-PAR</dd>
-    <dd>万</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>wansorsëʼi</dt>
-    <dd>S1​-“set​/group of seven entities”​-TNX​/7₁​-COM</dd>
-    <dd>带77</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>(gzalui)</dt>
-    <dd>S1​-“set​/group of hundred entities”​-PAR</dd>
-    <dd>百</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>cpalörs</dt>
-    <dd>S1​-“set​/group of six entities”​-TNX​/6₁</dd>
-    <dd>66</dd>
-  </dl>
-  <div class="glend">26,77,66 或 26,7766</div>
+  <GlossGroup :quote="false">
+    <GlossEntry word="cpalärsa" gloss="S1​-“set​/group of six entities”​-TNX​/2₁" meaning="26" />
+    <GlossEntry word="wapcui" gloss="S1​-“set​/group of myriad entities”​-PAR" meaning="万" />
+    <GlossEntry word="wansorsëʼi" gloss="S1​-“set​/group of seven entities”​-TNX​/7₁​-COM" meaning="带77" />
+    <GlossEntry word="(gzalui)" gloss="S1​-“set​/group of hundred entities”​-PAR" meaning="百" />
+    <GlossEntry word="cpalörs" gloss="S1​-“set​/group of six entities”​-TNX​/6₁" meaning="66" />
+    <template #translation>26,77,66 或 26,7766</template>
+  </GlossGroup>
   <div class="expln">廿六 万 [带]七<sub>十</sub>七（百）六<sub>十</sub>六</div>
-  <dl class="gloss">
-    <dt>wallärsa</dt>
-    <dd>S1​-“set​/group of one”​-TNX​/2₁</dd>
-    <dd>21</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>gzalui</dt>
-    <dd>S1​-“set​/group of hundred entities”​-PAR</dd>
-    <dd>百</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>wapcui</dt>
-    <dd>S1​-“set​/group of myriad entities”​-PAR</dd>
-    <dd>万</dd>
-  </dl>
-  <div class="glend">21,00,00,00 或 2100,0000</div>
+  <GlossGroup :quote="false">
+    <GlossEntry word="wallärsa" gloss="S1​-“set​/group of one”​-TNX​/2₁" meaning="21" />
+    <GlossEntry word="gzalui" gloss="S1​-“set​/group of hundred entities”​-PAR" meaning="百" />
+    <GlossEntry word="wapcui" gloss="S1​-“set​/group of myriad entities”​-PAR" meaning="万" />
+    <template #translation>21,00,00,00 或 2100,0000</template>
+  </GlossGroup>
   <div class="expln">廿一 百 万 (这里不能省略wagzui)</div>
-  <dl class="gloss">
-    <dt>ksalorsa</dt>
-    <dd>72</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>gzalui</dt>
-    <dd>百</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>walẓorsüň</dt>
-    <dd>又79</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>akẓalui</dt>
-    <dd>亿</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>zaʼlëi</dt>
-    <dd>带3</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>gzalui</dt>
-    <dd>百</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>zalëirsüň</dt>
-    <dd>又53</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>apcalui</dt>
-    <dd>万</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>pšaʼlersëi vralörsüň</dt>
-    <dd>带3460</dd>
-  </dl>
-  <div class="glend">72,79,03,53,34,60 或 7279,0353,3460</div>
+  <GlossGroup :quote="false">
+    <GlossEntry word="ksalorsa" gloss="72" />
+    <GlossEntry word="gzalui" gloss="百" />
+    <GlossEntry word="walẓorsüň" gloss="又79" />
+    <GlossEntry word="akẓalui" gloss="亿" />
+    <GlossEntry word="zaʼlëi" gloss="带3" />
+    <GlossEntry word="gzalui" gloss="百" />
+    <GlossEntry word="zalëirsüň" gloss="又53" />
+    <GlossEntry word="apcalui" gloss="万" />
+    <GlossEntry word="pšaʼlersëi vralörsüň" gloss="带3460" />
+    <template #translation>72,79,03,53,34,60 或 7279,0353,3460</template>
+  </GlossGroup>
   <div class="glend">七<sub>十</sub>二 百 又 七<sub>十</sub>九 亿 [带] 三 百 又 五<sub>十</sub>三 万 [带] 卅四 六十</div>
 </div>
 
@@ -282,7 +219,7 @@ $N^{3^{27}}$ -osduosduosd-
 
 1. 将它们分成每四个一组；
 2. 将分节号替换成相应的百的偶数幂（可参见上表）；
-3. 将数字转换成构形词，并分别为较大两位和较小两位增加伴随格 <abbr>COM</abbr> 和 <abbr>COO/8</abbr> 词缀（如有必要则增加 <abbr>COM</abbr> 以避免外部音渡）；如果没有较大两位，直接使用伴随格代替；如果没有较小两位，插入 wogzui；如果两者都为空，直接连带其单位数消失（注意，默认省略 wogzui，以及**最大数不用伴随格**）；
+3. 将数字转换成构形词，并分别为较大两位和较小两位增加伴随格 <Term code="com" /> 和 <Term code="COO/8" /> 词缀（如有必要则增加 <Term code="com" /> 以避免外部音渡）；如果没有较大两位，直接使用伴随格代替；如果没有较小两位，插入 wogzui；如果两者都为空，直接连带其单位数消失（注意，默认省略 wogzui，以及**最大数不用伴随格**）；
 4. 调整语音细节，避免单词边界模糊。
 
 ----
@@ -310,29 +247,21 @@ $N^{3^{27}}$ -osduosduosd-
 
 数词用来表示有几个东西时，该名词用部分格，因数词本身是作为数目表达的「中心词」。如「十二个盒子」在 New Ithkuil 里是「盒子的 12 个」，或更自然点是「盒子的一打」：waksarsa waskui。
 
-数词作为独立构形词的另一个句法作用是，一个数字可用作标签或标识符，比如「216房」。数字的这种用法不太像是次序性的（否则会用到「序数词」，即每个数词词根的词干三），倒像是编制性的（像旅馆房间号码的三维阵列）。New Ithkuil 表达这种编制式标签用关系格 <abbr>RLT</abbr>或作为格 <abbr>ESS</abbr>，二者的选择取决于是为了跟其他同类区分还是纯为命名引用：
+数词作为独立构形词的另一个句法作用是，一个数字可用作标签或标识符，比如「216房」。数字的这种用法不太像是次序性的（否则会用到「序数词」，即每个数词词根的词干三），倒像是编制性的（像旅馆房间号码的三维阵列）。New Ithkuil 表达这种编制式标签用关系格 <Term code="rlt" />或作为格 <Term code="ess" />，二者的选择取决于是为了跟其他同类区分还是纯为命名引用：
 
 <div class="indent">
-  <dl class="gloss">
-    <dt>wasřa</dt>
-    <dd>S1​-“room​/chamber”</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>woksarsuʼu (或 oksalaʼrsu)</dt>
-    <dd>S0​-“two”​-TNX​/1₁​-RLT</dd>
-  </dl>
+  <GlossTable>
+    <GlossEntry word="wasřa" gloss="S1​-“room​/chamber”" />
+    <GlossEntry word="woksarsuʼu (或 oksalaʼrsu)" gloss="S0​-“two”​-TNX​/1₁​-RLT" />
+  </GlossTable>
   <div class="expln">十二号房 [而不是其他号码的房]</div>
 </div>
 
 <div class="indent">
-  <dl class="gloss">
-    <dt>wasřa</dt>
-    <dd>S1​-“room​/chamber”</dd>
-  </dl>
-  <dl class="gloss">
-    <dt>woksarseʼi (或 oksalaʼrsei)</dt>
-    <dd>S0​-“two”​-TNX​/1₁​-ESS</dd>
-  </dl>
+  <GlossTable>
+    <GlossEntry word="wasřa" gloss="S1​-“room​/chamber”" />
+    <GlossEntry word="woksarseʼi (或 oksalaʼrsei)" gloss="S0​-“two”​-TNX​/1₁​-ESS" />
+  </GlossTable>
   <div class="expln">十二号房 [仅为命名引用]</div>
 </div>
 
@@ -358,12 +287,12 @@ $N^{3^{27}}$ -osduosduosd-
 * ẓal a199999999ala warrui lu :: 我看向 19,9999,9999 只猫。
 * lu ẓal ášyäda wa100ene warrui :: 是我看到养了 100 只猫。
 
-* a1000arkta :: 一千成员构成的集合 + <abbr>COA.MSC.PRX</abbr>
+* a1000arkta :: 一千成员构成的集合 + <Term code="COA.MSC.PRX" />
 * a1000ačhassa :: 一对极其可爱的一千成员构成的集合
 
 @tab 功能·详述·语境·词干·版本·联接
 
-* u576584uosa : 第 57,6584 个 + <abbr>DYN.CSV.RPS​-DPX</abbr>
+* u576584uosa : 第 57,6584 个 + <Term code="DYN.CSV.RPS​-DPX" />
 * u9658984ila :: 第 9658984 个
 * hu1000ilui-wa9999a :: 、第 1000 个实体的 9999 个副本
 

@@ -23,7 +23,4 @@ export const frSidebar = sidebar({
       ],
     }, */
   ],
-  "/en/sup": [
-    "",
-  ],
 });

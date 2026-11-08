@@ -1,0 +1,358 @@
+{
+  "dn": {
+    "root": "-DN-",
+    "label": {
+      "en": "NAME / DESIGNATION / LABEL",
+      "zh": ""
+    },
+    "s1": {
+      "BSC": {
+        "en": "(to be) a name [plus the entity named]; to be named/called something",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) an entity having a name",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to have) a name; to bear a name",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the name that an entity has",
+        "zh": ""
+      }
+    },
+    "s2": {
+      "BSC": {
+        "en": "(to be) a designation or reference [plus the entity so designated]; to refer to as",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) a designation or reference [plus the entity so designated]; to refer to as",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a designation or reference [plus the entity so designated]; to refer to as",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) a designation or reference [plus the entity so designated]; to refer to as",
+        "zh": ""
+      }
+    },
+    "s3": {
+      "BSC": {
+        "en": "(to be) a label [plus the entity so labeled]; to label as",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) a label [plus the entity so labeled]; to label as",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a label [plus the entity so labeled]; to label as",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) a label [plus the entity so labeled]; to label as",
+        "zh": ""
+      }
+    },
+    "notes": {
+      "en": "The “Stem Zero” forms would be -<strong>odna</strong>-, -<strong>odnä</strong>-, -<strong>odne</strong>-, and -<strong>odni</strong>-.",
+      "zh": ""
+    }
+  },
+  "lk": {
+    "root": "-LK-",
+    "label": {
+      "en": "MUSIC / PLAY MUSIC / COMPOSE MUSIC",
+      "zh": ""
+    },
+    "s1": {
+      "BSC": {
+        "en": "(to be) a state/act of music playing (whether recorded or live)",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of there being music to be heard (playing)",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a state/act of hearing/listening to music",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the sound of music, the particular (piece of) music being heard",
+        "zh": ""
+      }
+    },
+    "s2": {
+      "BSC": {
+        "en": "(to be) a state/act of playing/making music [i.e., on a musical instrument]",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of music being made by the playing of a musical instrument",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) an act of playing music on a musical instrument; to (be) play(ing) a musical instrument",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) a particular musical instrument (used to play music)",
+        "zh": ""
+      }
+    },
+    "s3": {
+      "BSC": {
+        "en": "(to be) a state/act of composing a passage of music, a musical phrase, a melody, a tune; to compose a melody/tune/musical phrase or passage",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of there being a musical phrase/passage/tune or melody in one’s mind; to be a melody/tune/musical phrase or passage one hears in one’s mind when composing",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a state/act of composing music; to compose (a passage/piece) of music",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the particular melody/tune/musical phrase or passage being composed or played from one’s mind",
+        "zh": ""
+      }
+    },
+    "notes": {
+      "en": "The “Stem Zero” forms would be -<strong>olka</strong>-, -<strong>olkä</strong>-, -<strong>olke</strong>-, and -<strong>olki</strong>-.",
+      "zh": ""
+    }
+  },
+  "sp": {
+    "root": "-SP-",
+    "label": {
+      "en": "DEGREE OF NEWNESS",
+      "zh": ""
+    },
+    "s1": {
+      "BSC": {
+        "en": "(to be/manifest a) degree of newness (= freshly made/born/developed, newly created, not previously existing, e.g., a new book just published; a new baby; a brand new shirt) — [both the quality and the entity manifesting such]",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) something with a degree of newness",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a degree of newness",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) an entity/party impacted/affected by one’s degree of newness",
+        "zh": ""
+      }
+    },
+    "s2": {
+      "text": {
+        "en": "(to be/manifest a) degree of newness (= not previously seen/functioning/experienced in current context, e.g., the new student; a new book, i.e., that I’ve not owned/read before)",
+        "zh": ""
+      }
+    },
+    "s3": {
+      "text": {
+        "en": "(to be/manifest a) degree of newness (= another / different / replacement / substitute / revision, e.g., Please turn to a new page in your sketchpad; Hand me a new fork, this one is dirty.)",
+        "zh": ""
+      }
+    },
+    "notes": {
+      "en": "Affix: <strong>NEW</strong> (use SUF/EXN/EXD, etc.)",
+      "zh": ""
+    }
+  },
+  "z": {
+    "root": "-Z-",
+    "label": {
+      "en": "THREE / TRINARY",
+      "zh": ""
+    },
+    "associated_affix": "XX3",
+    "s1": {
+      "BSC": {
+        "en": "(to be a) set or group of three entities; (to be) a trio",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) a party/entity of whom/which there are three",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies a set as being three in number; to count out to three; to determine that there are three of something",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) one in a group or sequence of 3; to be one of 3",
+        "zh": ""
+      }
+    },
+    "s2": {
+      "BSC": {
+        "en": "(to be) something manifesting three aspects / facets; to manifest trinariness; be trinary",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of having three aspects/facets; to be trinary; to be tri-fold or tri-faceted",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies an entity as having three aspects/facets; identify/determine that something is trinary/tri-fold/tri-faceted",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) one of the aspects/facets of a trinary, tri-fold, tri-faceted entity",
+        "zh": ""
+      }
+    },
+    "s3": {
+      "BSC": {
+        "en": "(to be) the third entity/party in a group or sequence",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of being third in a sequence/group/pattern",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies an entity’s sequential place in a sequence or group/pattern to be third",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the entity/party whose numerical place in a sequence/group/pattern is third",
+        "zh": ""
+      }
+    }
+  },
+  "vr": {
+    "root": "-VR-",
+    "label": {
+      "en": "ZERO / NULL",
+      "zh": ""
+    },
+    "associated_affix": "XXZ",
+    "s1": {
+      "BSC": {
+        "en": "(to be) zero as the empty-set / a set having no members; to have no quantity or amount",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) a party/entity of whom/which there are no members",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a set having no members; to have no (i.e., zero) members in a set",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) a null value / a value for a parameter that is undefined and/or for which the expected or standard value(s) is/are inapplicable",
+        "zh": ""
+      }
+    },
+    "s2": {
+      "BSC": {
+        "en": "(to be) the zero-dimension; to have geometrically no length, area or volume",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of having no substance/tangibility due to being zero-dimensional",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) the process/act of determining/identifying zero-dimensionality",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) an entity having zero-dimensionality; (to be) a Euclidean point; to have geometrically no length, area or volume, i.e., to be a Euclidean point",
+        "zh": ""
+      }
+    },
+    "s3": {
+      "BSC": {
+        "en": "(to be) the baseline “zero”-state or null-state in a sequence, hierarchy, gradient, pattern, etc.",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of being the baseline “zero”-state or null-state",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies an entity’s being the baseline “zero”-state or null-state",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the entity/party in the baseline “zero”-state or null-state in a sequence, hierarchy, gradient, pattern, etc.",
+        "zh": ""
+      }
+    }
+  },
+  "ll": {
+    "root": "-LL-",
+    "label": {
+      "en": "ONE / UNITY",
+      "zh": ""
+    },
+    "s1": {
+      "BSC": {
+        "en": "(to be) a set or group of one; to have one member",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) a party/entity of whom/which there is only one",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies a set as being one in number; to count out to one; to determine that there is only one of something",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "[same as CTE]",
+        "zh": ""
+      }
+    },
+    "s2": {
+      "BSC": {
+        "en": "(to be) something (quasi-)indivisible, (quasi-)inseparable, unified, unitary, united, a union, a unit",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of having only one functional aspect/facet; to function/manifest as a unified whole or unit",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies an entity as having only one functional aspect/facet; to determine that an entity is a (quasi-)indivisible whole/unit",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the party/entity having only one functional aspect/facet; to be an entity which functions/manifests as single unit",
+        "zh": ""
+      }
+    },
+    "s3": {
+      "BSC": {
+        "en": "(to be) the first entity/party in a group or sequence",
+        "zh": ""
+      },
+      "CTE": {
+        "en": "(to be) the state of being first in a sequence/group/pattern",
+        "zh": ""
+      },
+      "CSV": {
+        "en": "(to be) a process which determines/identifies an entity’s sequential place in a sequence or group/pattern to be first",
+        "zh": ""
+      },
+      "OBJ": {
+        "en": "(to be) the entity/party whose numerical place in a sequence/group/pattern is first",
+        "zh": ""
+      }
+    }
+  }
+}

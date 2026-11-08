@@ -1,5 +1,5 @@
 <template>
-  <div class="ithkuil-converter" role="region" aria-label="Ithkuil Number Converter">
+  <div class="ithkuil-converter" role="region" :aria-label="t('regionLabel')">
     <!-- 输入与控制区 -->
     <div class="input-grid">
       <div class="field">
@@ -151,10 +151,17 @@
 
 <script setup>
 import { ref, watch, computed, onUnmounted } from 'vue'
-import { useI18n } from '../composables/useI18n.js'
+import { usePageLang } from 'vuepress/client'
+import numconvData from '../i18n/ui/numconverter.json'
 
-// 1. 全局统一 I18N 结合安全 key path 解析
-const { i18n } = useI18n('numconverter')
+// 1. 数字转换器专用字典（语言优先，5 语言）
+const lang = usePageLang()
+const NUMCONV_LANGS = ['zh', 'en', 'fr', 'ja', 'es']
+const i18n = computed(() => {
+  const short = lang.value.split('-')[0]
+  const key = NUMCONV_LANGS.includes(short) ? short : 'en'
+  return numconvData[key] || numconvData.en || {}
+})
 
 const t = (path) => {
   if (!i18n) return path

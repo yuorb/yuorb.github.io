@@ -3,6 +3,9 @@ import { defineUserConfig } from "vuepress"
 import { getDirname, path } from 'vuepress/utils'
 import { registerComponentsPlugin } from '@vuepress/plugin-register-components'
 import ReplaceParenthesesPlugin from './plugins/replaceParentheses'
+import { tableEnhancerPlugin } from './plugins/table-enhancer/index';
+import { mermaidConfigPlugin } from './plugins/mermaid-config/index';
+import { copyToastPlugin } from './plugins/copy-toast/index';
 import theme from "./theme";
 
 const __dirname = getDirname(import.meta.url)
@@ -13,7 +16,58 @@ export default defineUserConfig({
     viteOptions: {
       build: {
         cssMinify: 'esbuild'
-      }
+      },
+      optimizeDeps: {
+        // Mermaid 通过动态 import 加载，Vite 依赖扫描容易漏掉；
+        // 漏掉时其内部 CJS 依赖（dayjs 等）会在 dev 下报缺少默认/命名导出。
+        include: ['mermaid'],
+      },
+      plugins: [
+        // Mermaid 组件在 dev 首次挂载时，动态图类型可能尚未注册完成，
+        // 首次 render 会返回空的 <g></g>（build 产物正常）。
+        // 仅 dev 下对空 SVG 最多重试 12 次（每次 500ms），覆盖首次依赖优化/冷启动。
+        {
+          name: 'mermaid-dev-empty-svg-retry',
+          apply: 'serve',
+          enforce: 'pre',
+          transform(code: string, id: string) {
+            if (!id.replace(/\\/g, '/').split('?')[0].endsWith('/@vuepress/plugin-markdown-chart/dist/client/components/Mermaid.js')) {
+              return null
+            }
+
+            const marker = 'x.value=(await e.render(h,b.value)).svg'
+            if (!code.includes(marker)) {
+              this.warn('Mermaid dev retry patch skipped: component marker not found (plugin version changed?)')
+              return null
+            }
+
+            return code.replace(
+              marker,
+              [
+                'x.value=(await e.render(h,b.value)).svg;',
+                'for(let __mermaidTry=0;__mermaidTry<12&&x.value.includes(`<g></g>`);__mermaidTry++){await new Promise(__mermaidResolve=>setTimeout(__mermaidResolve,500));x.value=(await e.render(h,b.value)).svg}',
+              ].join(''),
+            )
+          },
+        },
+        // FontAwesome 7 的图标子模块是 CommonJS（仅导出 definition），
+        // 而 plugin-icon 的离线模式按 ESM 命名导出生成 `faXxx.js` 深导入。
+        // 这里把深导入改回包根入口，让 Vite 正常解析命名导出。
+        {
+          name: 'fontawesome-offline-esm',
+          enforce: 'pre',
+          transform(code: string, id: string) {
+            if (!id.replace(/\\/g, '/').endsWith('/.vuepress/.temp/icon/fontawesome.js')) {
+              return null
+            }
+
+            return code.replace(
+              /from "([^"]*[/\\]@fortawesome[/\\](free-(?:solid|brands|regular)-svg-icons)[/\\]fa[A-Za-z0-9]+\.js)"/g,
+              'from "@fortawesome/$2"',
+            )
+          },
+        },
+      ],
     }
   }),
   base: "/",
@@ -23,6 +77,8 @@ export default defineUserConfig({
     "!.vuepress",
     "!node_modules",
     "!**/mirror/**",
+    "!**/_slides/**",
+    "!**/_fragments/**",
   ],
   head: [
     ['link', { rel: 'icon', href: '/logo.png' }],
@@ -73,6 +129,9 @@ export default defineUserConfig({
     },
   },
   plugins: [
+    tableEnhancerPlugin(),
+    mermaidConfigPlugin(),
+    copyToastPlugin(),
     registerComponentsPlugin({
       componentsDir: path.resolve(__dirname, './components'),
     }),

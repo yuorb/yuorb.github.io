@@ -1,37 +1,52 @@
 <template>
-  <component
-    :is="abbreviation ? 'abbr' : 'span'"
-    :data-label="label"
-    :tabindex="interactive ? '0' : undefined"
-    :role="active && label ? 'tooltip' : undefined"
-    :aria-label="abbreviation ? label : undefined"
-    :class="[
-      position,
-      size,
-      {
-        'vue-custom-tooltip': active && label,
-        'is-sticky': sticky,
-        'has-multiline': multiline,
-        'is-underlined': underlined || abbreviation,
-      },
-    ]"
-    :style="{ cursor: abbreviation ? 'help' : 'pointer' }"
+  <!--
+    注意：不要用 <component :is="abbreviation ? 'abbr' : 'span'">。
+    Vue 的动态组件会先做名称解析，'abbr' 会被解析成全局注册的 <Abbr> 组件，
+    从而形成 Tooltip → Abbr → Tooltip 的无限递归（SSR 阶段栈溢出）。
+  -->
+  <abbr
+    v-if="abbreviation"
+    v-bind="rootAttrs"
+    :aria-label="label || undefined"
+    :data-print-label="printLabel && label ? printText : undefined"
+    :class="rootClass"
+    :style="rootStyle"
   >
     <slot></slot>
-    <!-- 无障碍屏幕阅读器专属读屏节点（隐藏但可见于 Accessibility Tree） -->
-    <span v-if="active && label" class="sr-only">{{ label }}</span>
-    <span v-if="label" class="on-print">（{{ label }}）</span>
-  </component>
+  </abbr>
+  <span
+    v-else
+    v-bind="rootAttrs"
+    :data-print-label="printLabel && label ? printText : undefined"
+    :class="rootClass"
+    :style="rootStyle"
+  >
+    <slot></slot>
+  </span>
 </template>
 
-<script setup>
-defineProps({
+<script setup lang="ts">
+import { computed } from 'vue';
+import { usePageLang } from 'vuepress/client';
+import labelsData from '../i18n/ui/labels.json';
+
+const lang = usePageLang();
+const tUi = (key: string): string => {
+  const short = lang.value.split('-')[0];
+  const d = (labelsData as Record<string, Record<string, string>>)[short]
+    || (labelsData as Record<string, Record<string, string>>).en
+    || {};
+  return d[key] || (labelsData as any).en[key] || key;
+};
+
+const props = defineProps({
   label: { type: String, default: '' },
   active: { type: Boolean, default: true },
   sticky: { type: Boolean, default: false },
   multiline: { type: Boolean, default: false },
   underlined: { type: Boolean, default: false },
   abbreviation: { type: Boolean, default: false },
+  printLabel: { type: Boolean, default: true },
   interactive: { type: Boolean, default: true }, // 是否允许键盘 Focus 触发
   position: {
     type: String,
@@ -44,24 +59,34 @@ defineProps({
     validator: (v) => ['is-small', 'is-medium', 'is-large'].includes(v)
   }
 });
+
+const rootAttrs = computed(() => ({
+  'data-label': props.label,
+  tabindex: props.interactive ? '0' : undefined,
+  role: props.active && props.label ? 'tooltip' : undefined,
+}));
+
+const rootClass = computed(() => [
+  props.position,
+  props.size,
+  {
+    'vue-custom-tooltip': props.active && props.label,
+    'is-sticky': props.sticky,
+    'has-multiline': props.multiline,
+    'is-underlined': props.underlined,
+    'is-abbreviation': props.abbreviation,
+  },
+]);
+
+const rootStyle = computed(() => ({
+  cursor: props.abbreviation ? 'help' : undefined,
+  backgroundColor: 'transparent', // 强制透明，避免被全局样式干扰
+}));
+
+const printText = computed(() => tUi('printLabel').replace('{label}', props.label));
 </script>
 
 <style scoped>
-/* -------------------------------------------------------------------------- */
-/* 🎯 无障碍辅助 Class                                                         */
-/* -------------------------------------------------------------------------- */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 /* -------------------------------------------------------------------------- */
 /* 🎯 主题变量与容器                                                            */
 /* -------------------------------------------------------------------------- */
@@ -73,13 +98,19 @@ defineProps({
   --tooltip-shadow: var(--ic-shadow, 0 4px 16px rgba(0, 0, 0, 0.12));
 
   position: relative;
-  display: inline-block;
+  display: inline;
+  line-height: normal;
   text-decoration-line: none !important;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+
+  /* 强制隔离外部背景色 */
+  background: transparent !important;
 }
 
 .vue-custom-tooltip.is-underlined {
-  border-bottom: 1.5px dashed var(--vp-c-accent);
-  padding-bottom: 1px;
+  border-bottom: 1px dashed var(--vp-c-accent);
+  padding-bottom: 0;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -129,7 +160,6 @@ html.dark .vue-custom-tooltip {
 /* -------------------------------------------------------------------------- */
 /* 🎯 Hover / Focus / Sticky 触发显示                                          */
 /* -------------------------------------------------------------------------- */
-/* 增加 :focus-visible，支持键盘 Tab 健选定时显示 */
 .vue-custom-tooltip:not([data-label='']):hover::after,
 .vue-custom-tooltip:not([data-label='']):focus-visible::after,
 .vue-custom-tooltip:not([data-label='']).is-sticky::after {
@@ -205,19 +235,19 @@ html.dark .vue-custom-tooltip {
   max-width: min(320px, calc(100vw - 32px)) !important;
 }
 
-.on-print {
-  display: none;
-}
-
 /* 打印防残留修补 */
 @media print {
   .vue-custom-tooltip::after {
     display: none !important;
   }
-  .on-print {
-    display: inline;
+
+  /* 使用伪元素渲染打印文本，避免污染 TOC */
+  [data-print-label]:not([data-print-label=''])::after {
+    content: " " attr(data-print-label);
     font-size: 0.85em;
     color: var(--ic-text-subtle, #666666);
+    font-family: var(--font-family-mono);
+    font-feature-settings: "chws" 1, "halt" 1;
   }
 }
 </style>

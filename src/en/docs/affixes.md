@@ -2,7 +2,7 @@
 title: New Ithkuil VxCs 词缀文档汉化
 ---
 
-本文件列出了该语言中可用的 `VxCs` 词缀。那些三个字母缩写后带星号（如 <abbr>DNG*</abbr>）的词缀有相关的 `Cr` 词根。这些词缀按主题排列，如下所示。
+本文件列出了该语言中可用的 `VxCs` 词缀。那些三个字母缩写后带星号（如 <Term code="DNG*" />）的词缀有相关的 `Cr` 词根。这些词缀按主题排列，如下所示。
 
 按主题划分的词缀分类：
 - 指示性、限定性和直指性词缀
@@ -28,7 +28,7 @@ title: New Ithkuil VxCs 词缀文档汉化
 
 @tab @tab CCC
 
-<span class="t">-CC | <abbr>CCC</abbr> | <tooltip label="CCC">CCC</tooltip></span>
+<LexiconHeader form="-CC" abbr="CCC" label="CCC" />
 
 <div class="indent">
 
@@ -55,7 +55,7 @@ CCCC
 
 @tab CCC
 
-<span class="t">-CC | <abbr>CCC</abbr> | <tooltip label="CCC">CCC</tooltip></span>
+<LexiconHeader form="-CC" abbr="CCC" label="CCC" />
 
 <div class="indent">
 
@@ -82,7 +82,7 @@ CCCC
 
 @tab CCC
 
-<span class="t">-CC | <abbr>CCC</abbr> | <tooltip label="CCC">CCC</tooltip></span>
+<LexiconHeader form="-CC" abbr="CCC" label="CCC" />
 
 <div class="indent">
 

@@ -1,0 +1,166 @@
+[
+  {
+    "id": "specifications",
+    "label": { "en": "Specifications", "zh": "详述" },
+    "terms": ["bsc", "cte", "csv", "obj"]
+  },
+  {
+    "id": "functions",
+    "label": { "en": "Functions", "zh": "功能" },
+    "terms": ["sta", "dyn"]
+  },
+  {
+    "id": "versions",
+    "label": { "en": "Versions", "zh": "版本" },
+    "terms": ["prc", "cpt"]
+  },
+  {
+    "id": "plexities",
+    "label": { "en": "Plexities", "zh": "构数" },
+    "terms": ["u-", "d-", "m-"]
+  },
+  {
+    "id": "similarities",
+    "label": { "en": "Similarities", "zh": "似度" },
+    "terms": ["-s-", "-d-", "-f-"]
+  },
+  {
+    "id": "separabilities",
+    "label": { "en": "Separabilities", "zh": "分性" },
+    "terms": ["-s", "-c", "-f"]
+  },
+  {
+    "id": "configurations",
+    "label": { "en": "Configurations", "zh": "构型" },
+    "terms": [
+      "upx", "dpx",
+      "mss", "msc", "msf",
+      "mds", "mdc", "mdf",
+      "mfs", "mfc", "mff",
+      "dss", "dsc", "dsf",
+      "dds", "ddc", "ddf",
+      "dfs", "dfc", "dff"
+    ]
+  },
+  {
+    "id": "affiliations",
+    "label": { "en": "Affiliations", "zh": "系属" },
+    "terms": ["csl", "aso", "coa", "var"]
+  },
+  {
+    "id": "extensions",
+    "label": { "en": "Extensions", "zh": "限域" },
+    "terms": ["del", "prx", "icp", "atv", "gra", "dpl"]
+  },
+  {
+    "id": "perspectives",
+    "label": { "en": "Perspectives", "zh": "视界" },
+    "terms": ["m", "g", "n", "a"]
+  },
+  {
+    "id": "essences",
+    "label": { "en": "Essences", "zh": "本质" },
+    "terms": ["nrm", "rpv"]
+  },
+  {
+    "id": "aspects",
+    "label": { "en": "Aspects", "zh": "时体" },
+    "terms": [
+      "rtr", "prs", "hab", "prg", "imm", "pcs", "reg", "smm", "atp", "rsm",
+      "css", "pau", "rgr", "pcl", "cnt", "ics", "exp", "irp", "pmp", "clm",
+      "dlt", "tmp", "xpd", "lim", "epd", "ptc", "ppr", "dcl", "ccl", "cul",
+      "imd", "trd", "tns", "itc", "mtv", "sqn"
+    ]
+  },
+  {
+    "id": "effects",
+    "label": { "en": "Effects", "zh": "效果" },
+    "terms": ["1:ben", "2:ben", "3:ben", "slf:ben", "unk", "slf:det", "3:det", "2:det", "1:det"]
+  },
+  {
+    "id": "levels",
+    "label": { "en": "Levels", "zh": "级别" },
+    "terms": ["min", "sbe", "ifr", "dft", "equ", "sur", "spl", "spq", "max"]
+  },
+  {
+    "id": "phases",
+    "label": { "en": "Phases", "zh": "相位" },
+    "terms": ["pct", "itr", "rep", "itm", "rct", "fre", "frg", "vac", "flc"]
+  },
+  {
+    "id": "valences",
+    "label": { "en": "Valences", "zh": "配价" },
+    "terms": ["mno", "prl", "cro", "rcp", "cpl", "dup", "dem", "cng", "pti"]
+  },
+  {
+    "id": "contexts",
+    "label": { "en": "Contexts", "zh": "语境" },
+    "terms": ["exs", "fnc", "rps", "amg"]
+  },
+  {
+    "id": "cases",
+    "label": { "en": "Cases & Formats", "zh": "格(式)" },
+    "terms": [
+      "thm", "ins", "abs", "aff", "stm", "eff", "erg", "dat", "ind",
+      "pos", "prp", "gen", "att", "pdc", "itp", "ogn", "idp", "par",
+      "apl", "pur", "tra", "dfr", "crs", "tsp", "cmm", "cmp", "csd",
+      "fun", "tfm", "cla", "rsl", "csm", "con", "avr", "cvs", "sit",
+      "prn", "dsp", "cor", "cps", "com", "utl", "prd", "rlt",
+      "act", "asi", "ess", "trm", "sel", "cfm", "dep", "voc",
+      "loc", "atd", "all", "abl", "ori", "irl", "inv", "nav",
+      "cnr", "ass", "per", "pro", "pcv", "pcr", "elp", "plm"
+    ]
+  },
+  {
+    "id": "case-scopes",
+    "label": { "en": "Case-Scopes", "zh": "格辖" },
+    "terms": ["ccn", "cca", "ccs", "ccq", "ccp", "ccv"]
+  },
+  {
+    "id": "moods",
+    "label": { "en": "Moods", "zh": "语式" },
+    "terms": ["fac", "sub", "asm", "spc", "cou", "hyp"]
+  },
+  {
+    "id": "validations",
+    "label": { "en": "Validations", "zh": "言据" },
+    "terms": ["obs", "rec", "pup", "rpr", "usp", "ima", "cvn", "itu", "inf"]
+  },
+  {
+    "id": "illocutions",
+    "label": { "en": "Illocutions", "zh": "语为" },
+    "terms": ["asr", "dir", "dec", "irg", "ver", "adm", "pot", "hor", "cnj"]
+  },
+  {
+    "id": "biases",
+    "label": { "en": "Biases", "zh": "观感" },
+    "terms": [
+      "acc", "ach", "ads", "ann", "anp", "apb", "aph", "arb", "ate", "cmd",
+      "cnv", "coi", "crp", "crr", "ctp", "ctv", "dcc", "dej", "des", "dfd",
+      "dis", "dlc", "dol", "dpb", "drs", "dub", "euh", "eup", "exa", "exg",
+      "for", "fsc", "grt", "idg", "ift", "ipl", "ipt", "iro", "isp", "ivd",
+      "man", "mnf", "opt", "pes", "ppt", "ppx", "ppv", "psc", "psm", "rac",
+      "rfl", "rsg", "rpu", "rvl", "sat", "sgs", "skp", "sol", "stu", "trp", "vex"
+    ]
+  },
+  {
+    "id": "registers",
+    "label": { "en": "Registers", "zh": "言域" },
+    "terms": ["nrr", "dsv", "pnt", "spf", "exm", "cgt", "end"]
+  },
+  {
+    "id": "referentials",
+    "label": { "en": "Referentials", "zh": "指代词" },
+    "terms": ["1m", "2m", "2p", "ma", "pa", "mi", "pi", "Mx", "Rdp", "Obv", "PVS"]
+  },
+  {
+    "id": "concatenation-stutus",
+    "label": { "en": "Concatenation Status", "zh": "联态" },
+    "terms": ["t1", "t2"]
+  },
+  {
+    "id": "stems",
+    "label": { "en": "Stems", "zh": "词干" },
+    "terms": ["s0", "s1", "s2", "s3"]
+  }
+]

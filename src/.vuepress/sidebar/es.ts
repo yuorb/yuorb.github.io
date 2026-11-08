@@ -15,7 +15,4 @@ export const esSidebar = sidebar({
       ],
     },
   ],
-  "/es/sup": [
-    "",
-  ],
 });

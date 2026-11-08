@@ -46,7 +46,7 @@ title: Gloss 组件化 PoC（新旧对照）
 
 **组件版本：**
 
-<GlossGroup>
+<GlossGroup indent>
   <GlossEntry word="čväřţa">a mishmash of various tools</GlossEntry>
   <GlossEntry word="arsweřţ">a disorganized group of planets</GlossEntry>
   <GlossEntry word="zvařta">a rag-tag group of dogs</GlossEntry>

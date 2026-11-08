@@ -4,7 +4,7 @@
       <input
         v-model="inputWord"
         type="text"
-        :placeholder="t('placeholder')"
+        :placeholder="tUi('sandboxPlaceholder')"
         class="sandbox-input"
         @input="onInput"
       />
@@ -16,7 +16,7 @@
       <!-- 🎯 点选触发式 Block Script SVG 绘制区 -->
       <div class="script-card">
         <div class="card-header">
-          <span class="card-label">🖋️ {{ t('scriptTitle') }}</span>
+          <span class="card-label">🖋️ {{ tUi('scriptTitle') }}</span>
 
           <div class="header-actions">
             <button
@@ -24,16 +24,16 @@
               class="generate-btn"
               @click="handleGenerateScript"
             >
-              ⚡ {{ t('generateScriptBtn') }}
+              ⚡ {{ tUi('generateScriptBtn') }}
             </button>
 
             <!-- 生成 SVG 后显示的快捷导出按钮组 -->
             <template v-else>
-              <button class="action-btn" :title="t('copySvgHint')" @click="copySvgCode">
-                📋 {{ isSvgCopied ? t('copied') : t('copySvg') }}
+              <button class="action-btn" :title="tUi('copySvgHint')" @click="copySvgCode">
+                📋 {{ isSvgCopied ? tUi('copied') : tUi('copySvg') }}
               </button>
-              <button class="action-btn download-btn" :title="t('downloadSvgHint')" @click="downloadSvg">
-                ⬇️ {{ t('downloadSvg') }}
+              <button class="action-btn download-btn" :title="tUi('downloadSvgHint')" @click="downloadSvg">
+                ⬇️ {{ tUi('downloadSvg') }}
               </button>
             </template>
           </div>
@@ -43,22 +43,28 @@
         <div v-show="isScriptGenerated" ref="svgContainer" class="svg-render-area"></div>
       </div>
 
-      <div class="board-header">📊 {{ t('deconstructTitle') }}</div>
+      <div class="board-header">📊 {{ tUi('deconstructTitle') }}</div>
 
       <div class="grid">
+        <!-- 新增：IPA 发音 -->
         <div class="card">
-          <div class="label">{{ t('shortGloss') }}</div>
-          <div class="value code-font">{{ glossShort }}</div>
+          <div class="label">{{ tUi('ipa') }}</div>
+          <div class="code-font ipa-font">/{{ ipaText }}/</div>
         </div>
 
         <div class="card">
-          <div class="label">{{ t('fullGloss') }}</div>
-          <div class="value full-text">{{ glossFull }}</div>
+          <div class="label">{{ tUi('shortGloss') }}</div>
+          <div class="code-font">{{ glossShort }}</div>
+        </div>
+
+        <div class="card" style="grid-column: 1 / -1;">
+          <div class="label">{{ tUi('fullGloss') }}</div>
+          <div class="full-text">{{ glossFull }}</div>
         </div>
       </div>
 
       <details class="raw-data">
-        <summary>🔍 {{ t('viewAST') }}</summary>
+        <summary>🔍 {{ tUi('viewAST') }}</summary>
         <div class="language-json extra-class">
           <pre class="shiki"><code>{{ formattedAST }}</code></pre>
         </div>
@@ -70,25 +76,27 @@
     </div>
 
     <div v-else class="welcome-tip">
-      💡 {{ t('welcomeTip') }}
+      💡 {{ tUi('welcomeTip') }}
     </div>
   </div>
 </template>
 
 <script setup>
 import { ref, computed, nextTick, onUnmounted } from 'vue';
+import { usePageLang } from 'vuepress/client';
 import { parseWord } from '@zsnout/ithkuil/parse';
 import { glossWord } from '@zsnout/ithkuil/gloss';
 import { textToScript, CharacterRow, Anchor, fitViewBox } from '@zsnout/ithkuil/script';
-import { useI18n } from '../composables/useI18n.js';
+import labelsData from '../i18n/ui/labels.json';
+import { getIPA } from '../utils/ipa';
 
-const { i18n } = useI18n('sandbox');
+const lang = usePageLang();
 
-// 🎯 安全响应式 i18n 取值函数，防止对象取值与 Ref 混淆
-const t = (key) => {
-  if (!i18n) return key;
-  const source = i18n.value || i18n;
-  return source[key] || key;
+// 统一 UI 文本读取
+const tUi = (key) => {
+  const shortLang = lang.value.split('-')[0];
+  const langDict = labelsData[shortLang] || labelsData.en || {};
+  return langDict[key] || labelsData.en[key] || key;
 };
 
 const inputWord = ref('');
@@ -101,6 +109,13 @@ const errorMessage = ref('');
 const isScriptGenerated = ref(false);
 const isSvgCopied = ref(false);
 const svgContainer = ref(null);
+
+// 新增：计算 IPA
+const ipaText = computed(() => {
+  const target = inputWord.value.trim();
+  if (!target) return '';
+  return getIPA(target);
+});
 
 // 🎯 防御大文本 JSON 序列化性能浪费
 const formattedAST = computed(() => {
@@ -139,7 +154,7 @@ const handleGenerateScript = async () => {
       const titleId = `ithkuil-script-title-${Math.random().toString(36).substring(2, 9)}`;
       const titleEl = document.createElementNS('http://www.w3.org/2000/svg', 'title');
       titleEl.setAttribute('id', titleId);
-      titleEl.textContent = `Ithkuil Block Script: ${target}`;
+      titleEl.textContent = tUi('scriptAriaLabel').replace('{word}', target);
       svg.appendChild(titleEl);
 
       svg.setAttribute('aria-labelledby', titleId);
@@ -217,7 +232,6 @@ const downloadSvg = () => {
 
   document.body.removeChild(link);
 
-  // 🎯 延长 Blob URL 释放时间至 10 秒，防御低配置设备或慢速网络下载中断
   setTimeout(() => URL.revokeObjectURL(url), 10000);
 };
 
@@ -245,12 +259,12 @@ const handleParse = () => {
     } else {
       parsedData.value = null;
       hasError.value = true;
-      errorMessage.value = `${t('invalidError')} (Unparseable)`;
+      errorMessage.value = tUi('invalidError');
     }
   } catch (error) {
     parsedData.value = null;
     hasError.value = true;
-    errorMessage.value = `${t('invalidError')}: ${error.message}`;
+    errorMessage.value = `${tUi('invalidError')}: ${error.message}`;
   }
 };
 
@@ -323,8 +337,8 @@ onUnmounted(() => {
 
 .generate-btn,
 .action-btn {
-  background-color: var(--vp-c-accent);
-  color: #ffffff;
+  background-color: var(--vp-c-accent-bg);
+  color: var(--vp-c-white, #ffffff);
   border: none;
   border-radius: 4px;
   padding: 0.35rem 0.65rem;
@@ -342,14 +356,18 @@ onUnmounted(() => {
 }
 
 .download-btn {
-  background-color: var(--vp-c-accent);
-  color: #ffffff;
+  background-color: var(--vp-c-accent-bg);
+  color: var(--vp-c-white, #ffffff);
   border: none;
 }
 
-.generate-btn:hover,
 .action-btn:hover {
-  opacity: 0.85;
+  background-color: var(--ic-bg-card);
+}
+
+.generate-btn:hover,
+.download-btn:hover {
+  background-color: var(--vp-c-accent-hover);
 }
 
 .svg-render-area {
@@ -404,6 +422,14 @@ onUnmounted(() => {
   color: var(--vp-c-accent);
   font-weight: 600;
   word-break: break-all;
+}
+
+/* IPA 专用字体 */
+.ipa-font {
+  font-family: "Charis SIL", "Doulos SIL", "Lucida Sans Unicode", sans-serif;
+  font-size: 1rem;
+  color: var(--ic-text-subtle);
+  line-height: 1.4;
 }
 
 .full-text {

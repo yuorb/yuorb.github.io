@@ -98,9 +98,9 @@ New Ithkuil 的原生书写系统是该语言所独有的，它既不是全音�
 
 ### 针对人造语言的学习策略
 
-人造语言，没有其母语人士，也没有现实的沉浸式学习环境。与世界语等现有自然语言关系更密切的造语不同，国际语可以通过<tooltip label="reglossing strategy">重解策略</tooltip>来学习。例如，<q>I am a student</q>（我是一名学生）可以是重新注解成「第一人称.单数.主格  系词.现在简单时态.一单  不定冠词.单数  学生.单数」并找到每个单词在目标语言的翻译<q>Mi estas studento</q>，可能会有一定程度的句法变化（不需要不定冠词）。然而，由于其超级复杂且具有与现有自然语言不同的语法结构，类似的方法很难用于学习 Ithkuil。
+人造语言，没有其母语人士，也没有现实的沉浸式学习环境。与世界语等现有自然语言关系更密切的造语不同，国际语可以通过<Orig label="reglossing strategy">重解策略</Orig>来学习。例如，<q>I am a student</q>（我是一名学生）可以是重新注解成「第一人称.单数.主格  系词.现在简单时态.一单  不定冠词.单数  学生.单数」并找到每个单词在目标语言的翻译<q>Mi estas studento</q>，可能会有一定程度的句法变化（不需要不定冠词）。然而，由于其超级复杂且具有与现有自然语言不同的语法结构，类似的方法很难用于学习 Ithkuil。
 
-由于语言习得包括寻找模式和内化模式，因此用不同的词汇进行联想和造出类似的句子似乎是一个很好的做法。它有几个好处。首先，它帮助学习者识别和记忆模式。事实上，由于存在如此多的语法特征，对每个单词都进行思考是不现实的，因此识别和内化一些「<tooltip label="anchor patterns">锚定模式</tooltip>」并只在必要时对这些「锚定模式」进行调整会更容易。它有助于扩大词汇量。
+由于语言习得包括寻找模式和内化模式，因此用不同的词汇进行联想和造出类似的句子似乎是一个很好的做法。它有几个好处。首先，它帮助学习者识别和记忆模式。事实上，由于存在如此多的语法特征，对每个单词都进行思考是不现实的，因此识别和内化一些「<Orig label="anchor patterns">锚定模式</Orig>」并只在必要时对这些「锚定模式」进行调整会更容易。它有助于扩大词汇量。
 
 ### 约定
 
@@ -1533,7 +1533,7 @@ Knowledge points, by theme from the a grammar of new Ithkuil
     * Extension (DEL = PRX < ICP = ATV < others)
     * Perspective (M < G < N = A)
     * Essence (NRM < RPV)
-    * UPX = CSL = DEL = M = NRM <DPX < G = o. affiliations < o. configurations < ICP=ATV < o. extensions < N = A = RPV
+    * UPX = CSL = DEL = M = NRM < DPX < G = o. affiliations < o. configurations < ICP=ATV < o. extensions < N = A = RPV
     * Allophonic substitutions
 * Version (slot II)
     * Telicity 到

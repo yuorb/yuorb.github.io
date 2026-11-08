@@ -33,45 +33,30 @@ title: 句法·词汇·语义
 New Ithkuil 使用词序完成同样的选择：话题置于句首，焦点直接置于动词前。如无明显的话题或焦点，则动词位于句首。例如：
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Hlerdvöé-wetxawá</dt>
-      <dd>T1​-S2​-“purchasing​/buying”​-PCR​—S2​-“eating food”​-RTR​-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>kšilu</dt>
-      <dd>S1​-“performing as a clown”​-OBJ​-IND</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>waiţpra.</dt>
-      <dd>S1.G​-“clam”</dd>
-    </dl>
-    <div class="glend"><q>The clown bought some clams and consumed them.</q></div>
+    <GlossGroup>
+      <GlossEntry word="Hlerdvöé-wetxawá" gloss="T1​-S2​-“purchasing​/buying”​-PCR​—S2​-“eating food”​-RTR​-OBS" />
+      <GlossEntry word="kšilu" gloss="S1​-“performing as a clown”​-OBJ​-IND" />
+      <GlossEntry word="waiţpra." gloss="S1.G​-“clam”" />
+      <template #translation>The clown bought some clams and consumed them.</template>
+    </GlossGroup>
     <div class="expln">小丑买了些蛤吃（无话题焦点）</div>
 </div>
 <div class="indent">
-    <dl class="gloss">
-      <dt>Kšilu</dt>
-    </dl>
-    <dl class="gloss">
-      <dt>hlerdvöé-wetxawá</dt>
-    </dl>
-    <dl class="gloss">
-      <dt>waiţpra.</dt>
-    </dl>
-    <div class="glend"><q>It was the clown who bought some clams and consumed them.</q></div>
+    <GlossGroup>
+      <GlossEntry word="Kšilu" />
+      <GlossEntry word="hlerdvöé-wetxawá" />
+      <GlossEntry word="waiţpra." />
+      <template #translation>It was the clown who bought some clams and consumed them.</template>
+    </GlossGroup>
     <div class="expln">是小丑买了些蛤吃（小丑是焦点）</div>
 </div>
 <div class="indent">
-    <dl class="gloss">
-      <dt>Waiţpra</dt>
-    </dl>
-    <dl class="gloss">
-      <dt>kšilu</dt>
-    </dl>
-    <dl class="gloss">
-      <dt>hlerdvöé-wetxawá.</dt>
-    </dl>
-    <div class="glend"><q>As for the clams, it was the clown who bought and consumed them.</q></div>
+    <GlossGroup>
+      <GlossEntry word="Waiţpra" />
+      <GlossEntry word="kšilu" />
+      <GlossEntry word="hlerdvöé-wetxawá." />
+      <template #translation>As for the clams, it was the clown who bought and consumed them.</template>
+    </GlossGroup>
     <div class="expln">那些蛤么，是小丑买了吃。（蛤是话题，小丑是焦点）</div>
 </div>
 
@@ -98,31 +83,18 @@ New Ithkuil 使用词序完成同样的选择：话题置于句首，焦点直�
 词序可以调整以适应音位或语音美学效果，即听着顺耳。因为六个以上音节的词往往不太方便，所以一个包含太多词缀的构形词可以把一些元素（词缀、时体和其他模范畴、格辖、语式等）转移到小词中去，或变成独立的小词（见语法文档[第 8 章](../docs/08)）。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Wetxëimčëiřḑiríu</dt>
-      <dd>S2​-“eating food”​-AP2​/5₁​-EXT​/5₁​-NEG​/4₁​-HOR</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>eřdmilu.</dt>
-      <dd>S2​-“physician​/medical doctor”​-OBJ​-IND</dd>
-    </dl>
+    <GlossTable>
+      <GlossEntry word="Wetxëimčëiřḑiríu" gloss="S2​-“eating food”​-AP2​/5₁​-EXT​/5₁​-NEG​/4₁​-HOR" />
+      <GlossEntry word="eřdmilu." gloss="S2​-“physician​/medical doctor”​-OBJ​-IND" />
+    </GlossTable>
     <br>
-    <dl class="gloss">
-      <dt>→</dt>
-    </dl>
-    <dl class="gloss">
-      <dt>Riʼhlëimčëiřḑi</dt>
-      <dd>NEG​/4₁​-{VIIDom}​-AP2​/5₁​-EXT​/5₁​-{VIISub}</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>wetxíu</dt>
-      <dd>S2​-“eating food”​-HOR</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>eřdmilu.</dt>
-      <dd>S2​-“physician​/medical doctor”​-OBJ​-IND</dd>
-    </dl>
-    <div class="glend"><q>If only the physician wouldn’t eat his food in one gulp like that.</q></div>
+    <GlossEntry word="→" />
+    <GlossGroup>
+      <GlossEntry word="Riʼhlëimčëiřḑi" gloss="NEG​/4₁​-{VIIDom}​-AP2​/5₁​-EXT​/5₁​-{VIISub}" />
+      <GlossEntry word="wetxíu" gloss="S2​-“eating food”​-HOR" />
+      <GlossEntry word="eřdmilu." gloss="S2​-“physician​/medical doctor”​-OBJ​-IND" />
+      <template #translation>If only the physician wouldn’t eat his food in one gulp like that.</template>
+    </GlossGroup>
     <div class="expln">那医生别那样一个劲的吃才好。</div>
 </div>
 
@@ -130,7 +102,7 @@ New Ithkuil 使用词序完成同样的选择：话题置于句首，焦点直�
 
 ### 7 象似性
 
-一般语言往往有一些短语结构或词序样式，用来反映或强化一种说明描述对象的认知上的理解，即词序本身告诉我们应该怎样去理解话语。这种现象被称为「<tooltip label="iconicity">象似性</tooltip>」。最常见的是所谓的「次序象似性」，即词语顺序反映所述事件次序。像：「看一看，试一试，买一买」，「我来到，我看到，我征服」，「dine and dash」，描述的都是次序性事件，词语顺序反映事件次序。更改这些词序要么会导致无意义，要么会改变话语意义。以下例子颇有代表性：
+一般语言往往有一些短语结构或词序样式，用来反映或强化一种说明描述对象的认知上的理解，即词序本身告诉我们应该怎样去理解话语。这种现象被称为「<Orig label="iconicity">象似性</Orig>」。最常见的是所谓的「次序象似性」，即词语顺序反映所述事件次序。像：「看一看，试一试，买一买」，「我来到，我看到，我征服」，「dine and dash」，描述的都是次序性事件，词语顺序反映事件次序。更改这些词序要么会导致无意义，要么会改变话语意义。以下例子颇有代表性：
 
 <div class="indent">
 
@@ -185,19 +157,12 @@ New Ithkuil 用各种词缀（见词缀文档章节关于 Sequential/Temporal Af
 两句描述的都是路的同一属性：陡。区别来自发话者的视角。句(1)暗示的视角是从谷底向上，句(2)的是从谷顶向下。关键是语义上来说，视角本身和路的陡没什么关系。所以如果话语的认知意图只是描述峡谷内的垂直路径的陡度，两句话在 New Ithkuil 里只会有同一种表达，完全撇开视角，将句子改述为：
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Öga</dt>
-      <dd>EXN/6₁</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>krudmá</dt>
-      <dd>S1-“ascending descending at a slant”-DYN-PRX.N.RPV-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>wavňëʼifçuʼa.</dt>
-      <dd>S1-“valley”-DSZ/5₁-{Ca}-NAV</dd>
-    </dl>
-    <div class="glend"><q>The path through the canyon is steep.</q></div>
+    <GlossGroup>
+      <GlossEntry word="Öga" gloss="EXN/6₁" />
+      <GlossEntry word="krudmá" gloss="S1-“ascending descending at a slant”-DYN-PRX.N.RPV-OBS" />
+      <GlossEntry word="wavňëʼifçuʼa." gloss="S1-“valley”-DSZ/5₁-{Ca}-NAV" />
+      <template #translation>The path through the canyon is steep.</template>
+    </GlossGroup>
     <div class="expln">走峡谷的路（想象中）挺陡 / 峡谷之道似甚陡<br>[未必有人走在峡谷里（包括发话者），故「陡」仅作为说话者脑海中的一个猜测而存在]</div>
 </div>
 
@@ -219,32 +184,19 @@ New Ithkuil 用各种词缀（见词缀文档章节关于 Sequential/Temporal Af
 有时不是语义角色，而是一个论元关联隐含从句的问题。例如 He’s a tall president 意思是「他是个身材高的总统」。那为什么 He’s a likely president 意思不是「*他是个有可能的总统」？因为“tall”是描述相邻的对象“president”，“likely” 却不描述相邻的对象，毋宁说是描述该对象正在或将要参与的某个过程，即「竞选总统」。因此这两句英语里句法构成一样的话译到 New Ithkuil 时句法构成会很不一样：
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Mi</dt>
-      <dd>ma-AFF</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>charţouvvá</dt>
-      <dd>S1-“degree of height”-PTT/6₂-N-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>hruḑfiu-eʼvkyiržuišmóʼidde.</dt>
-      <dd>T2​-S3​-“group of authorities recognized as a government”​-IDP​—S2​-“leader​/director”​-OBJ​-HRC​/9₂​-FRM​/7₂​-PRX​-COR\FRA</dd>
-    </dl>
-    <div class="glend"><q>He’s a tall president.</q>[literally: There is much height to him who is the official supreme leader of the government.]</div>
+    <GlossGroup translation="&lt;q>He’s a tall president.&lt;/q>[literally: There is much height to him who is the official supreme leader of the government.]">
+      <GlossEntry word="Mi" gloss="ma-AFF" />
+      <GlossEntry word="charţouvvá" gloss="S1-“degree of height”-PTT/6₂-N-OBS" />
+      <GlossEntry word="hruḑfiu-eʼvkyiržuišmóʼidde." gloss="T2​-S3​-“group of authorities recognized as a government”​-IDP​—S2​-“leader​/director”​-OBJ​-HRC​/9₂​-FRM​/7₂​-PRX​-COR\FRA" />
+    </GlossGroup>
     <div class="expln">身为总统的他体验到很多高度 = 他是个高总统 / 他，作为总统，身材高大。</div>
 </div>
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Ma</dt>
-      <dd>ma-THM</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>hruḑfiu-eʼvkyiržuišmoiggórẓ.</dt>
-      <dd>T2​-S3​-“group of authorities recognized as a government”​-IDP​—S2​-“leader​/director”​-OBJ​-HRC​/9₂​-FRM​/7₂​-ICP​-PRB​/7₁​-OBS</dd>
-    </dl>
-    <div class="glend"><q>He’s a likely president.</q>[literally: He is one who probably will begin to be the official supreme leader of the government.]</div>
+    <GlossGroup translation="&lt;q>He’s a likely president.&lt;/q>[literally: He is one who probably will begin to be the official supreme leader of the government.]">
+      <GlossEntry word="Ma" gloss="ma-THM" />
+      <GlossEntry word="hruḑfiu-eʼvkyiržuišmoiggórẓ." gloss="T2​-S3​-“group of authorities recognized as a government”​-IDP​—S2​-“leader​/director”​-OBJ​-HRC​/9₂​-FRM​/7₂​-ICP​-PRB​/7₁​-OBS" />
+    </GlossGroup>
     <div class="expln">他很有可能会开始当总统 = 他很有可能当选总统</div>
 </div>
 
@@ -267,28 +219,18 @@ New Ithkuil 里，控制否定词缀对构形词的管辖关系，可准确说�
 另外还有个西方语言里没有的形态语义区分：绝对否定和相对否定。前者表示实体/事态的不存在/无发生是由于语境性前提不可用，后者则表示不存在/无发生是处境性的。如：
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Ellyurövvá</dt>
-      <dd>S2-“singing a song”-DYN-NEG/6₁-N-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>welaʼi.</dt>
-      <dd>S2-“human child”-ACT</dd>
-    </dl>
-    <div class="glend"><q>The child doesn’t sing.</q>[because (s)he can’t, i.e., (s)he is mute].</div>
+    <GlossGroup translation="&lt;q>The child doesn’t sing.&lt;/q>[because (s)he can’t, i.e., (s)he is mute].">
+      <GlossEntry word="Ellyurövvá" gloss="S2-“singing a song”-DYN-NEG/6₁-N-OBS" />
+      <GlossEntry word="welaʼi." gloss="S2-“human child”-ACT" />
+    </GlossGroup>
     <div class="expln">孩子不能唱 [因他无法，比如他是哑巴]</div>
 </div>
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Ellyurivvá</dt>
-      <dd>S2-“singing a song”-DYN-NEG/4₁-N-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>welaʼi.</dt>
-      <dd>S2-“human child”-ACT</dd>
-    </dl>
-    <div class="glend"><q>The child doesn’t sing.</q><br>[even though (s)he can, i.e., (s)he chooses not to]</div>
+    <GlossGroup translation="&lt;q>The child doesn’t sing.&lt;/q>&lt;br>[even though (s)he can, i.e., (s)he chooses not to]">
+      <GlossEntry word="Ellyurivvá" gloss="S2-“singing a song”-DYN-NEG/4₁-N-OBS" />
+      <GlossEntry word="welaʼi." gloss="S2-“human child”-ACT" />
+    </GlossGroup>
     <div class="expln">孩子不会唱 [能唱但选择不唱]</div>
 </div>
 
@@ -439,30 +381,14 @@ New Ithkuil 使用者在描述两个物体如何在空间中运动时，只需�
 根据上述内容，我们可以看出 New Ithkuil 在以绝对方式描述物体之间的相对位置时是多么精确。将一个描述三方位置情况的 New Ithkuil 句子狭义地翻译成英语，最能说明这一点。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Walacëirgaʼo</dt>
-      <dd>S1-“adult human”-GID/1₁-MVT/5₁-CNR</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>wele</dt>
-      <dd>S2-“human child”-ABS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>hlegä-ufpyulevgyawá</dt>
-      <dd>T1-S2-“rapid ambulation (run, gallop)”-INS—S3-“from right, ahead, & above”-DYN-P27/3₁-RTR-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>arctúdaʼo</dt>
-      <dd>S1-“observation”-DYN-PRX-CNR\FRA</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>luyaňë</dt>
-      <dd>1m-IND-THM-pa</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>wafkwiʼa.</dt>
-      <dd>S1-“position right, behind, & below”-LOC</dd>
-    </dl>
+    <GlossTable>
+      <GlossEntry word="Walacëirgaʼo" gloss="S1-“adult human”-GID/1₁-MVT/5₁-CNR" />
+      <GlossEntry word="wele" gloss="S2-“human child”-ABS" />
+      <GlossEntry word="hlegä-ufpyulevgyawá" gloss="T1-S2-“rapid ambulation (run, gallop)”-INS—S3-“from right, ahead, & above”-DYN-P27/3₁-RTR-OBS" />
+      <GlossEntry word="arctúdaʼo" gloss="S1-“observation”-DYN-PRX-CNR\FRA" />
+      <GlossEntry word="luyaňë" gloss="1m-IND-THM-pa" />
+      <GlossEntry word="wafkwiʼa." gloss="S1-“position right, behind, & below”-LOC" />
+    </GlossTable>
 </div>
 
 简单翻译如下：
@@ -580,82 +506,53 @@ New Ithkuil 把「拥有」的概念拆分为若干更具体的功能状态和�
 1. 把拥有者放到**主事格**（如果涉及状态变化或状态体验，可考虑其他论元格），而拥有对象加上适当一种**邻置正格辅**并改成**动词**形式，于是「我有一本书」大概翻译成「存在一本书的拥有者，其是我」，即「我是一本书的拥有者」。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Eňtyarkaiswá</dt>
-      <dd>S2-“written page”-COA.MSC-(acc:POS)₁-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>la</dt>
-      <dd>1m-THM</dd>
-    </dl>
+    <GlossTable>
+      <GlossEntry word="Eňtyarkaiswá" gloss="S2-“written page”-COA.MSC-(acc:POS)₁-OBS" />
+      <GlossEntry word="la" gloss="1m-THM" />
+    </GlossTable>
     <div class="expln"><q>Iʼm the alienable/circumstantial possessor of the book</q></div>
 </div>
 
 2. 把拥有者放到适当一种**邻置格**（如果是**指代**，可选择以词缀形式放在构形词上；如果管辖次序正确，构形词也可转作**联构词**来修饰，并使用适当的**邻置格式**），而拥有对象改成动词形式，于是「我有一本书」大概翻译成「存在一本书，其拥有者是我」。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Eňtyarká</dt>
-      <dd>S2-“written page”-COA.MSC-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>lai.</dt>
-      <dd>1m-POS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>/</dt>
-    </dl>
-    <dl class="gloss">
-      <dt>Eňtyarkialá.</dt>
-      <dd>S2-“written page”-COA.MSC-(1m-POS)-OBS</dd>
-    </dl>
+    <GlossTable>
+      <GlossEntry word="Eňtyarká" gloss="S2-“written page”-COA.MSC-OBS" />
+      <GlossEntry word="lai." gloss="1m-POS" />
+      <GlossEntry word="/" />
+      <GlossEntry word="Eňtyarkialá." gloss="S2-“written page”-COA.MSC-(1m-POS)-OBS" />
+    </GlossTable>
     <div class="expln"><q>There is my book. / There is a book, possessed by me alienably or circumstantially.</q></div>
 </div>
 
 3. 把拥有者加上适当一种**邻置反格辅**并改成动词形式，而拥有对象放到**主事格**（如果涉及状态变化或状态体验，可考虑其他论元格），于是「我有一本书」大概翻译成「存在我所拥有的东西，其是书」，即「书是我所拥有的」。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Laxaišwainļ</dt>
-      <dd>1m-(ia:POS)₁-(OBS)</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>eňtyarka.</dt>
-      <dd>S2-“written page”-COA.MSC-THM</dd>
-    </dl>
+    <GlossTable>
+      <GlossEntry word="Laxaišwainļ" gloss="1m-(ia:POS)₁-(OBS)" />
+      <GlossEntry word="eňtyarka." gloss="S2-“written page”-COA.MSC-THM" />
+    </GlossTable>
     <div class="expln"><q>The book is that which I alienably or circumstantially possesses</q></div>
 </div>
 
 4. 把拥有者加上适当一种**邻置格叠加**并改成动词形式，而拥有对象放到**主事格**（如果涉及状态变化或状态体验，可考虑其他论元格）；这意味着将格关系动词化，于是「我有一本书」大概翻译成「书『拥有于我』」。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Waelailwá</dt>
-      <dd>1m-(case:POS)-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>eňtyarka.</dt>
-      <dd>S2-“written page”-COA.MSC-THM</dd>
-    </dl>
+    <GlossTable>
+      <GlossEntry word="Waelailwá" gloss="1m-(case:POS)-OBS" />
+      <GlossEntry word="eňtyarka." gloss="S2-“written page”-COA.MSC-THM" />
+    </GlossTable>
     <div class="expln"><q>The book is that which I alienably or circumstantially possesses</q></div>
 </div>
 
 搭配 -ŘK- & -ŘKW- 词根动词时，拥有对象用**刺激格**，表示触发存在性状态，而拥有者用**感事格**。
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Wořká</dt>
-      <dd>S0-“alienable possession/ownership”-OBS</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>li</dt>
-      <dd>1m-AFF</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>eňtyarkëi.</dt>
-      <dd>S2-“written page”-COA.MSC-STM</dd>
-    </dl>
-    <div class="glend"><q>I possess a book alienably.</q>/<q>The book triggers an existential state, i.e. alienable possession, that I experience.</q></div>
+    <GlossGroup translation="&lt;q>I possess a book alienably.&lt;/q>/&lt;q>The book triggers an existential state, i.e. alienable possession, that I experience.&lt;/q>">
+      <GlossEntry word="Wořká" gloss="S0-“alienable possession/ownership”-OBS" />
+      <GlossEntry word="li" gloss="1m-AFF" />
+      <GlossEntry word="eňtyarkëi." gloss="S2-“written page”-COA.MSC-STM" />
+    </GlossGroup>
     <div class="expln">存在可转让占有，该存在性状态由一本书所触发，由我体验</div>
 </div>
 
@@ -686,24 +583,18 @@ Ithkuil 没有相当于「什么」、「哪里」、「何时」、「为什么
 
 ### 翻译比喻或转喻结构的短语
 
-New Ithkuil 的语法使我们了解到，我们对日常生活经验的理解和表达方式很多都是以比喻和转喻[^1]构成的。New Ithkuil 有若干方法允许外显指明比喻性的概念，包括**喻意语境** 、**联接&如同格式**、转喻词缀 -ẓd <abbr>MET</abbr>、比喻性部件词缀 -mž <abbr>PWC</abbr> 和 -nz <abbr>PWF</abbr>；此外还有新增的「语义网」词缀 -tv <abbr>SMN</abbr> 和 -ţs <abbr>ERN</abbr>。
+New Ithkuil 的语法使我们了解到，我们对日常生活经验的理解和表达方式很多都是以比喻和转喻[^1]构成的。New Ithkuil 有若干方法允许外显指明比喻性的概念，包括**喻意语境** 、**联接&如同格式**、转喻词缀 -ẓd <Term code="met" />、比喻性部件词缀 -mž <Term code="pwc" /> 和 -nz <Term code="pwf" />；此外还有新增的「语义网」词缀 -tv <Term code="smn" /> 和 -ţs <Term code="ern" />。
 
 [^1]: 转喻：用实体的某个属性、关联事物、活动等指代实体本身，如「跟厨房说，火腿奶酪还要加一份薯条」；「白宫下了命令」
 
 例如：
 
 <div class="indent">
-    <dl class="gloss">
-      <dt>Wioseʼẓdua</dt>
-      <dd>S2.N-“[inanimate/abstract carrier]”-MET/3₁-{Ca}-CSD</dd>
-      <dd>词干二/宇宙界-【无生·抽象载】-MET/3₁-观念格</dd>
-    </dl>
-    <dl class="gloss">
-      <dt>Iţkuil</dt>
-      <dd>“Ithkuil”</dd>
-      <dd>「Ithkuil」</dd>
-    </dl>
-    <div class="glend"><q>(Users of) Ithkuil think…</q></div>
+    <GlossGroup>
+      <GlossEntry word="Wioseʼẓdua" gloss="S2.N-“[inanimate/abstract carrier]”-MET/3₁-{Ca}-CSD" meaning="词干二/宇宙界-【无生·抽象载】-MET/3₁-观念格" />
+      <GlossEntry word="Iţkuil" gloss="“Ithkuil”" meaning="「Ithkuil」" />
+      <template #translation>(Users of) Ithkuil think…</template>
+    </GlossGroup>
     <div class="expln">Ithkuil（的使用者）认为…</div>
 </div>
 

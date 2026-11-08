@@ -8,7 +8,7 @@ title: Affixual Slot Template
 <table>
    <tr>
       <td colspan="5">
-         <h5><strong>-? <abbr>MSH</abbr> Morphosyntactic Helper & Accessor</strong></h5>
+         <h5><strong>-? <Term code="msh" /> Morphosyntactic Helper & Accessor</strong></h5>
       </td>
    </tr>
    <tr>
@@ -49,8 +49,8 @@ title: Affixual Slot Template
       <td>This affix sets a next Branch as the current Branch so that new affixes can be put in. If the current branch
          is already the last branch, it will loop back to the Main Branch (Depending on the number of D1s before the new
          D2, what the “last branch” refers to may vary). [This affix uses a relative positioning system by default. If
-         one wants an absolute positioning system, apply Type-3 <abbr>XX#/3</abbr> to this affix for specifying the number of
-         Branches created by D1, e.g, XX0 for the Main Branch, XX1 for the Branch created by first D1, etc.]
+         one wants an absolute positioning system, apply Type-3 <Term code="XX#/3" /> to this affix for specifying the number of
+         Branches created by D1, e.g, XXZ for the Main Branch, XX1 for the Branch created by first D1, etc.]
       </td>
       <td colspan="2">This affix returns y = f(INPUT): an output of a governed affix/Group/brackets; where INPUT = Stem.
       </td>
@@ -62,7 +62,7 @@ title: Affixual Slot Template
          </p>
       </td>
       <td>This affix merges a Branch created by the nearest preceding D1 creates onto the current Branch [using Type-3
-         <abbr>$1</abbr>, specify the number of Branches created by D1, e.g, XX0 for the Main Branch, XX1 for the Branch created
+         <Term code="$1" />, specify the number of Branches created by D1, e.g, XXZ for the Main Branch, XX1 for the Branch created
          by first D1, etc.]
       </td>
       <td colspan="2">This affix returns z = R(x,y): a relationship between both x and y of a governed
@@ -150,11 +150,11 @@ title: Affixual Slot Template
    </tr>
 </table>
 
-An Affix, a Group, or a Parentheme, aka _parenthetical expression_, (all optionally with a Type-2 <abbr>MSH</abbr>) counts as an Element.
+An Affix, a Group, or a Parentheme, aka _parenthetical expression_, (all optionally with a Type-2 <Term code="msh" />) counts as an Element.
 
-A Group is like a Parentheme. However, Type-1 <abbr>MSH</abbr> D5-7 belong to a kind of postfix operator, not a circumfix operator like D7 and D9. If there are brackets in the affixual expression, you must do the part inside the brackets first. Brackets help express some nuances.
+A Group is like a Parentheme. However, Type-1 <Term code="msh" /> D5-7 belong to a kind of postfix operator, not a circumfix operator like D7 and D9. If there are brackets in the affixual expression, you must do the part inside the brackets first. Brackets help express some nuances.
 
-The MSA affix is similar to Type-2/3 <abbr>MSH</abbr>, so it is impossible for them to be connected without other affixes.
+The MSA affix is similar to Type-2/3 <Term code="msh" />, so it is impossible for them to be connected without other affixes.
 
 ## On Branch
 
@@ -168,9 +168,9 @@ Purpose:
 
 How to Use:
 
-* Create branch: Use an <abbr>MSH/1₁</abbr> affix to create a new branch in the affixual slot, so that you can reference related content, distinguishing and organizing different parts within the overall structure.
-* Switch branch: Use an <abbr>MSH/2₁</abbr> affix to locate the current operation to a specific branch, so that you can add or modify affixes on that branch.
-* Merge branch: Use an<abbr> MSH/3₁</abbr> affix to merge affixes from different branches into the current branch, so that you can achieve interaction and fusion between different branches.
+* Create branch: Use an <Term code="MSH/1₁" /> affix to create a new branch in the affixual slot, so that you can reference related content, distinguishing and organizing different parts within the overall structure.
+* Switch branch: Use an <Term code="MSH/2₁" /> affix to locate the current operation to a specific branch, so that you can add or modify affixes on that branch.
+* Merge branch: Use an<Term code=" MSH/3₁" /> affix to merge affixes from different branches into the current branch, so that you can achieve interaction and fusion between different branches.
 
 ### Illustration with Examples of the Role of Branch
 
@@ -293,11 +293,11 @@ With the introduction of new branches, it is possible to combine different attri
 
 The advantage of using branches is that they allow you to combine existing information in a flexible way, avoiding redundancy, while maintaining the simplicity and coherence of your statements.
 
-Note that the outputs of multiple branches will be combined into a whole, which is why ‘and’ is used in the translation to connect each output, and square brackets are used to enclose them, as they will be applied as a whole by the semantic/grammatical information in other slots that follows that affixual slot. The order of the expression represented by branches in the output is not important because they have the same status. The conjunction relationship could be modified through Type-3 coordinative affix adjacent to the <abbr>MSH/1₁</abbr>.
+Note that the outputs of multiple branches will be combined into a whole, which is why ‘and’ is used in the translation to connect each output, and square brackets are used to enclose them, as they will be applied as a whole by the semantic/grammatical information in other slots that follows that affixual slot. The order of the expression represented by branches in the output is not important because they have the same status. The conjunction relationship could be modified through Type-3 coordinative affix adjacent to the <Term code="MSH/1₁" />.
 
 ##### Create a Sub-branch
 
-Consecutive <abbr>MSH/1₁</abbr> affixes mean that these branches are at the same level, and do not mean that the latter branch is a sub-branch of the previous one.
+Consecutive <Term code="MSH/1₁" /> affixes mean that these branches are at the same level, and do not mean that the latter branch is a sub-branch of the previous one.
 
 If there’s a branch structure like
 
@@ -339,7 +339,7 @@ STEM-AFFIX0
     -AFFIX5-AFFIX6
 ```
 
-One can’t write it as `S-A0-<abbr>MSH</abbr>/1₁-MSH/1₁-MSH/1₁-MSH/1₁-A1-A2-MSH/2₁-A3-MSH/2₁-A4-MSH/2₁-A5-A6`, which denotes
+One can’t write it as `S-A0-<Term code="msh" />/1₁-MSH/1₁-MSH/1₁-MSH/1₁-A1-A2-MSH/2₁-A3-MSH/2₁-A4-MSH/2₁-A5-A6`, which denotes
 
 ```
 STEM-AFFIX0
@@ -368,7 +368,7 @@ gitGraph LR:
     commit id:"Affix6"
 ```
 
-Instead, by the <abbr>MSH/2₁</abbr> with Type-3 <abbr>XX0/3</abbr>, one can commit subsequent affixes onto the main branch. Thus, write it as `S-MSH/1₁-MSH/1₁-MSH/1₁-MSH/1₁-A1-A2-MSH/2₁-A3-MSH/2₁-A4-MSH/2₁-A5-A6-MSH/2₁(-XX0/3₃)`, where since the last branch has been reached, a new <abbr>MSH/2₁</abbr> will indicate a return to the main branch, and it is feasible to omit XX0/3₃ here.
+Instead, by the <Term code="MSH/2₁" /> with Type-3 <Term code="XXZ/3" />, one can commit subsequent affixes onto the main branch. Thus, write it as `S-MSH/1₁-MSH/1₁-MSH/1₁-MSH/1₁-A1-A2-MSH/2₁-A3-MSH/2₁-A4-MSH/2₁-A5-A6-MSH/2₁(-XXZ/3₃)`, where since the last branch has been reached, a new <Term code="MSH/2₁" /> will indicate a return to the main branch, and it is feasible to omit XXZ/3₃ here.
 
 ```mermaid
 gitGraph LR:
@@ -390,9 +390,9 @@ gitGraph LR:
     commit id:"Affix0"
 ```
 
-However, through Type-3 <abbr>$1</abbr>, one can arbitrarily specify a branch to set as the current branch. For example, these following examples are also semantically equivalent and have the same structure in the plain text visualization, but git graph visualization provides different structures:
+However, through Type-3 <Term code="$1" />, one can arbitrarily specify a branch to set as the current branch. For example, these following examples are also semantically equivalent and have the same structure in the plain text visualization, but git graph visualization provides different structures:
 
-* `S-MSH/1₁-MSH/1₁-MSH/1₁-MSH/1₁-MSH/2₁-XX0/3₃-A0-XX1/3₃-A1-A2-MSH/2₁-A3-MSH/2₁-A4-MSH/2₁-A5-A6-MSH/2₁`
+* `S-MSH/1₁-MSH/1₁-MSH/1₁-MSH/1₁-MSH/2₁-XXZ/3₃-A0-XX1/3₃-A1-A2-MSH/2₁-A3-MSH/2₁-A4-MSH/2₁-A5-A6-MSH/2₁`
 
 ```mermaid
 gitGraph LR:
@@ -414,7 +414,7 @@ gitGraph LR:
     commit id:"Affix6"
 ```
 
-* `S-MSH/1₁-MSH/1₁-MSH/1₁-MSH/1₁-A1-A2-MSH/2₁-XX0/3₃-A0-MSH/2₁-XX2/3₃-A3-MSH/2₁-A4-MSH/2₁-A5-A6-MSH/2₁`
+* `S-MSH/1₁-MSH/1₁-MSH/1₁-MSH/1₁-A1-A2-MSH/2₁-XXZ/3₃-A0-MSH/2₁-XX2/3₃-A3-MSH/2₁-A4-MSH/2₁-A5-A6-MSH/2₁`
 
 ```mermaid
 gitGraph LR:
