@@ -5,6 +5,8 @@ import Term from '../components/Term.vue';
 import Affix from '../components/Affix.vue';
 import Root from '../components/Root.vue';
 import Orig from '../components/Orig.vue';
+import IthkuilWord from '../components/IthkuilWord.vue';
+import Referential from '../components/Referential.vue';
 
 const md = new MarkdownIt({ html: true, breaks: false });
 
@@ -28,7 +30,7 @@ for (const [p, mod] of Object.entries(CHAPTER_DICTS)) {
   Object.assign(i18nDict[locale], mod.default || mod);
 }
 
-const COMPONENT_MAP = { Term, Affix, Root, Orig };
+const COMPONENT_MAP = { Term, Affix, Root, Orig, IthkuilWord, Referential };
 
 function parseAttrs(raw) {
   const props = {};

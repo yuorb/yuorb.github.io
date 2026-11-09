@@ -93,8 +93,12 @@ export function tocHeadingI18nPlugin(): Plugin {
 
         const fill = (list: any[]) => {
           for (const h of list) {
-            const text = slugToText.get(h.slug);
+            let text = slugToText.get(h.slug);
             if (text) {
+              // 清理字典值中的组件标签（如 <Term code="csl" />），转为大写缩写
+              text = text.replace(/<Term\s+code="([^"]+)"\s*\/>/g, (_m: string, code: string) => code.toUpperCase());
+              // 去掉可能残留的其他 HTML 标签
+              text = text.replace(/<[^>]+>/g, '');
               h.title = text;
             }
             if (Array.isArray(h.children)) fill(h.children);

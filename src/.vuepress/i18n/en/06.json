@@ -8,8 +8,8 @@
   "19d74b4865": "**Validation** refers to the evidential basis for a statement in ASSERTIVE Illocution. Like various Native American and other natural languages, New Ithkuil requires a speaker to grammatically indicate the evidential source for an any assertion. Note that Validation applies only to formatives with ASSERTIVE Illocution; it does not apply to the other eight Illocutions, as they are not making a truth claim about the world. There are nine Validations: **OBSERVATIONAL**, **RECOLLECTIVE**, **PURPORTIVE**, **REPORTIVE**, **UNSPECIFIED**, **IMAGINARY**, **CONVENTIONAL**, **INTUITIVE**, and **INFERENTIAL**, explained below:",
   "4f2ab4f974": "6.1.3 Slot IX `Vk` Affix Values Denoting Illocution and Validation",
   "29dc8bc4e6": "6.1.4 Examples of Illocution and Validation In Use",
-  "1ebb385eca": "<GlossEntry word=\"Wimbruswiöháu!\" gloss=\"[default Ca]-/CPT-“compete.to.win”-ca:IND-SLF:BEN-<b>DEC</b>\">Here’s the winner! / We have a winner!</GlossEntry>",
-  "5c534bfc05": "<GlossEntry word=\"Wušštilkřóu!\" gloss=\"[default Ca]-S3/PRC-“SARS-CoV-2.virus”-ADI₁/4-<b>ADM</b>\">Beware of getting Covid-19!</GlossEntry>",
+  "1ebb385eca": "<span class=\"gloss-entry\">Wimbruswiöháu! — [default Ca]-/CPT-“compete.to.win”-ca:IND-SLF:BEN-<b>DEC</b> Here’s the winner! / We have a winner!</span>",
+  "5c534bfc05": "<span class=\"gloss-entry\">Wušštilkřóu! — [default Ca]-S3/PRC-“SARS-CoV-2.virus”-ADI₁/4-<b>ADM</b> Beware of getting Covid-19!</span>",
   "cf0dcdc0fa": "6.2 Case-Frames",
   "495f57bfc9": "Virtually all languages allow for sentences to be hierarchically embedded within other sentences, a process termed **subordination**. In Western languages, the embedded sentence becomes either a subordinate clause or a relative clause, explicitly introduced by a conjunction such as ‘that,’ ‘which,’ ‘who,’ ‘where,’‘although,’‘if,’‘while,’‘whereas,’ or a preposition followed by a conjunction, such as ‘through which,’‘by whom,’etc. In English, such clauses can also occur as an infinitive or gerundial verb construction. Both relative and subordinate clauses are illustrated in the following sentences:",
   "a6e13401ab": "<q>The dog <b>that ate my hat</b> belongs to them.</q>",
@@ -38,6 +38,7 @@
   "4e20512e26": "If the Case-Frame is inserted at the beginning or into the middle of the main sentence, the final word of the Case-Frame will usually carry a special affix, -**n** (see the <Affix id=\"tpf\" /> affix in the Affixes document), which signifies the end of the frame if this will help to avoid confusion as to which words in the sentence belong inside the frame (i.e., with the secondary sentence), and which belong to the main sentence. A Case-Frame requires that its verb appear as the first element of the Case-Frame.",
   "76ab922168": "In general, the Perspective of the verb in the secondary sentence operates independently from that of the main verb, however, it is also common for the Perspective of the verb in the secondary sentence to be placed in the ABSTRACT, which has the effect of deferring all Perspective information about the verb to the main verb, similarly to the way English subordinate clauses using gerunds and infinitives defer all tense information to the main verb of the sentence.",
   "a75b6fe52e": "6.2.2 Example of Case-Frames in Use",
+  "91fd612c06": "Note the formative **wairţtuʼzwu** in this sentence. Without the glottal stop (as in the original **wairţtuzwu**), the **IND** case accessor would scope over the Agglomerative perspective (**G**), meaning “the one who does some studying.” To precisely convey “the students (at least one of those who study),” a glottal stop (**ʼ**) is inserted into this formative. This shortcut effectively inverts the semantic scope between the Slot V affix and the case accessor, ensuring that the Agglomerative perspective properly scopes over the case accessor. ",
   "a46c590995": "6.3 Relative Clause Formation",
   "3a0dd4fe5a": "Generally, New Ithkuil uses the RELATIVE Case and the DESCRIPTIVE Case to form relative clauses. Usage is shown via the examples below. (NOTE: In the examples below, default morphological values such as <Term code=\"STA/BSC\" /> Function/Specification, <Term code=\"prc\" /> version, <Term code=\"ASR/OBS\" /> Illocution/Validation, or default `Ca` are not listed in the interlinear analyses.)",
   "82c64414eb": "(1a)",
@@ -76,6 +77,6 @@
   "68b2fef332": "CVN",
   "271c375766": "ITU",
   "9517fd0bf8": "INF",
-  "34c4bec886": "<Term code=\"asr\" /> ASSERTIVE Illocution",
+  "dbe1f19503": "ASR ASSERTIVE Illocution",
   "b842d142f1": "Other Illocutions"
 }
