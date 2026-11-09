@@ -1,19 +1,17 @@
-<template>
-  <span v-html="rendered"></span>
-</template>
+<script>
+import { toRef, h } from 'vue';
+import { useTranslatableRender } from '../composables/useTranslatableRender.js';
 
-<script setup>
-import { computed } from 'vue';
-import { usePageLang } from 'vuepress/client';
-
-const props = defineProps({
-  id: { type: String, required: true }
-});
-
-const lang = usePageLang();
-const rendered = computed(() => {
-  // 由构建期注入的字典查表逻辑填充
-  // 具体实现见 2.6
-  return `[missing: ${props.id}@${lang.value}]`;
-});
+export default {
+  name: 'Translatable',
+  props: {
+    id: { type: String, required: true },
+  },
+  setup(props) {
+    const rendered = useTranslatableRender(toRef(props, 'id'));
+    // 阶段 2：保持原行为，输出 <span> 数组（与现有 <p><translatable /></p> 兼容）
+    // 阶段 3：改为 h('p', rendered.value)
+    return () => (rendered.value === null ? null : h('p', rendered.value));
+  },
+};
 </script>

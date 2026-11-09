@@ -1,0 +1,10 @@
+{
+  "test-title": "Title Component Test",
+  "test-tab": "Tab Label Component",
+  "test-q": "quoted text",
+  "test-dt": "dt content",
+  "test-dd": "dd content",
+  "test-summary": "Summary Content",
+  "test-li-inline": "list item text",
+  "test-oli-inline": "ordered list item text"
+}

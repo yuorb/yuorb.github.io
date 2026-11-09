@@ -1,0 +1,92 @@
+import { computed, h } from 'vue';
+import { usePageLang } from 'vuepress/client';
+import MarkdownIt from 'markdown-it';
+import Term from '../components/Term.vue';
+import Affix from '../components/Affix.vue';
+import Root from '../components/Root.vue';
+import Orig from '../components/Orig.vue';
+
+const md = new MarkdownIt({ html: true, breaks: false });
+
+const CHAPTER_DICTS = import.meta.glob(
+  [
+    '../i18n/en/*.json',
+    '../i18n/zh/*.json',
+    '../i18n/ja/*.json',
+    '../i18n/fr/*.json',
+    '../i18n/es/*.json',
+  ],
+  { eager: true }
+);
+
+const i18nDict = {};
+for (const [p, mod] of Object.entries(CHAPTER_DICTS)) {
+  const m = p.match(/\/i18n\/([^/]+)\/[^/]+\.json$/);
+  if (!m) continue;
+  const locale = m[1];
+  if (!i18nDict[locale]) i18nDict[locale] = {};
+  Object.assign(i18nDict[locale], mod.default || mod);
+}
+
+const COMPONENT_MAP = { Term, Affix, Root, Orig };
+
+function parseAttrs(raw) {
+  const props = {};
+  const re = /([A-Za-z0-9_-]+)="([^"]*)"/g;
+  let m;
+  while ((m = re.exec(raw))) props[m[1]] = m[2];
+  return props;
+}
+
+export function useTranslatableRender(idRef) {
+  const lang = usePageLang();
+
+  const rendered = computed(() => {
+    const short = lang.value.split('-')[0];
+    let text = null;
+    for (const l of [short, 'en']) {
+      const dict = i18nDict[l];
+      if (dict && Object.prototype.hasOwnProperty.call(dict, idRef.value)) {
+        text = dict[idRef.value];
+        break;
+      }
+    }
+    if (text === null) {
+      if (typeof console !== 'undefined') {
+        console.warn(`[Translatable] 字典缺失 id="${idRef.value}" @ ${lang.value}`);
+      }
+      return null;
+    }
+
+    try {
+      const comps = [];
+      const processedText = text.replace(/<([A-Z][A-Za-z0-9_-]*)(\s[^>]*)?\/>/g, (match, name, attrsRaw) => {
+        if (COMPONENT_MAP[name]) {
+          comps.push({ name, attrs: parseAttrs(attrsRaw || '') });
+          return `<!-- NIGHT_COMPONENT_${comps.length - 1} -->`;
+        }
+        return match;
+      });
+
+      const html = md.renderInline(processedText, {});
+      const parts = html.split(/(<!-- NIGHT_COMPONENT_\d+ -->)/g);
+      const out = [];
+      for (const part of parts) {
+        if (!part) continue;
+        const match = part.match(/^<!-- NIGHT_COMPONENT_(\d+) -->$/);
+        if (match) {
+          const comp = comps[Number(match[1])];
+          out.push(h(COMPONENT_MAP[comp.name], comp.attrs));
+        } else {
+          out.push(h('span', { innerHTML: part }));
+        }
+      }
+      return out;
+    } catch (e) {
+      console.error('[Translatable] 渲染失败', idRef.value, text, e);
+      return [h('span', text)];
+    }
+  });
+
+  return rendered;
+}

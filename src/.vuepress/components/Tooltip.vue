@@ -106,6 +106,8 @@ const printText = computed(() => tUi('printLabel').replace('{label}', props.labe
 
   /* 强制隔离外部背景色 */
   background: transparent !important;
+  /* 触发器文字跟随上下文颜色，覆盖全局 .vue-custom-tooltip 的 color: white */
+  color: inherit;
 }
 
 .vue-custom-tooltip.is-underlined {

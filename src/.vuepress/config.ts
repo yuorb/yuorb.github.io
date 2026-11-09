@@ -6,6 +6,7 @@ import ReplaceParenthesesPlugin from './plugins/replaceParentheses'
 import { tableEnhancerPlugin } from './plugins/table-enhancer/index';
 import { mermaidConfigPlugin } from './plugins/mermaid-config/index';
 import { copyToastPlugin } from './plugins/copy-toast/index';
+import { tocHeadingI18nPlugin } from './plugins/toc-heading-i18n/index';
 import theme from "./theme";
 
 const __dirname = getDirname(import.meta.url)
@@ -132,6 +133,7 @@ export default defineUserConfig({
     tableEnhancerPlugin(),
     mermaidConfigPlugin(),
     copyToastPlugin(),
+    tocHeadingI18nPlugin(),
     registerComponentsPlugin({
       componentsDir: path.resolve(__dirname, './components'),
     }),

@@ -36,6 +36,7 @@
     "artplayer": "^5.4.0",
     "flowchart.ts": "3.0.1",
     "katex": "0.18.9",
+    "markdown-it": "14.1.0",
     "mermaid": "12.2.0",
     "opencc-js": "^1.4.2",
     "reveal.js": "6.0.2",
