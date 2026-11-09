@@ -46,3 +46,7 @@ pnpm docs:dev
 ```
 
 VuePress will initiate a hot-reloading development server accessible at http://localhost:8080. Any modifications made to your markdown files will automatically update the content in the browser.
+
+---
+
+This project uses a mixed license: Code is licensed under the MIT License, and documentation content is licensed under CC BY 4.0. See LICENSE for details.
