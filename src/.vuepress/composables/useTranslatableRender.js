@@ -8,7 +8,7 @@ import Orig from '../components/Orig.vue';
 import IthkuilWord from '../components/IthkuilWord.vue';
 import Referential from '../components/Referential.vue';
 
-const md = new MarkdownIt({ html: true, breaks: false });
+const md = new MarkdownIt({ html: true, breaks: true });
 
 const CHAPTER_DICTS = import.meta.glob(
   [
@@ -43,6 +43,10 @@ function parseAttrs(raw) {
 export function useTranslatableRender(idRef) {
   const lang = usePageLang();
 
+  /** 字典里可能写 code=，但组件只接受 id=（如 <Referential code="ma" />） */
+  const normalizeAttrs = (name, attrs) =>
+    name === 'Referential' && attrs.code && !attrs.id ? { ...attrs, id: attrs.code } : attrs;
+
   const rendered = computed(() => {
     const short = lang.value.split('-')[0];
     let text = null;
@@ -64,7 +68,7 @@ export function useTranslatableRender(idRef) {
       const comps = [];
       const processedText = text.replace(/<([A-Z][A-Za-z0-9_-]*)(\s[^>]*)?\/>/g, (match, name, attrsRaw) => {
         if (COMPONENT_MAP[name]) {
-          comps.push({ name, attrs: parseAttrs(attrsRaw || '') });
+          comps.push({ name, attrs: normalizeAttrs(name, parseAttrs(attrsRaw || '')) });
           return `<!-- NIGHT_COMPONENT_${comps.length - 1} -->`;
         }
         return match;

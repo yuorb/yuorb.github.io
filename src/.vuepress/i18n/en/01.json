@@ -86,5 +86,18 @@
   "dd790fa23a": "Fricatives",
   "4fc9f9f659": "Affricates",
   "5285cf85d9": "Flap~Trill",
-  "a76079f546": "Approximants"
+  "a76079f546": "Approximants",
+  "e0e89ca6fd": "LABIAL",
+  "f0605a428e": "APICO-DENTAL",
+  "902cf82961": "VELAR",
+  "730369daa0": "GLOTTAL",
+  "f8fa5e1ef4": "LABIO-DENTAL",
+  "d9a8f63dcd": "INTER-DENTAL",
+  "b8474058bb": "APICO-ALVEOLAR",
+  "3dc540f9b5": "ALVEOLO-PALATAL",
+  "73f7b24074": "PALATAL",
+  "cb73be0039": "LATERAL",
+  "7e6b5a5c5e": "ALVEOLAR",
+  "a59de39899": "LABIO-VELAR",
+  "5910f4355f": "UVULAR"
 }

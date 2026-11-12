@@ -1,9 +1,10 @@
-<!-- TODO: zh 重做时以 en/docs/glossary.md 为基准，统一术语表结构；glossary 专攻缩写（语法/词缀/referential），term 专攻语言概念。 -->
 ---
 title: 术语表
 ---
+<!-- TODO: zh 重做时以 en/docs/glossary.md 为基准，统一术语表结构；glossary 专攻缩写（语法/词缀/referential），term 专攻语言概念。 -->
 
 ::: tabs
+
 
 @tab 基本概念
 
