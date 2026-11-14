@@ -117,6 +117,26 @@ const isParsed = ref(false);
 // 匹配 Ithkuil 词元（包含基础字母、带变音符号的字母、撇号）
 const TOKEN_REGEX = /[a-zA-ZÀ-ÿ\u0100-\u017F\u0323\u0300-\u036Fʼ]+/g;
 
+/**
+ * 安全解析封装。
+ *
+ * 背景：`@zsnout/ithkuil` 的 `parse/formative/ca.js`（0.1.122 版）在抛出异常**之前**
+ * 会先执行 `console.error(new Error().stack)`；也就是说即使调用方 try/catch 住了异常，
+ * 构建日志里仍会刷出成对的 `Error` + 调用栈（SSG 阶段一次 50 条）。
+ *
+ * 处理：只在这一次同步调用期间临时屏蔽库内部的 console.error，随后立即还原。
+ * 我们自己的降级告警仍由外层 catch 输出，且不影响页面上其他真实的 console.error。
+ */
+const safeParseWord = (token) => {
+  const originalError = console.error;
+  console.error = () => {};
+  try {
+    return parseWord(token);
+  } finally {
+    console.error = originalError;
+  }
+};
+
 const parse = () => {
   if (isParsed.value) return;
 
@@ -146,7 +166,18 @@ const parse = () => {
 
       // 2. 处理当前词元
       const token = match[0];
-      const parsed = parseWord(token);
+      let parsed = null;
+      try {
+        parsed = safeParseWord(token);
+      } catch (err) {
+        // 防御：非构形词（如 PRL/RCP 等术语缩写）或库不支持的词形，
+        // 解析失败即降级为原样文本，绝不让异常冒泡拖垮整页渲染。
+        console.warn(
+          `[IthkuilWord] parseWord 失败，已降级为纯文本：「${token}」`,
+          err?.message ?? err,
+        );
+        parsed = null;
+      }
 
       if (parsed) {
         const { short, full } = glossWord(parsed);
@@ -181,7 +212,16 @@ const parse = () => {
 // 计算 IPA 转写
 const ipaText = computed(() => {
   if (!props.showIPA && !props.ipaOnly) return "";
-  return getIPA(props.word);
+  try {
+    return getIPA(props.word);
+  } catch (err) {
+    // 防御：IPA 工具对非 Ithkuil 词形可能抛错，降级为空串，不阻断渲染
+    console.warn(
+      `[IthkuilWord] IPA 转换失败，已降级为空：「${props.word}」`,
+      err?.message ?? err,
+    );
+    return "";
+  }
 });
 
 watch(

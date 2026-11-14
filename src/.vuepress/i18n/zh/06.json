@@ -19,7 +19,7 @@
   "68aea68a2f": "在 New Ithkuil 中，相当于关系子句或从属子句的结构是称为**格框**或简称**框**。在概念上，要嵌入的句子被视为主句的名词参与者，因此像其他名词一样被标记为格。例如，看下面的两个句子：",
   "25295d1c00": "<q>She and I were working together.</q>\n（她和我一起工作）",
   "4e7d819a9b": "<q>The two nations were at war.</q>\n（这两个国家正在交战）",
-  "fe08d9b446": "假设想使用第二个句子为第一个句子提供一个时间背景。在英语中，可以使用连词while将第二个句子从属于第一个句子，例如She and I were working together while the two nations were at war.或者，可以插入一个连接的介词短语，创建一个关系子句，如She and I were working together during the time (that) the two nations were at war.",
+  "fe08d9b446": "假设想使用第二个句子为第一个句子提供一个时间背景。在英语中，可以使用连词while将第二个句子从属于第一个句子，例如<q>She and I were working together while the two nations were at war</q>.或者，可以插入一个连接的介词短语，创建一个关系子句，如<q>She and I were working together during the time (that) the two nations were at war.</q>",
   "81f58d6b1b": "在 New Ithkuil 中，可以使用任何一种时间格，比如时段格（见第 4.9.1 节），来提供一个句子的时间背景。例如，像「夏季」或「饥荒」这样的词可以标记连续格，形成与以下句子相对应的句子：",
   "f15f1a398c": "<q>She and I were working together during the summer.</q>\n（她和我在夏季一起工作）",
   "f3bd98fc9b": "<q>She and I were working together at the time of the famine.</q>\n（她和我在饥荒时期一起工作）",
