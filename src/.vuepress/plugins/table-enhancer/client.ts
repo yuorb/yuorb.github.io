@@ -5,9 +5,14 @@ type CaptionMeta = { title: string; sub?: string; type?: string };
 function readCaptionMeta(table: HTMLTableElement): CaptionMeta | null {
   const captionEl = table.querySelector("caption");
   const host = table.closest<HTMLElement>("[data-caption]");
-  const title = (captionEl?.textContent?.trim() || host?.dataset.caption || "").trim();
+  // 骨架里已写好的 .table-caption（去水后的子元素结构）优先
+  const authored = table.closest<HTMLElement>(".table-2")?.querySelector<HTMLElement>(".table-caption");
+  const authoredTitle = authored?.querySelector(".table-caption__title")?.textContent?.trim() || "";
+  const authoredSub = authored?.querySelector(".table-caption__sub")?.textContent?.trim() || "";
+
+  const title = (authoredTitle || captionEl?.textContent?.trim() || host?.dataset.caption || "").trim();
   if (!title) return null;
-  const sub = (captionEl?.dataset.sub || host?.dataset.captionSub || "").trim();
+  const sub = (authoredSub || captionEl?.dataset.sub || host?.dataset.captionSub || "").trim();
   const type = (captionEl?.dataset.type || host?.dataset.captionType || "").trim();
   return { title, sub: sub || undefined, type: type || undefined };
 }
@@ -54,25 +59,8 @@ function enhanceTables(): void {
     table.classList.toggle("is-cell-focus", merged);
   });
 
-  // 1.5) 自动将无合并单元格的表格第一列 td 升级为 th (行表头)
-  content.querySelectorAll("table").forEach((table) => {
-    if (table.classList.contains("is-cell-focus")) return;
-
-    table.querySelectorAll<HTMLTableRowElement>("tbody tr").forEach((tr) => {
-      const firstCell = tr.cells[0];
-      if (firstCell && firstCell.tagName === "TD") {
-        const th = document.createElement("th");
-        th.scope = "row";
-        th.innerHTML = firstCell.innerHTML;
-
-        Array.from(firstCell.attributes).forEach((attr) => {
-          const a = attr as Attr;
-          th.setAttribute(a.name, a.value);
-        });
-        firstCell.replaceWith(th);
-      }
-    });
-  });
+  // 1.5) 第一列 <th scope="row"> 已改由构建期插件 table-row-header 生成
+  //      （此处不再替换 DOM：客户端 replaceWith 会与 Vue 水合竞争，导致单元格内容被清空）
 
   // 2) 为未包裹的表格套上 .table-scroll，并补充无障碍属性
   content.querySelectorAll("table").forEach((table) => {

@@ -17,17 +17,41 @@ const CHAPTER_DICTS = import.meta.glob(
     '../i18n/ja/*.json',
     '../i18n/fr/*.json',
     '../i18n/es/*.json',
+    '../i18n/DNT/*.json',
   ],
   { eager: true }
 );
 
+/**
+ * DNT（Do-Not-Translate）= 纯组件 / 空串 / 纯单字符，与语言无关。
+ *   i18n/DNT/NN.json    → 公共底座（当前唯一文件，全部条目）
+ *   i18n/DNT/<loc>.json → 预留：某语言确实需要不同文案时的覆盖层（当前不存在）
+ * 合并顺序：DNT 底座 → 该语言主字典（主字典覆盖底座）。
+ */
+const dntBase = {};
+const dntOverride = {};
+
+for (const [p, mod] of Object.entries(CHAPTER_DICTS)) {
+  const m = p.match(/\/i18n\/DNT\/([^/]+)\.json$/);
+  if (!m) continue;
+  const name = m[1];
+  const data = mod.default || mod;
+  // NN.json（及按章拆分的 NN.json）进底座；其余（zh.json 等）是该语言的覆盖
+  if (name === 'NN' || /^\d{2}$/.test(name)) {
+    Object.assign(dntBase, data);
+  } else {
+    if (!dntOverride[name]) dntOverride[name] = {};
+    Object.assign(dntOverride[name], data);
+  }
+}
+
 const i18nDict = {};
 for (const [p, mod] of Object.entries(CHAPTER_DICTS)) {
-  const m = p.match(/\/i18n\/([^/]+)\/[^/]+\.json$/);
-  if (!m) continue;
+  const m = p.match(/\/i18n\/([^/]+)\/(\d{2})\.json$/); // 只匹配语言目录的 NN.json
+  if (!m || m[1] === 'DNT') continue;
   const locale = m[1];
-  if (!i18nDict[locale]) i18nDict[locale] = {};
-  Object.assign(i18nDict[locale], mod.default || mod);
+  if (!i18nDict[locale]) i18nDict[locale] = { ...dntBase, ...(dntOverride[locale] || {}) };
+  Object.assign(i18nDict[locale], mod.default || mod); // 覆盖当前语言正文
 }
 
 const COMPONENT_MAP = { Term, Affix, Root, Orig, IthkuilWord, Referential };

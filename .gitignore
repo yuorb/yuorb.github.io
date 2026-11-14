@@ -4,7 +4,11 @@ src/.vuepress/.cache/
 src/.vuepress/.temp/
 src/.vuepress/dist/
 # src/.vuepress/public/archive/
-scripts/
+# scripts/ 内的工具脚本（sync-lexicon / extract-glossary / find-missing-components）入库；
+# 仅忽略脚本目录下的运行产物
+scripts/**/*.log
+scripts/**/*.bak
+scripts/**/node_modules/
 *.kate-swp
 src/en/mirror
 src/en/assets

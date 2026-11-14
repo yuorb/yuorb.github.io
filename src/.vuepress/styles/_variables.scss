@@ -2,13 +2,39 @@
 @use 'palette' as *;
 
 :root {
-  /* 字体族定义 */
-  --examfont: 'Ysabeau', 'Andika', 'EB Garamond', 'Arsenal', "Minion 3", 'Noto Serif', "LXGW WenKai TC", serif;
-  --basefonts: 'Andika', var(--examfont), var(--font-family);
-  --cjkfonts: "Iosevka Etoile Web", "Sarasa Gothic CL", "Sarasa Gothic SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans SC", STHeiti, "Microsoft YaHei", SimSun;
-  --font-family-heading: #{$font-family-heading};
-  --font-family: #{$font-family};
-  --font-family-mono: #{$font-family-mono};
+  /* === 1. 基础西文与中文 === */
+  /* 西文无衬线 (正文) */
+  --font-western-sans: "Fira Sans", "Noto Sans", sans-serif;
+  /* 中文无衬线 (正文) */
+  --font-cjk-sans: "Sarasa Gothic CL", "Sarasa Gothic SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", STHeiti, "Microsoft YaHei", SimSun, sans-serif;
+
+  /* 全站基础正文字体（西文 + 中文） */
+  --font-family: var(--font-western-sans), var(--font-cjk-sans);
+
+  /* === 2. 学术 / 音标 / 例句专用 === */
+  /* 学术西文（衬线体优先，适合长篇阅读和 IPA） */
+  --font-western-academic: 'Ysabeau', 'Andika', 'EB Garamond', 'Arsenal', "Minion 3", 'Noto Serif', serif;
+  /* 中文强调专用（楷体，仅用于 em 标签内，保持正体） */
+  --font-cjk-emphasis: "LXGW WenKai TC", var(--font-cjk-sans);
+
+  /* === 3. 代码 / 罗马音 / 等宽专用 === */
+  /* 西文等宽（Iosevka 终于回到它该在的地方） */
+  --font-western-mono: "Iosevka Etoile Web", "Fira Code", "Consolas", monospace;
+  /* 全站代码字体（西文等宽 + 中文回退） */
+  --font-family-mono: var(--font-western-mono), var(--font-cjk-sans);
+
+  /* === 4. 标题 === */
+  --font-family-heading: "Inter Tight", var(--font-family);
+
+  /* === 4b. 覆盖主题字体变量，使全站（含主题组件）走新字体栈 === */
+  --vp-font: var(--font-family);
+  --vp-font-heading: var(--font-family-heading);
+  --vp-font-mono: var(--font-family-mono);
+
+  /* === 兼容旧变量（防止破坏其他未重构的样式）=== */
+  --examfont: var(--font-western-academic);
+  --basefonts: 'Andika', var(--font-western-academic), var(--font-family);
+  --cjkfonts: var(--font-cjk-sans);
 
   /* 主题与品牌色 */
   --theme-color: #{$theme-color};

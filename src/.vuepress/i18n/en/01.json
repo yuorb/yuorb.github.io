@@ -9,15 +9,9 @@
   "1dd26f1f17": "BACK",
   "b89de3b4b8": "HIGH",
   "865c0c0b4a": "i",
-  "d7aed1a73f": "<span class=\"v-rounded\">ü</span>",
-  "d4a21a7f78": "<span class=\"v-rounded\">u</span>",
   "18e48bbdf6": "MID",
   "d8f79ee772": "e <span class=\"v-rounded\">ö</span>",
-  "5f614e0184": "ë",
-  "0cb35316c9": "<span class=\"v-rounded\">o</span>",
   "41bc94cbd8": "LOW",
-  "8419b71c87": "ä",
-  "d41d8cd98f": "",
   "0cc175b9c0": "a",
   "7fbb8c0391": "1.2 Pronunciation Notes and Allophonic Distinctions",
   "fe8c516755": "1.2.1 Vowels",
@@ -99,5 +93,10 @@
   "cb73be0039": "LATERAL",
   "7e6b5a5c5e": "ALVEOLAR",
   "a59de39899": "LABIO-VELAR",
-  "5910f4355f": "UVULAR"
+  "5910f4355f": "UVULAR",
+  "e1558eb096": "Consonants",
+  "42a0958380": "31 letters by manner of articulation",
+  "be32fe5577": "Vowels",
+  "83c527b76b": "3 heights × 3 places",
+  "af80a40d0e": "Rounded vowels"
 }

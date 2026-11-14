@@ -6,12 +6,8 @@ export const esSidebar = sidebar({
       text: "Documentos de gramática",
       link: "",
       children: [
-        // 🎯 Añadir cada sección a medida que se traduzca del inglés:
-        // "cheat",
-        {
-          text: "Secciones",
-          children: [/* "00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "pt" */],
-        },
+        // 西语正文尚未翻译：src/es/docs/ 目前只有 readme.md，故此处无可链接条目。
+        // 译文补齐后按 en/zh 的写法追加 "00"–"15"、"pt"（2026-11-14 记录，见项目画像）。
       ],
     },
   ],

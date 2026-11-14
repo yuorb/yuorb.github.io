@@ -21,14 +21,14 @@ strong, .t, mark { font-weight: 900; }
 em {
   margin: 0 0.2em;
   color: var(--vp-c-accent);
-  font-family: var(--cjkfonts);
+  font-family: var(--font-western-academic), var(--font-cjk-emphasis);
   font-synthesis-style: none;
   & > strong { text-decoration: underline wavy var(--vp-c-accent); text-underline-offset: 0.2em; }
 }
 li > em, .hint-container > p > em { color: var(--warning-ink); }
 
 :not(pre) > code {
-  font-family: var(--basefonts), var(--font-family-mono);
+  font-family: var(--font-family-mono);
   font-variant-caps: small-caps;
   font-feature-settings: "smcp";
   font-size: 0.85em;
@@ -43,7 +43,7 @@ li > em, .hint-container > p > em { color: var(--warning-ink); }
 }
 pre code { font-variant-caps: normal; font-feature-settings: normal; font-family: var(--font-family-mono), monospace; }
 
-q, i { font-family: var(--examfont); font-synthesis-style: none; }
+q, i { font-family: var(--font-western-academic), var(--font-cjk-sans); font-synthesis-style: none; }
 q { font-style: italic; margin: 0 0.2em; font-weight: bold; }
 
 abbr {
