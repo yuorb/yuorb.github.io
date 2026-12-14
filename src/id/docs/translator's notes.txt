@@ -13,14 +13,14 @@ Preferensi glos yang akan terus digunakan adalah
 
 Pengecualian berlaku jika akar telah disebutkan sebelumnya seperti contoh kucing dan bentuk bola.
 
-- Hasbi2816, 14 May 2026 8 December 2026 (revision), 9 December 2026 (revision 2)
+- Hasbi2816, 14 May 2026, 8 December 2026 (revision), 9 December 2026 (revision 2)
 
 The reason why the gloss is
 [root]
 [Translated root gloss]
 Is because the root documentation (i.e., the lexicon) are English, so that the reader can find the root and compare the definition.
 
-I won't elide some text like “…translating such English terms…” then translating the terms because I want to be as parallel as possible with the original documentation. The exception is for chapter 4 slideshow due to insufficient space to show both English and Indonesian example sentences
+I won't elide some text like “...translating such English terms...” then translating the terms because I want to be as parallel as possible with the original documentation. The exception is for chapter 4 slideshow due to insufficient space to show both English and Indonesian example sentences
 
 Some errors and typos will also be corrected.
 
