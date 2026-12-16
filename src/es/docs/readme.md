@@ -22,14 +22,12 @@ The website repository can be accessed [here](https://github.com/yuorb/yuorb.git
 
 ## Aviso de derechos de autor
 
-Aviso de derechos de autor de la obra original:
+### Obra original
+El texto y la estructura originales en inglés de la gramática de New Ithkuil son propiedad intelectual de **John Quijada** (© John Quijada, [ithkuil.net](https://ithkuil.net)).
 
-> Copyright ©2004-2011 John Quijada. You may copy or excerpt any portion of the contents of [this website](http://ithkuil.net/) for private, individual, or personal use which is non-commercial in nature and not for purposes of profit. Otherwise, you may copy or excerpt brief portions of the contents of [this website](http://ithkuil.net/) in published, web-accessible, or commercially distributed articles, papers, or webpages for purposes of review, commentary, or analysis, provided you give full attribution to the author and [this website](http://ithkuil.net/).
+### Traducciones y anotaciones
+Las traducciones comunitarias al chino, japonés y otros idiomas, así como las anotaciones de erratas basadas en el texto oficial, son obras derivadas no comerciales creadas con fines educativos y de consulta. *(Nota: El alojamiento del texto completo y las traducciones se mantiene para consulta comunitaria no comercial; todos los derechos sobre el texto original subyacente siguen perteneciendo a John Quijada.)*
 
-Esta documentación revisada se publica bajo la licencia CC BY-NC-SA 4.0; por tanto, eres libre de:
-
-* Compartir — copiar y redistribuir el material en cualquier medio o formato.
-* Adaptar — remezclar, transformar y crear a partir del material.
-* Atribución — Debes dar el crédito adecuado, proporcionar un enlace a la licencia e indicar si se realizaron cambios.
-* No comercial — No puedes usar el material con fines comerciales.
-* Compartir igual — Si remezclas, transformas o creas a partir del material, debes distribuir tus contribuciones bajo la misma licencia que el original.
+### Contenido original y código de la comunidad
+* **Tutoriales, herramientas y guías originales independientes:** Los tutoriales, herramientas y explicaciones originales creados de forma independiente por colaboradores de Yuorb (excepto el texto oficial y sus traducciones directas) se distribuyen bajo la licencia [CC BY-NC-SA 4.0](https://creativecommons.org).
+* **Código fuente del sitio web:** El software y los scripts del sitio web se distribuyen bajo la [Licencia MIT](https://opensource.org).
