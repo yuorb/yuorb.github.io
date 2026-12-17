@@ -1,33 +1,34 @@
 ---
-title: Dokumentasi Tata Bahasa 
+title: Dokumentasi Tata Bahasa
 ---
 
-## Pemberitahuan Hak Cipta, Copyright Notice
+::: warning
 
-### Versi berbahasa Indonesia
+Situs web ini dibangun dengan dukungan dari komunitas Ithkuil.
 
-Pemberitahuan Hak Cipta untuk Karya Asli:
+:::
 
-> Hak Cipta ©2004-2011 John Quijada. Anda dapat menyalin atau mengambil sebagian isi dari [situs web ini](http://ithkuil.net/) untuk penggunaan pribadi, individual, atau personal yang bersifat non-komersial dan bukan untuk tujuan keuntungan. Selain itu, Anda dapat menyalin atau mengambil sebagian kecil isi dari [situs web ini](http://ithkuil.net/) dalam artikel, makalah, atau halaman web yang diterbitkan, dapat diakses melalui web, atau didistribusikan secara komersial untuk tujuan peninjauan, komentar, atau analisis, dengan syarat Anda memberikan atribusi penuh kepada penulis dan [situs web ini](http://ithkuil.net/).
+## Pendahuluan
 
-Dokumentasi yang telah direvisi ini dirilis di bawah lisensi CC BY-NC-SA 4.0; oleh karena itu, Anda bebas untuk:
+Penting untuk diketahui bahwa situs web resmi saat ini berasal dari dokumen pengembangan Ithkuil Baru (alias v4, atau TNIL) dan digabungkan ke dalam dokumen Ithkuil 2011 (alias v3) yang sudah usang. Akibatnya, mungkin ada beberapa kelalaian dan perilaku yang bertentangan. Oleh karena itu, mengandalkan sepenuhnya situs web resmi untuk informasi mengenai Ithkuil Baru tidaklah dapat diandalkan. Disarankan untuk merujuk pada dokumentasi pengembangan untuk referensi yang lebih andal. Situs web ini tidak resmi dan tujuannya adalah untuk menawarkan Edisi Revisi Komunitas yang bertujuan untuk mengidentifikasi dan memperbaiki kesalahan dalam deskripsi situs web resmi dan inkonsistensi dalam perilaku Ithkuil Baru.
 
-* Berbagi — menyalin dan menyebarluaskan kembali materi ini dalam bentuk atau format apapun.
-* Adaptasi — menggubah, mengubah, dan membuat turunan dari materi ini.
-* Atribusi — Anda harus mencantumkan nama yang sesuai, mencantumkan tautan terhadap lisensi, dan menyatakan bahwa telah ada perubahan yang dilakukan. Anda dapat melakukan hal ini dengan cara yang sesuai, namun tidak mengisyaratkan bahwa pemberi lisensi mendukung Anda atau penggunaan Anda.
-* NonKomersial — Anda tidak dapat menggunakan materi ini untuk kepentingan komersial.
-* BerbagiSerupa — Apabila Anda menggubah, mengubah, atau membuat turunan dari materi ini, Anda harus menyebarluaskan kontribusi Anda di bawah lisensi yang sama dengan materi asli.
+Proses peninjauan dilakukan melalui komentar dan anotasi sambil tetap menjaga keutuhan teks asli untuk tujuan referensi. Setiap kesalahan ketik yang teridentifikasi telah diperbaiki.
 
-### English version
+Lebih lanjut, situs web ini menawarkan akses ke sumber daya dan alat praktis untuk membantu Anda mempelajari Ithkuil Baru.
 
-Copyright Notice For The Original Work:
+Selain itu, dokumen ini memiliki terjemahan bahasa Mandarin dan bertujuan untuk menyediakan terjemahan bahasa Jepang. Siapa pun yang tertarik untuk berkontribusi dalam penerjemahan dokumen tata bahasa ke dalam bahasa yang mereka kuasai dipersilakan untuk menghubungi kami.
 
-> Copyright ©2004-2011 John Quijada. You may copy or excerpt any portion of the contents of [this website](http://ithkuil.net/) for private, individual, or personal use which is non-commercial in nature and not for purposes of profit. Otherwise, you may copy or excerpt brief portions of the contents of [this website](http://ithkuil.net/) in published, web-accessible, or commercially distributed articles, papers or webpages for purposes of review, commentary or analysis, provided you give full attribution to the author and [this website](http://ithkuil.net/).
+Repositori situs web dapat diakses [di sini](https://github.com/yuorb/yuorb.github.io). Silakan laporkan masalah apa pun atau kirimkan permintaan pull.
 
-This revised documentation is released under the CC BY-NC-SA 4.0 license; hence, you are free to:
+## Pemberitahuan Hak Cipta
 
-* Share — copy and redistribute the material in any medium or format.
-* Adapt — remix, transform, and build upon the material.
-* Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-* Non-Commercial — You may not use the material for commercial purposes.
-* ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+### Karya Asli
+
+Teks asli tata bahasa dalam bahasa Inggris dan struktur Ithkuil Baru adalah hak kekayaan intelektual dari **John Quijada** (© John Quijada, [ithkuil.net](https://ithkuil.net)).
+
+### Terjemahan & Anotasi
+Terjemahan bahasa Mandarin, Jepang, dan terjemahan komunitas lainnya, serta anotasi erata yang dibuat berdasarkan teks resmi, adalah karya turunan non-komersial yang dibuat untuk tujuan pendidikan dan referensi. *(Catatan: Pengehosan teks lengkap dan terjemahan dipertahankan untuk referensi komunitas non-komersial; semua hak atas teks asli tetap dimiliki oleh John Quijada.)*
+
+### Konten & Kode Asli Komunitas
+* **Tutorial, Alat, dan Panduan Asli Independen:** Semua tutorial, alat, dan penjelasan asli yang dibuat secara independen oleh kontributor Yuorb (tidak termasuk teks resmi dan terjemahan langsungnya) dilisensikan di bawah lisensi [CC BY-NC-SA 4.0](https://creativecommons.org).
+* **Kode Sumber Situs Web:** Perangkat lunak dan skrip situs web ini dilisensikan di bawah [Lisensi MIT](https://opensource.org).
