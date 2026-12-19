@@ -237,6 +237,47 @@ export default hopeTheme({
             },
           },
         },
+        "/id/": {
+          placeholder: "Cari Dokumentasi",
+          translations: {
+            button: {
+              buttonText: "Cari Dokumentasi",
+              buttonAriaLabel: "Cari Dokumentasi",
+            },
+            modal: {
+              searchBox: {
+                resetButtonTitle: "Atur Ulang",
+                resetButtonAriaLabel: "Atur Ulang",
+                cancelButtonText: "Batalkan",
+                cancelButtonAriaLabel: "Batalkan",
+              },
+              startScreen: {
+                recentSearchesTitle: "Pencarian Terbaru",
+                noRecentSearchesText: "Tidak ada Pencarian Terbaru",
+                saveRecentSearchButtonTitle: "Simpan Pencarian Terbaru",
+                removeRecentSearchButtonTitle: "Hapus Pencarian Terbaru",
+                favoriteSearchesTitle: "Pencarian Favorit",
+                removeFavoriteSearchButtonTitle: "Hapus Pencarian Favorit",
+              },
+              errorScreen: {
+                titleText: "Hasil tidak ditemukan",
+                helpText: "Anda mungkin perlu memeriksa koneksi jaringan Anda",
+              },
+              footer: {
+                selectText: "Pilih",
+                navigateText: "Navigasi",
+                closeText: "Tutup",
+                searchByText: "Cari Penyedia",
+              },
+              noResultsScreen: {
+                noResultsText: "Tidak menemukan",
+                suggestedQueryText: "Anda dapat mencoba melakukan kueri",
+                reportMissingResultsText: "Kueri ini tidak memiliki hasil",
+                reportMissingResultsLinkText: "Klik untuk memberikan masukan",
+              },
+            },
+          },
+        },
         "/fr/": {
           placeholder: "Rechercher de la documentation",
           translations: {
