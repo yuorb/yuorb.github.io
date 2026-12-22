@@ -1,0 +1,1 @@
+import{o as e}from"./runtime-core.esm-bundler-DhtjVP8H.js";import{b as t}from"./client-BGmJ4Eb6.js";import{t as n}from"./app-rqtPkVU7.js";function r(r=`common`){let i=t();return{i18n:e(()=>{let e=n[r]||n.common;return e[i.value||`/`]||e[`/`]}),routeLocale:i}}export{r as t};
