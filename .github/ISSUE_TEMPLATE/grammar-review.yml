@@ -1,0 +1,42 @@
+name: "Grammar / Docs Review"
+description: "Report example errors, rule/case inconsistencies, typos, or syntax proposals"
+title: "[Docs ] "
+labels:
+  - "documentation"
+  - "grammar-review"
+body:
+  - type: input
+    id: section_page
+    attributes:
+      label: "Section / Page"
+      description: "Enter the chapter number, page path, or filename."
+      placeholder: "e.g., 3.8.2, 4.2.13, syntax/modifiers"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: "Issue Type"
+      options:
+        - "Example / Typo Error"
+        - "Rule / Scope Question"
+        - "Syntax Proposal"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details_examples
+    attributes:
+      label: "Details & Examples"
+      description: "Paste the original example, your attempted revision, a self-correction process, or gloss/dependency annotations."
+      placeholder: "Provide the relevant text and examples."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_fix_notes
+    attributes:
+      label: "Proposed Fix / Notes"
+      description: "Add an optional suggested fix or references to related chapters/notes."
+      placeholder: "Optional: proposed wording, additional context, or related sections."

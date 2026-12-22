@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Documentation / Contribution Guide"
+    # Replace this placeholder with the actual documentation or contribution guide URL.
+    url: "https://example.com/CONTRIBUTING.md"
+    about: "GitHub Issue 不支持直接挂载到单个子页面，请使用模板中的 Section / Page 字段和标题前缀标注章节。"
