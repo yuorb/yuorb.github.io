@@ -1,0 +1,45 @@
+name: "Site / Navigation Bug"
+description: "Report navigation, search, layout, styling, or build issues across the site"
+title: "[Site] "
+labels:
+  - "bug"
+  - "site"
+body:
+  - type: dropdown
+    id: affected_area
+    attributes:
+      label: "Affected Area"
+      description: "Select the site area affected by the issue."
+      options:
+        - "Navigation / Links"
+        - "Search"
+        - "Layout / Styling"
+        - "Responsive / Mobile"
+        - "Build / Deployment"
+        - "Localization / Language Switching"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps_and_result
+    attributes:
+      label: "Steps to Reproduce & Result"
+      description: "Describe the steps, expected behavior, and actual behavior."
+      placeholder: "Steps:\n1. ...\n\nExpected: ...\nActual: ..."
+    validations:
+      required: true
+
+  - type: input
+    id: page_url
+    attributes:
+      label: "Page URL"
+      description: "Optional: provide the affected page URL."
+      placeholder: "https://yuorb.github.io/..."
+
+  - type: input
+    id: browser_device
+    attributes:
+      label: "Browser / Device"
+      description: "Optional: provide the browser, browser version, operating system, or device."
+      placeholder: "e.g., Chrome 130 on Windows 11"
