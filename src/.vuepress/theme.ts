@@ -941,6 +941,10 @@ export default hopeTheme({
     echarts: true,
     flowchart: true,
     gfm: true,
+    // 显式关闭 breaks（CommonMark 软换行语义，与共享内核一致）
+    breaks: false,
+    // 显式启用脚注（gfm 默认已启用，此处固定行为，供 [^1] 使用）
+    footnote: true,
     include: true,
     mark: true,
     mermaid: true,

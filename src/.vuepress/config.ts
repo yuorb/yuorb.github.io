@@ -2,7 +2,7 @@ import { viteBundler } from '@vuepress/bundler-vite'
 import { defineUserConfig } from "vuepress"
 import { getDirname, path } from 'vuepress/utils'
 import { registerComponentsPlugin } from '@vuepress/plugin-register-components'
-import ReplaceParenthesesPlugin from './plugins/replaceParentheses'
+import { installNightKernel } from './markdown/md-kernel.js'
 import { tableEnhancerPlugin } from './plugins/table-enhancer/index';
 import { mermaidConfigPlugin } from './plugins/mermaid-config/index';
 import { copyToastPlugin } from './plugins/copy-toast/index';
@@ -131,6 +131,12 @@ export default defineUserConfig({
     },
   },
   plugins: [
+    {
+      name: 'night-md-kernel',
+      extendsMarkdown(md: any) {
+        installNightKernel(md, { mode: 'vuepress' });
+      },
+    },
     tableEnhancerPlugin(),
     mermaidConfigPlugin(),
     copyToastPlugin(),
@@ -139,7 +145,6 @@ export default defineUserConfig({
     registerComponentsPlugin({
       componentsDir: path.resolve(__dirname, './components'),
     }),
-    ReplaceParenthesesPlugin(),
   ],
   theme,
   // Enable it with pwa

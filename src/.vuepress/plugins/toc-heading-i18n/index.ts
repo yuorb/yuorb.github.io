@@ -1,11 +1,12 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { Plugin } from 'vuepress/core';
+import { createMarkdownIt, tokensToPlainHeading } from '../../markdown/md-kernel.js';
 
 interface DictMap { [id: string]: string }
-interface TermDict { [code: string]: { en: string; zh: string; ja?: string } }
 
-const cache = new Map<string, any>();
+const cache = new Map<string, DictMap>();
+const headingMd = createMarkdownIt({ mode: 'hydrate' });
 
 function readJson<T>(path: string, fallback: T): T {
   if (!existsSync(path)) return fallback;
@@ -19,13 +20,52 @@ function readJson<T>(path: string, fallback: T): T {
 function getDict(i18nDir: string, locale: string, chapter: string): DictMap {
   const key = `${locale}/${chapter}`;
   if (!cache.has(key)) cache.set(key, readJson(resolve(i18nDir, locale, `${chapter}.json`), {}));
-  return cache.get(key);
+  return cache.get(key)!;
 }
 
-function getTerms(i18nDir: string): TermDict {
-  const key = 'terms';
-  if (!cache.has(key)) cache.set(key, readJson(resolve(i18nDir, 'data/terms.json'), {}));
-  return cache.get(key);
+/** 把旧版/新版标题字典值规整为内核可解析的片段（<Term> → :term，剥离无关 HTML） */
+function normalizeHeadingValue(raw: string): string {
+  return String(raw ?? '')
+    .replace(/<Term\s+code="([^"]+)"\s*\/>/g, ':term{code="$1"}')
+    .replace(/<Term\s+code="([^"]+)"\s*>[\s\S]*?<\/Term>/g, ':term{code="$1"}')
+    .replace(/<ins\b[^>]*>([\s\S]*?)<\/ins>/g, '$1')
+    .replace(/<del\b[^>]*>[\s\S]*?<\/del>/g, '')
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, '');
+}
+
+/** 标题 Token → 纯文本（使用共享内核 tokensToPlainHeading，支持 :term/:del/:ins/代码/TranslatableInline） */
+function plainHeading(tokens: any[], localeDict: DictMap, enDict: DictMap): string {
+  const patched: any[] = [];
+  for (const t of tokens) {
+    if (t.type !== 'inline' || !Array.isArray(t.children)) {
+      patched.push(t);
+      continue;
+    }
+    const children: any[] = [];
+    for (const c of t.children) {
+      if (c.type === 'html_inline') {
+        const m = /<TranslatableInline\s+id="([^"]+)"\s*\/>/.exec(c.content || '');
+        if (m) {
+          const raw = localeDict[m[1]] ?? enDict[m[1]] ?? '';
+          const parsed = headingMd.parse(normalizeHeadingValue(raw), {});
+          const plain = tokensToPlainHeading(parsed);
+          if (plain) children.push({ type: 'text', content: plain });
+          continue;
+        }
+        const tm = /<Term\s+code="([^"]+)"\s*\/>/.exec(c.content || '');
+        if (tm) {
+          children.push({ type: 'text', content: tm[1].toUpperCase() });
+          continue;
+        }
+        // 其他 html_inline（如锚点/组件）忽略
+        continue;
+      }
+      children.push(c);
+    }
+    patched.push({ type: 'inline', children });
+  }
+  return tokensToPlainHeading(patched);
 }
 
 export function tocHeadingI18nPlugin(): Plugin {
@@ -41,66 +81,34 @@ export function tocHeadingI18nPlugin(): Plugin {
         const headers = envAny.headers;
         if (!Array.isArray(headers) || headers.length === 0) return html;
 
-        const filePath: string = envAny.filePathRelative || '';
-        // 兼容 Windows 反斜杠
-        const m = filePath.match(/^(?:([a-z]{2})[\/\\])?docs[\/\\](\d{2})\.md$/);
+        const filePath: string = String(envAny.filePathRelative || '').replace(/\\/g, '/');
+        // 兼容任意文档路径（docs/ 或 tutorial/，不限 \d{2} 文件名）
+        const m = /^(?:([a-z]{2})\/)?(?:docs|tutorial)\/(.+)\.md$/i.exec(filePath);
         if (!m) return html;
 
         const locale = m[1] || 'zh';
         const chapter = m[2];
         const localeDict = getDict(i18nDir, locale, chapter);
         const enDict = locale === 'en' ? localeDict : getDict(i18nDir, 'en', chapter);
-        const terms = getTerms(i18nDir);
 
         const slugToText = new Map<string, string>();
 
         for (let i = 0; i < tokens.length; i += 1) {
           const t = tokens[i];
           if (t.type !== 'heading_open') continue;
-          const slug = (t.attrs || []).find(([k]) => k === 'id')?.[1];
+          const slug = (t.attrs || []).find(([k]: [string, string]) => k === 'id')?.[1];
           if (!slug) continue;
           const inline = tokens[i + 1];
           if (!inline || inline.type !== 'inline') continue;
 
-          let finalText = '';
-          for (const child of inline.children || []) {
-            if (child.type === 'text') {
-              finalText += child.content;
-            } else if (child.type === 'html_inline') {
-              const htmlStr = child.content;
-              const matchTrans = htmlStr.match(/<TranslatableInline\s+id="((?:[a-z0-9]{10}|\d{2}-\d{4}))"\s*\/>/);
-              if (matchTrans) {
-                const id = matchTrans[1];
-                finalText += localeDict[id] || enDict[id] || '';
-                continue;
-              }
-              const matchTerm = htmlStr.match(/<Term\s+code="([^"]+)"\s*\/>/);
-              if (matchTerm) {
-                finalText += matchTerm[1].toUpperCase();
-                continue;
-              }
-            } else if (child.type === 'code_inline') {
-              finalText += '`' + child.content + '`';
-            }
-          }
-          // 清理尾部的 {#Sec3}
-          finalText = finalText.replace(/\s*\{#[A-Za-z0-9_-]+\}\s*$/, '').trim();
-
-          if (finalText) {
-            slugToText.set(slug, finalText);
-          }
+          const finalText = plainHeading([inline], localeDict, enDict);
+          if (finalText) slugToText.set(slug, finalText);
         }
 
         const fill = (list: any[]) => {
           for (const h of list) {
-            let text = slugToText.get(h.slug);
-            if (text) {
-              // 清理字典值中的组件标签（如 <Term code="csl" />），转为大写缩写
-              text = text.replace(/<Term\s+code="([^"]+)"\s*\/>/g, (_m: string, code: string) => code.toUpperCase());
-              // 去掉可能残留的其他 HTML 标签
-              text = text.replace(/<[^>]+>/g, '');
-              h.title = text;
-            }
+            const text = slugToText.get(h.slug);
+            if (text) h.title = text;
             if (Array.isArray(h.children)) fill(h.children);
           }
         };

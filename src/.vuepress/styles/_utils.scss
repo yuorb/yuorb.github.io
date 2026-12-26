@@ -8,6 +8,29 @@ dl.gloss {
 }
 .gloss-line--bold { font-weight: 700; }
 .glend { font-family: var(--examfont); margin-bottom: .75em; q { margin: 0; } }
+/* 语义示例列表（3.5 等）：每条独立 li，禁止依赖软换行 breaks */
+.ex-list {
+  list-style: none;
+  margin: 0.75rem 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  > li {
+    display: block;
+    margin: 0.15rem 0;
+    line-height: 1.55;
+  }
+  .ex-label {
+    display: inline-block;
+    min-width: 2.4em;
+    margin-right: 0.35em;
+    color: var(--table-text-mute);
+    font-family: var(--font-family-mono);
+    font-size: 0.88em;
+    font-variant-numeric: tabular-nums;
+  }
+}
 .expln { margin-bottom: .75em; font-family: var(--basefonts); }
 .indent { .expln { font-size: larger; } }
 .parnt { display: inline; color: var(--ic-text-subtle); vertical-align: baseline !important; &::before { content: '（'; } &::after { content: '）'; } }

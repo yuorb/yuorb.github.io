@@ -69,15 +69,19 @@ $table-column-widths: (
   margin: 0;
   background: transparent;
 
-  /* 消除主题斑马纹 */
-  tbody tr,
-  tbody td,
-  tbody th {
+  /* 消除主题斑马纹（仅顶层表格的直属行，避免误伤嵌套/组件表格） */
+  > tbody > tr,
+  > tbody > tr > td,
+  > tbody > tr > th {
     background: transparent;
   }
 
-  th,
-  td {
+  > thead > tr > th,
+  > thead > tr > td,
+  > tbody > tr > th,
+  > tbody > tr > td,
+  > tfoot > tr > th,
+  > tfoot > tr > td {
     border: 0;
     border-bottom: 1px solid var(--table-divider);
     border-right: 1px solid var(--table-divider);
@@ -89,24 +93,39 @@ $table-column-widths: (
     border-radius: 0;
   }
 
-  tr>*:last-child {
+  > thead > tr > *:last-child,
+  > tbody > tr > *:last-child,
+  > tfoot > tr > *:last-child {
     border-right: 0;
   }
 
-  tr:last-child>* {
+  /* 表头末行必须保留底线（旧版 tr:last-child 误伤了 thead 唯一行） */
+  > thead > tr:last-child > * {
+    border-bottom: 1px solid var(--table-divider);
+  }
+
+  /* 仅顶层表格的最后一个数据区段末行去底边；tfoot / 多 tbody 之间的分隔保留 */
+  > tbody:last-child > tr:last-child > *,
+  > tfoot:last-child > tr:last-child > * {
+    border-bottom: 0;
+  }
+
+  /* rowspan 跨越到底行的单元格（由 table-enhancer 打标）也去底边，避免与外框双重线 */
+  > tbody > tr > .is-bottom-cell,
+  > tfoot > tr > .is-bottom-cell {
     border-bottom: 0;
   }
 
   /* 统一表头浅紫 */
-  thead th,
-  tbody th {
+  > thead > tr > th,
+  > tbody > tr > th {
     background: var(--table-header);
     font-weight: 700;
     color: var(--vp-c-text-1);
   }
 
   /* 单格局部悬停高亮 */
-  tbody tr> :is(th, td):hover {
+  > tbody > tr > :is(th, td):hover {
     background: var(--table-cross-strong);
   }
 }
@@ -132,6 +151,10 @@ $table-column-widths: (
   align-items: center;
   margin: 0;
   gap: 5px;
+}
+
+.table-legend__item--bold {
+  font-weight: 700;
 }
 
 .table-legend+.table-scroll {
@@ -416,6 +439,33 @@ table tr.is-zero>th:first-child {
   border-radius: 0 8px 8px 0;
   padding: 20px;
   font-size: 0.9em;
+
+  &__title {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  &__body {
+    font-size: 0.9em;
+    color: var(--vp-c-text-2);
+    line-height: 1.6;
+  }
+
+  &__note {
+    margin: 4px 0;
+  }
+
+  > p {
+    font-size: 0.9em;
+    color: var(--vp-c-text-2);
+    line-height: 1.6;
+    margin: 4px 0;
+  }
+
+  .ca-note-ref {
+    vertical-align: super;
+    font-size: 0.8em;
+  }
 
   .z-sub-grid {
     display: grid;

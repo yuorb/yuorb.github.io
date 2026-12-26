@@ -1,0 +1,37 @@
+{
+  "similarity-letter": {
+    "slug": "similarity-letter",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-26",
+    "note": "Corrected the ordinal of the Similarity abbreviation letter to match the Plexity–Similarity ordering."
+  },
+  "separability-letter": {
+    "slug": "separability-letter",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-26",
+    "note": "Corrected the ordinal of the Separability abbreviation letter so it follows Plexity and Similarity."
+  },
+  "variative-gloss": {
+    "slug": "variative-gloss",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-26",
+    "note": "Fixed the cross-reference direction and removed a stray word in the Variative examples."
+  },
+  "essence-abstract-label": {
+    "slug": "essence-abstract-label",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-26",
+    "note": "Corrected the affix label from NOMIC to ABSTRACT in the Representative essence rule."
+  },
+  "representational-example": {
+    "slug": "representational-example",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-26",
+    "note": "Added an illustrative example for the Representational context."
+  }
+}

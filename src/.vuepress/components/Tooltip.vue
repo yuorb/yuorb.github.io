@@ -6,27 +6,35 @@
   -->
   <abbr
     v-if="abbreviation"
+    ref="rootRef"
     v-bind="rootAttrs"
     :aria-label="label || undefined"
     :data-print-label="printLabel && label ? printText : undefined"
     :class="rootClass"
     :style="rootStyle"
+    @click="toggle"
+    @keydown="onKeydown"
   >
     <slot></slot>
+    <span v-if="hasLabel && !abbreviation" :id="descId" class="tooltip-a11y-label">{{ label }}</span>
   </abbr>
   <span
     v-else
+    ref="rootRef"
     v-bind="rootAttrs"
     :data-print-label="printLabel && label ? printText : undefined"
     :class="rootClass"
     :style="rootStyle"
+    @click="toggle"
+    @keydown="onKeydown"
   >
     <slot></slot>
+    <span v-if="hasLabel && !abbreviation" :id="descId" class="tooltip-a11y-label">{{ label }}</span>
   </span>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, ref, watch, onMounted, onBeforeUnmount, useId } from 'vue';
 import { usePageLang } from 'vuepress/client';
 import labelsData from '../i18n/ui/labels.json';
 
@@ -60,10 +68,59 @@ const props = defineProps({
   }
 });
 
+const rootRef = ref<HTMLElement | null>(null);
+const isOpen = ref(false);
+const descId = `${useId()}-tooltip`;
+
+const hasLabel = computed(() => props.active && !!props.label);
+
+const toggle = () => {
+  if (!props.interactive || !hasLabel.value) return;
+  isOpen.value = !isOpen.value;
+};
+
+const close = () => {
+  isOpen.value = false;
+};
+
+const onKeydown = (e: KeyboardEvent) => {
+  if (!props.interactive || !hasLabel.value) return;
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    toggle();
+  } else if (e.key === 'Escape') {
+    e.preventDefault();
+    close();
+    // 失焦以确保 :focus-visible 不会让气泡在 Esc 后继续停留
+    rootRef.value?.blur();
+  }
+};
+
+const onPointerDown = (e: PointerEvent) => {
+  if (!isOpen.value) return;
+  const el = rootRef.value;
+  if (el && !el.contains(e.target as Node)) close();
+};
+
+onMounted(() => {
+  document.addEventListener('pointerdown', onPointerDown);
+});
+
+onBeforeUnmount(() => {
+  document.removeEventListener('pointerdown', onPointerDown);
+});
+
+watch(() => props.active, (v) => {
+  if (!v) isOpen.value = false;
+});
+
 const rootAttrs = computed(() => ({
   'data-label': props.label,
   tabindex: props.interactive ? '0' : undefined,
-  role: props.active && props.label ? 'tooltip' : undefined,
+  role: props.interactive && hasLabel.value ? 'button' : undefined,
+  'aria-expanded': hasLabel.value ? (isOpen.value ? 'true' : 'false') : undefined,
+  'aria-controls': hasLabel.value && !props.abbreviation ? descId : undefined,
+  'aria-describedby': hasLabel.value && !props.abbreviation ? descId : undefined,
 }));
 
 const rootClass = computed(() => [
@@ -72,6 +129,7 @@ const rootClass = computed(() => [
   {
     'vue-custom-tooltip': props.active && props.label,
     'is-sticky': props.sticky,
+    'is-open': isOpen.value,
     'has-multiline': props.multiline,
     'is-underlined': props.underlined,
     'is-abbreviation': props.abbreviation,
@@ -108,11 +166,25 @@ const printText = computed(() => tUi('printLabel').replace('{label}', props.labe
   background: transparent !important;
   /* 触发器文字跟随上下文颜色，覆盖全局 .vue-custom-tooltip 的 color: white */
   color: inherit;
+  cursor: help;
+  touch-action: manipulation;
 }
 
 .vue-custom-tooltip.is-underlined {
   border-bottom: 1px dashed var(--vp-c-accent);
   padding-bottom: 0;
+}
+
+.tooltip-a11y-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -121,6 +193,8 @@ const printText = computed(() => tUi('printLabel').replace('{label}', props.labe
 .vue-custom-tooltip::after {
   position: absolute;
   content: attr(data-label);
+  /* 隐藏时不生成盒子：避免 tooltip 伪元素在移动端撑出页面横向滚动 */
+  display: none;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -160,11 +234,13 @@ html.dark .vue-custom-tooltip {
 }
 
 /* -------------------------------------------------------------------------- */
-/* 🎯 Hover / Focus / Sticky 触发显示                                          */
+/* 🎯 Hover / Focus / Sticky / Click-open 触发显示                             */
 /* -------------------------------------------------------------------------- */
 .vue-custom-tooltip:not([data-label='']):hover::after,
 .vue-custom-tooltip:not([data-label='']):focus-visible::after,
-.vue-custom-tooltip:not([data-label='']).is-sticky::after {
+.vue-custom-tooltip:not([data-label='']).is-sticky::after,
+.vue-custom-tooltip:not([data-label='']).is-open::after {
+  display: block;
   opacity: 1;
   visibility: visible;
 }
@@ -174,25 +250,27 @@ html.dark .vue-custom-tooltip {
 /* -------------------------------------------------------------------------- */
 /* 1. 上 (is-top) */
 .vue-custom-tooltip.is-top::after {
-  bottom: calc(100% + 6px);
+  bottom: calc(100% + 10px);
   left: 50%;
   transform: translateX(-50%) translateY(4px);
 }
 .vue-custom-tooltip.is-top:hover::after,
 .vue-custom-tooltip.is-top:focus-visible::after,
-.vue-custom-tooltip.is-top.is-sticky::after {
+.vue-custom-tooltip.is-top.is-sticky::after,
+.vue-custom-tooltip.is-top.is-open::after {
   transform: translateX(-50%) translateY(0);
 }
 
 /* 2. 下 (is-bottom) */
 .vue-custom-tooltip.is-bottom::after {
-  top: calc(100% + 6px);
+  top: calc(100% + 10px);
   left: 50%;
   transform: translateX(-50%) translateY(-4px);
 }
 .vue-custom-tooltip.is-bottom:hover::after,
 .vue-custom-tooltip.is-bottom:focus-visible::after,
-.vue-custom-tooltip.is-bottom.is-sticky::after {
+.vue-custom-tooltip.is-bottom.is-sticky::after,
+.vue-custom-tooltip.is-bottom.is-open::after {
   transform: translateX(-50%) translateY(0);
 }
 
@@ -204,7 +282,8 @@ html.dark .vue-custom-tooltip {
 }
 .vue-custom-tooltip.is-left:hover::after,
 .vue-custom-tooltip.is-left:focus-visible::after,
-.vue-custom-tooltip.is-left.is-sticky::after {
+.vue-custom-tooltip.is-left.is-sticky::after,
+.vue-custom-tooltip.is-left.is-open::after {
   transform: translateY(-50%) translateX(0);
 }
 
@@ -216,7 +295,8 @@ html.dark .vue-custom-tooltip {
 }
 .vue-custom-tooltip.is-right:hover::after,
 .vue-custom-tooltip.is-right:focus-visible::after,
-.vue-custom-tooltip.is-right.is-sticky::after {
+.vue-custom-tooltip.is-right.is-sticky::after,
+.vue-custom-tooltip.is-right.is-open::after {
   transform: translateY(-50%) translateX(0);
 }
 
@@ -224,7 +304,6 @@ html.dark .vue-custom-tooltip {
 /* 🎯 多行文本与打印控制                                                       */
 /* -------------------------------------------------------------------------- */
 .vue-custom-tooltip.has-multiline::after {
-  display: block;
   text-align: left;
   line-height: 1.45;
   white-space: pre-wrap;
@@ -235,6 +314,19 @@ html.dark .vue-custom-tooltip {
 .vue-custom-tooltip.has-multiline.is-large::after {
   width: 320px;
   max-width: min(320px, calc(100vw - 32px)) !important;
+}
+
+/* 触屏设备：避免 hover 残留，改由点击切换 .is-open */
+@media (pointer: coarse) {
+  .vue-custom-tooltip:not([data-label='']):hover::after {
+    display: none;
+    opacity: 0;
+    visibility: hidden;
+  }
+  .vue-custom-tooltip:not([data-label='']).is-open::after {
+    opacity: 1;
+    visibility: visible;
+  }
 }
 
 /* 打印防残留修补 */

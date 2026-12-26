@@ -45,6 +45,40 @@ pre code { font-variant-caps: normal; font-feature-settings: normal; font-family
 
 q, i { font-family: var(--font-western-academic), var(--font-cjk-sans); font-synthesis-style: none; }
 q { font-style: italic; margin: 0 0.2em; font-weight: bold; }
+q::before { content: open-quote; }
+q::after { content: close-quote; }
+
+/* 引号样式按页面语言切换（真引号，非机械倾斜） */
+html[lang^="en"] q {
+  quotes: "\201C" "\201D" "\2018" "\2019";
+  font-style: italic;
+}
+html[lang^="zh"] q {
+  quotes: "\300C" "\300D" "\300E" "\300F";
+  font-style: normal;
+}
+
+/* :i / 学术斜体保留正体面，与 <em>（紫色强调 + 文楷）区分 */
+i {
+  font-style: italic;
+  color: inherit;
+}
+
+/* 修订标记：带理由的局部修订（Tooltip 提示） */
+.has-reason {
+  cursor: help;
+  border-bottom: 1px dotted var(--vp-c-accent);
+  border-radius: 2px;
+}
+.has-reason del,
+.has-reason ins {
+  font-style: inherit;
+}
+@media print {
+  .has-reason {
+    border-bottom: none;
+  }
+}
 
 abbr {
   font-family: var(--basefonts); font-weight: inherit; background: transparent; color: inherit; border: none; text-decoration: none; cursor: help; padding: 0.02em; border-radius: 3px; margin: 0 0.02em; line-height: 1.4 !important; display: inline-block !important; vertical-align: 0.03em; box-decoration-break: clone; -webkit-box-decoration-break: clone;

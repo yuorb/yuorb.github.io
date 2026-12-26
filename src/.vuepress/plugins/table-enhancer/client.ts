@@ -46,6 +46,28 @@ function buildCaption(meta: CaptionMeta): HTMLElement {
   return head;
 }
 
+/**
+ * 标记触到底行的单元格（含 rowspan 从上方跨至底行的单元格）。
+ * 仅处理顶层 table-scroll > table，避免误伤嵌套表格。
+ */
+function markBottomCells(scope: ParentNode): void {
+  scope.querySelectorAll<HTMLTableElement>(".table-scroll > table").forEach((table) => {
+    const bottomSection: HTMLTableSectionElement | null =
+      table.tFoot || (table.tBodies.length ? table.tBodies[table.tBodies.length - 1] : null);
+    if (!bottomSection) return;
+    const rows = Array.from(bottomSection.rows);
+    if (rows.length === 0) return;
+    const lastRowIndex = rows.length - 1;
+    rows.forEach((row, rowIndex) => {
+      Array.from(row.cells).forEach((cell) => {
+        const span = Math.max(cell.rowSpan || 1, 1);
+        const touchesBottom = rowIndex + span - 1 >= lastRowIndex;
+        cell.classList.toggle("is-bottom-cell", touchesBottom);
+      });
+    });
+  });
+}
+
 function enhanceTables(): void {
   if (typeof document === "undefined") return;
   const content = document.querySelector("#markdown-content");
@@ -92,6 +114,9 @@ function enhanceTables(): void {
       }
     }
   });
+
+  // 2.5) 标记触底单元格（含 rowspan 跨底行），供 CSS 去底边
+  markBottomCells(content);
 
   // 3) tabs 组标题自动增强与 is-sheet 识别
   let captionSeq = 0;
@@ -170,13 +195,13 @@ export default defineClientConfig({
   enhance({ router }) {
     if (typeof window === "undefined") return;
 
+    // 注意：必须在 Vue 完成水合后再操作 DOM（包裹 .table-scroll 等），
+    // 否则初始加载先改 DOM 会触发 "Hydration completed but contains mismatches"。
     router.afterEach(() => {
       setTimeout(enhanceTables, 0);
     });
-    if (document.readyState === "loading") {
-      window.addEventListener("DOMContentLoaded", () => enhanceTables(), { once: true });
-    } else {
+    router.isReady().then(() => {
       setTimeout(enhanceTables, 0);
-    }
+    });
   },
 });
