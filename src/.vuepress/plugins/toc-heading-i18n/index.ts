@@ -68,7 +68,7 @@ export function tocHeadingI18nPlugin(): Plugin {
               finalText += child.content;
             } else if (child.type === 'html_inline') {
               const htmlStr = child.content;
-              const matchTrans = htmlStr.match(/<TranslatableInline\s+id="([a-z0-9]{10})"\s*\/>/);
+              const matchTrans = htmlStr.match(/<TranslatableInline\s+id="((?:[a-z0-9]{10}|\d{2}-\d{4}))"\s*\/>/);
               if (matchTrans) {
                 const id = matchTrans[1];
                 finalText += localeDict[id] || enDict[id] || '';

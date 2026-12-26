@@ -1,0 +1,14 @@
+{
+  "_note": "音标排版与术语约定（非术语表）。供 llm-openrouter 注入；排版规则见同目录 translation-rules.md。",
+  "updatedAt": "2026-11-14",
+  "conventions": {
+    "slit": { "en": "Slit", "zh": "舌形呈扁平状" },
+    "non-grooved": { "en": "Non-grooved", "zh": "非凹槽" },
+    "alveolo-palatal": { "en": "Alveolo-Palatal", "zh": "龈腭" },
+    "bivocalic-conjunct": { "en": "Bivocalic Conjunct", "zh": "二元音联形" },
+    "acute-accent": { "en": "Acute Accent", "zh": "扬音符" },
+    "grave-accent": { "en": "Grave Accent", "zh": "抑音符" },
+    "circumflex-accent": { "en": "Circumflex Accent", "zh": "扬抑符" },
+    "diaeresis": { "en": "Diaeresis", "zh": "分音符" }
+  }
+}
