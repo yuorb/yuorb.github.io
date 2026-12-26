@@ -20,9 +20,9 @@ To use Yuorb, simply browse the website and explore the different resources that
 Yuorb is an open source project, and contributions are welcome. If you would like to contribute to the project, please visit the GitHub repository at https://github.com/yuorb/yuorb.github.io.
 
 ## License
-Yuorb project is released under the MIT License.
-
-The translated text and any documents themselves are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+* **Website Source Code:** Released under the [MIT License](./LICENSE).
+* **Original Community Content:** Independent tutorials, tools, and guides authored by Yuorb contributors are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org).
+* **New Ithkuil Grammar & Translations:** The underlying English text and structure remain the copyright of **John Quijada** ([ithkuil.net](https://ithkuil.net)). Community translations and annotations are maintained strictly for non-commercial educational and reference purposes.
 
 ## Build
 

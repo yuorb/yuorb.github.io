@@ -1,0 +1,42 @@
+name: "Tutorial / Guide Feedback"
+description: "Report unclear explanations, broken steps, or outdated content in tutorials"
+title: "[Tutorial] "
+labels:
+  - "documentation"
+  - "tutorial"
+body:
+  - type: input
+    id: tutorial_page
+    attributes:
+      label: "Tutorial / Page"
+      description: "Enter the tutorial name or page path."
+      placeholder: "e.g., Beginner, Numerals, /tutorial/beginner"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: "Issue Type"
+      options:
+        - "Unclear / Confusing Step"
+        - "Error / Outdated Info"
+        - "Missing Example / Topic"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "Details"
+      description: "Explain what is unclear, incorrect, broken, missing, or outdated."
+      placeholder: "Describe the problem and include relevant examples or steps."
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested_revision
+    attributes:
+      label: "Suggested Revision"
+      description: "Optional: propose clearer wording, corrected steps, or replacement content."
+      placeholder: "Add a suggested revision or related page reference."

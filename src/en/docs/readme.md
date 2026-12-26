@@ -22,14 +22,12 @@ The website repository can be accessed [here](https://github.com/yuorb/yuorb.git
 
 ## Copyright Notice
 
-Copyright Notice For The Original Work:
+### Original Work
+The original English grammar text and structure of New Ithkuil are the intellectual property of **John Quijada** (© John Quijada, [ithkuil.net](https://ithkuil.net)).
 
-> Copyright ©2004-2011 John Quijada. You may copy or excerpt any portion of the contents of [this website](http://ithkuil.net/) for private, individual, or personal use which is non-commercial in nature and not for purposes of profit. Otherwise, you may copy or excerpt brief portions of the contents of [this website](http://ithkuil.net/) in published, web-accessible, or commercially distributed articles, papers or webpages for purposes of review, commentary or analysis, provided you give full attribution to the author and [this website](http://ithkuil.net/).
+### Translations & Annotations
+The Chinese, Japanese, and other community translations, as well as the errata annotations built upon the official text, are non-commercial derivative works created for educational and reference purposes. *(Note: Full-text hosting and translations are maintained for non-commercial community reference; all rights to the underlying original text remain with John Quijada.)*
 
-This revised documentation is released under the CC BY-NC-SA 4.0 license; hence, you are free to:
-
-* Share — copy and redistribute the material in any medium or format.
-* Adapt — remix, transform, and build upon the material.
-* Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-* Non-Commercial — You may not use the material for commercial purposes.
-* ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+### Original Community Content & Code
+* **Independent Tutorials, Tools & Original Guides:** Any standalone tutorials, tools, and original explanations authored independently by Yuorb contributors (excluding the official text and its direct translations) are licensed under the [CC BY-NC-SA 4.0](https://creativecommons.org) license.
+* **Website Source Code:** The website software and scripts are licensed under the [MIT License](https://opensource.org).

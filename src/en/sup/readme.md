@@ -172,10 +172,12 @@ Before formally submitting your proposal, please verify each item below. If *any
 
 ## Copyright Notice
 
-This documentation is released under the CC BY-NC-SA 4.0 license; hence, you are free to:
+### Original Work
+The original English grammar text and structure of New Ithkuil are the intellectual property of **John Quijada** (© John Quijada, [ithkuil.net](https://ithkuil.net)).
 
-* Share — copy and redistribute the material in any medium or format.
-* Adapt — remix, transform, and build upon the material.
-* Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-* Non-Commercial — You may not use the material for commercial purposes.
-* ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+### Translations & Annotations
+The Chinese, Japanese, and other community translations, as well as the errata annotations built upon the official text, are non-commercial derivative works created for educational and reference purposes. *(Note: Full-text hosting and translations are maintained for non-commercial community reference; all rights to the underlying original text remain with John Quijada.)*
+
+### Original Community Content & Code
+* **Independent Tutorials, Tools & Original Guides:** Any standalone tutorials, tools, and original explanations authored independently by Yuorb contributors (excluding the official text and its direct translations) are licensed under the [CC BY-NC-SA 4.0](https://creativecommons.org) license.
+* **Website Source Code:** The website software and scripts are licensed under the [MIT License](https://opensource.org).

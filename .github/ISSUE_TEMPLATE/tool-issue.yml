@@ -1,0 +1,50 @@
+name: "Tool / Interactive Component"
+description: "Report bugs or suggest improvements for interactive tools (e.g., sandbox, converter, word builder)"
+title: "[Tool] "
+labels:
+  - "tool"
+  - "bug"
+body:
+  - type: dropdown
+    id: tool_name
+    attributes:
+      label: "Tool Name"
+      description: "Select the interactive tool or component affected."
+      options:
+        - "Numeral Converter"
+        - "Morphology Sandbox"
+        - "Ithkuil Word Builder"
+        - "Dictionary: Enţrirç"
+        - "Ithkuil Utility Kit"
+        - "Ithkuil Script Generator"
+        - "Gloss / Dependency Components"
+        - "Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: "Issue Type"
+      options:
+        - "Bug / Incorrect Output"
+        - "Feature Request"
+        - "UI / UX Improvement"
+    validations:
+      required: true
+
+  - type: textarea
+    id: input_expected_actual
+    attributes:
+      label: "Input & Expected vs Actual Output"
+      description: "Describe the input, expected result, and actual result."
+      placeholder: "Input: ...\nExpected: ...\nActual: ..."
+    validations:
+      required: true
+
+  - type: input
+    id: browser_device
+    attributes:
+      label: "Browser / Device"
+      description: "Optional: provide the browser, browser version, operating system, or device."
+      placeholder: "e.g., Chrome 130 on Windows 11"
