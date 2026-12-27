@@ -201,5 +201,131 @@
     "author": "lcd",
     "date": "2026-12-27",
     "note": "Updated the Specialized Cs-root category from Specification to Context."
+  },
+  "assurance-formative-spelling": {
+    "slug": "assurance-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the ACT.OF.ASSURANCE example formative spelling to wiamfmügao."
+  },
+  "cat-formative-spelling": {
+    "slug": "cat-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the CAT example formative to warrahňöa. and added CCV- to its gloss."
+  },
+  "negative-contingency-note": {
+    "slug": "negative-contingency-note",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added a note explaining how negative contingency clauses are expressed."
+  },
+  "mountain-formative-spelling": {
+    "slug": "mountain-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the ALLATIVE example formative spelling from wajliʼa to wajliʼo."
+  },
+  "associative-case-list": {
+    "slug": "associative-case-list",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Included Associative in the Appositive/Associative/Relational case lists."
+  },
+  "vncn-affix-grammar": {
+    "slug": "vncn-affix-grammar",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected subject–verb agreement for the VnCn affix description (comprises)."
+  },
+  "poor-as-sue-example-removal": {
+    "slug": "poor-as-sue-example-removal",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Removed the outdated Jane/Sue health comparison example sentence."
+  },
+  "airttulouwa-spelling": {
+    "slug": "airttulouwa-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the Airţtulouwá formative spelling."
+  },
+  "morphology-spelling": {
+    "slug": "morphology-spelling",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the spelling of morphology."
+  },
+  "information-spelling": {
+    "slug": "information-spelling",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the spelling of information."
+  },
+  "negative-translation-note": {
+    "slug": "negative-translation-note",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added a note that English translations of this affix may require a negative not present in the original."
+  },
+  "inside-out-example-correction": {
+    "slug": "inside-out-example-correction",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the inside-out example predicate from 'wet' to 'inside-out'."
+  },
+  "numeric-example-correction": {
+    "slug": "numeric-example-correction",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the example numerals from 9 to 7 (977 and 26,977)."
+  },
+  "carrier-stem-terminology": {
+    "slug": "carrier-stem-terminology",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Standardized carrier-stem terminology to concatenating/concatenated."
+  },
+  "yangtze-formative-spelling": {
+    "slug": "yangtze-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the Yangtze formative spelling."
+  },
+  "yellow-formative-spelling": {
+    "slug": "yellow-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the Yellow formative spelling."
+  },
+  "chongqing-formative-spelling": {
+    "slug": "chongqing-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the Chongqing formative spelling."
+  },
+  "chengdu-formative-spelling": {
+    "slug": "chengdu-formative-spelling",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the Chengdu formative spelling."
   }
 }

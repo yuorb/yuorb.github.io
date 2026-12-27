@@ -2,8 +2,10 @@
 .container { display: flex; } .col { flex: 1; }
 
 dl.gloss {
-  display: inline-block; margin: 0 0.5em 0 0;
+  display: inline-block; margin: 0 1.2em 0.35em 0;
+  dt, dd { overflow-wrap: anywhere; }
   dt { font-weight: bold; font-family: var(--basefonts); font-size: larger; }
+  dt .ithkuil-word-container .ithkuil-inline-text { white-space: normal; overflow-wrap: anywhere; }
   dd { margin-left: 0 !important; font-size: smaller; font-family: var(--font-family-mono); font-feature-settings: "halt"; }
 }
 .gloss-line--bold { font-weight: 700; }
