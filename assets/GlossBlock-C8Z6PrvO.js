@@ -1,0 +1,1 @@
+import{P as e,d as t,j as n}from"./runtime-core.esm-bundler-EMqXkrmQ.js";import{u as r}from"./app-LoKnJkM3.js";var i=r({default:()=>o}),a={class:`glend`},o=Object.assign({name:`GlossBlock`},{__name:`GlossBlock`,setup(r){return(r,i)=>(n(),t(`div`,a,[e(r.$slots,`default`)]))}});export{o as n,i as t};
