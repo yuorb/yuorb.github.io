@@ -1,30 +1,32 @@
 <template>
   <figure class="referential-table">
-    <table>
-      <thead>
-        <tr>
-          <th rowspan="2">ID</th>
-          <th rowspan="2">{{ tUi('referentialLabel') }}</th>
-          <th colspan="3">{{ tUi('referentialEffect') }}</th>
-          <th rowspan="2">{{ tUi('referentialPronoun') }}</th>
-        </tr>
-        <tr>
-          <th>UNK</th>
-          <th>BEN</th>
-          <th>DET</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr v-for="item in orderedItems" :key="item.key">
-          <td><code>{{ item.key }}</code></td>
-          <td>{{ t(item.label) }}</td>
-          <td><code>{{ item.effects.unk }}</code></td>
-          <td><code>{{ item.effects.ben }}</code></td>
-          <td><code>{{ item.effects.det }}</code></td>
-          <td>{{ t(item.pronoun) }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-scroll" tabindex="0" role="region" :aria-label="ariaLabel">
+      <table class="is-cell-focus">
+        <thead>
+          <tr>
+            <th rowspan="2">ID</th>
+            <th rowspan="2">{{ tUi('referentialLabel') }}</th>
+            <th colspan="3">{{ tUi('referentialEffect') }}</th>
+            <th rowspan="2">{{ tUi('referentialPronoun') }}</th>
+          </tr>
+          <tr>
+            <th>UNK</th>
+            <th>BEN</th>
+            <th>DET</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="(item, index) in orderedItems" :key="item.key">
+            <td :class="{ 'is-bottom-cell': index === orderedItems.length - 1 }"><code>{{ item.key }}</code></td>
+            <td :class="{ 'is-bottom-cell': index === orderedItems.length - 1 }">{{ t(item.label) }}</td>
+            <td :class="{ 'is-bottom-cell': index === orderedItems.length - 1 }"><code>{{ item.effects.unk }}</code></td>
+            <td :class="{ 'is-bottom-cell': index === orderedItems.length - 1 }"><code>{{ item.effects.ben }}</code></td>
+            <td :class="{ 'is-bottom-cell': index === orderedItems.length - 1 }"><code>{{ item.effects.det }}</code></td>
+            <td :class="{ 'is-bottom-cell': index === orderedItems.length - 1 }">{{ t(item.pronoun) }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
     <figcaption v-if="hasNotes" class="referential-table__note">
       * {{ noteText }}
     </figcaption>
@@ -67,6 +69,10 @@ const tUi = (key) => {
   const langDict = labelsData[shortLang] || labelsData.en || {};
   return langDict[key] || labelsData.en[key] || key;
 };
+
+const ariaLabel = computed(() =>
+  ['ID', tUi('referentialLabel'), tUi('referentialEffect'), tUi('referentialPronoun'), 'UNK', 'BEN', 'DET'].join(' · ')
+);
 </script>
 
 <style scoped>

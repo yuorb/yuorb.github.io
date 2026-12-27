@@ -197,11 +197,23 @@ export default defineClientConfig({
 
     // 注意：必须在 Vue 完成水合后再操作 DOM（包裹 .table-scroll 等），
     // 否则初始加载先改 DOM 会触发 "Hydration completed but contains mismatches"。
+    // Vue 在 mount 完成（含 hydrate）后写入 container.__vue_app__；初始加载等待该标记，
+    // 避免异步组件仍在加载时 table-enhancer 抢跑改写 DOM。
+    // 最多轮询 300 次 × 10ms（3s）：异常场景下放弃增强，绝不无限轮询或抢跑改写 DOM。
+    const MAX_HYDRATION_RETRIES = 300;
+    const runAfterHydration = (attempt = 0): void => {
+      const container = document.querySelector("#app") as (Element & { __vue_app__?: unknown }) | null;
+      if (container && container.__vue_app__) {
+        enhanceTables();
+      } else if (attempt < MAX_HYDRATION_RETRIES) {
+        setTimeout(() => runAfterHydration(attempt + 1), 10);
+      }
+    };
     router.afterEach(() => {
-      setTimeout(enhanceTables, 0);
+      setTimeout(() => runAfterHydration(), 0);
     });
     router.isReady().then(() => {
-      setTimeout(enhanceTables, 0);
+      setTimeout(() => runAfterHydration(), 0);
     });
   },
 });

@@ -1,23 +1,19 @@
 <template>
   <dl class="gloss">
-    <dt>{{ form }}</dt>
+    <dt><RichGloss :text="form" /></dt>
     <dd v-if="gloss">
-      <template v-for="(seg, idx) in segments" :key="idx">
-        <strong v-if="seg.bold">{{ seg.text }}</strong>
-        <template v-else>{{ seg.text }}</template>
-      </template>
+      <RichGloss :text="gloss" />
     </dd>
     <dd v-if="gloss2">
-      <template v-for="(seg, idx) in segments2" :key="idx">
-        <strong v-if="seg.bold">{{ seg.text }}</strong>
-        <template v-else>{{ seg.text }}</template>
-      </template>
+      <RichGloss :text="gloss2" />
     </dd>
   </dl>
 </template>
 
 <script setup>
-import { computed } from 'vue';
+import { defineComponent, h } from 'vue';
+import { createMarkdownIt, tokensToTree } from '../markdown/md-kernel.js';
+import RevisionMark from './RevisionMark.vue';
 
 const props = defineProps({
   form: { type: String, default: '' },
@@ -25,21 +21,75 @@ const props = defineProps({
   gloss2: { type: String, default: '' },
 });
 
-function splitGloss(str) {
+const md = createMarkdownIt({ mode: 'hydrate' });
+
+function renderNodes(nodes) {
   const out = [];
-  const re = /\*\*([\s\S]+?)\*\*/g;
-  let last = 0;
-  let m;
-  while ((m = re.exec(str))) {
-    if (m.index > last) out.push({ text: str.slice(last, m.index), bold: false });
-    out.push({ text: m[1], bold: true });
-    last = m.index + m[0].length;
+  for (const node of nodes || []) {
+    const token = node.token || {};
+    switch (node.type) {
+      case 'text':
+        out.push(token.content || '');
+        break;
+      case 'strong':
+        out.push(h('strong', renderNodes(node.children)));
+        break;
+      case 'em':
+        out.push(h('em', renderNodes(node.children)));
+        break;
+      case 's':
+        out.push(h('s', renderNodes(node.children)));
+        break;
+      case 'code_inline':
+        out.push(h('code', token.content || ''));
+        break;
+      case 'softbreak':
+        out.push(' ');
+        break;
+      case 'hardbreak':
+        out.push(h('br'));
+        break;
+      case 'link': {
+        const href = token.attrGet ? token.attrGet('href') || '' : '';
+        out.push(h('a', { href }, renderNodes(node.children)));
+        break;
+      }
+      case 'directive': {
+        const meta = token.meta || {};
+        const attrs = meta.attrs || {};
+        const children = renderNodes(node.children);
+        if (meta.name === 'del' || meta.name === 'ins') {
+          out.push(h(RevisionMark, { rev: attrs.rev || '', side: meta.name }, { default: () => children }));
+        } else if (meta.name === 'span') {
+          out.push(h('span', attrs.class ? { class: attrs.class } : undefined, children));
+        } else if (meta.name === 'i') {
+          out.push(h('i', children));
+        } else if (meta.name === 'br') {
+          out.push(h('br'));
+        } else {
+          out.push(...children);
+        }
+        break;
+      }
+      case 'html_inline':
+        break;
+      default:
+        if (node.children && node.children.length) out.push(...renderNodes(node.children));
+        else if (token.content) out.push(token.content);
+    }
   }
-  if (last < str.length) out.push({ text: str.slice(last), bold: false });
   return out;
 }
 
-/** 支持 gloss 里的 **强调** 片段（如 **UPX**），不解析任意 HTML。 */
-const segments = computed(() => splitGloss(props.gloss || ''));
-const segments2 = computed(() => splitGloss(props.gloss2 || ''));
+/** 使用共享内核 hydrate AST 渲染 gloss：支持 **bold**、:del/:ins 修订标记、下标与普通文本。 */
+const RichGloss = defineComponent({
+  name: 'RichGloss',
+  props: { text: { type: String, default: '' } },
+  setup(richProps) {
+    return () => {
+      const tree = tokensToTree(md.parse(richProps.text || '', {}));
+      return renderNodes(tree.children);
+    };
+  },
+});
 </script>

@@ -82,7 +82,7 @@ const COMPONENT_MAP = {
 
 // 存量 15 章字典允许的行内 HTML 标签白名单（映射为安全 VNode）
 const HTML_TAGS = new Set([
-  'q', 'i', 'b', 'strong', 'em', 'del', 'ins', 'span',
+  'q', 'i', 'b', 'strong', 'em', 'del', 'ins', 'span', 'var',
   'code', 'br', 'wbr', 'abbr', 'sup', 'sub', 'small', 'mark', 's', 'u', 'a',
 ]);
 

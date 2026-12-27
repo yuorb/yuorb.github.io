@@ -1,9 +1,10 @@
 <template>
   <div class="sub-grid" role="list">
     <span v-for="(item, idx) in parsedItems" :key="idx" class="sub-grid__item" role="listitem">
-      <span class="sub-grid__from">{{ item.from }}</span>
-      <span class="sub-grid__arrow" aria-hidden="true">→</span>
-      <span class="sub-grid__to">{{ item.to }}</span>
+      <template v-for="(seg, si) in item.segments" :key="si">
+        <span v-if="si > 0" class="sub-grid__arrow" aria-hidden="true">→</span>
+        <span :class="segClass(item, si)">{{ seg }}</span>
+      </template>
     </span>
   </div>
 </template>
@@ -17,13 +18,23 @@ const props = defineProps({
   items: { type: Array, default: () => [] },
 });
 
-/** 纯展示：把 "from → to" 拆成两段，供响应式卡片网格排版；不读字典、不解析翻译字符串。 */
+/** 纯展示：按 → 拆分单段/多段链式规则（如 'fbm → (fv) → vw'），不读字典、不解析翻译字符串。 */
 const parsedItems = computed(() => (props.items || []).map((raw) => {
-  const str = String(raw ?? '');
-  const idx = str.indexOf('→');
-  if (idx === -1) return { from: str.trim(), to: '' };
-  return { from: str.slice(0, idx).trim(), to: str.slice(idx + 1).trim() };
+  const str = String(raw ?? '').trim();
+  const parts = str.split('→').map((s) => s.trim()).filter((s) => s.length > 0);
+  if (parts.length <= 1) {
+    return { segments: str ? [str] : [] };
+  }
+  return { segments: parts };
 }));
+
+const segClass = (item, index) => {
+  const last = item.segments.length - 1;
+  if (last === 0) return 'sub-grid__from';
+  if (index === 0) return 'sub-grid__from';
+  if (index === last) return 'sub-grid__to';
+  return 'sub-grid__seg';
+};
 </script>
 
 <style>
@@ -41,7 +52,7 @@ const parsedItems = computed(() => (props.items || []).map((raw) => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.35em;
+  gap: 0.3em;
   min-width: 0;
   padding: 0.22rem 0.4rem;
   border: 1px solid var(--vp-c-border, #d8d8d8);
@@ -51,7 +62,8 @@ const parsedItems = computed(() => (props.items || []).map((raw) => {
   white-space: nowrap;
 }
 .sub-grid__from,
-.sub-grid__to {
+.sub-grid__to,
+.sub-grid__seg {
   white-space: nowrap;
 }
 .sub-grid__arrow {
@@ -71,6 +83,10 @@ html.dark .sub-grid__item {
   .sub-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     font-size: 0.82em;
+  }
+  .sub-grid__item {
+    gap: 0.2em;
+    padding: 0.2rem 0.28rem;
   }
 }
 @media print {

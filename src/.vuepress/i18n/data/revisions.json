@@ -33,5 +33,82 @@
     "author": "lcd",
     "date": "2026-12-26",
     "note": "Added an illustrative example for the Representational context."
+  },
+  "phonology-vowel-examples": {
+    "slug": "phonology-vowel-examples",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added the Spanish/English vowel example comparison."
+  },
+  "phonology-schwa-example": {
+    "slug": "phonology-schwa-example",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added the Mandarin [ɤ] example for the schwa vowel."
+  },
+  "phonology-glottal-stop-example": {
+    "slug": "phonology-glottal-stop-example",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Expanded the glottal-stop example with Mandarin and Ryukyuan/Wu/Min comparisons."
+  },
+  "phonology-palatal-example": {
+    "slug": "phonology-palatal-example",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added the Japanese palatalization example."
+  },
+  "phonology-native-word-note": {
+    "slug": "phonology-native-word-note",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Clarified that the restriction applies in New Ithkuil native words."
+  },
+  "phonology-approximant-example": {
+    "slug": "phonology-approximant-example",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added a Mandarin example of the apico-alveolar approximant."
+  },
+  "specification-ithkuil-range": {
+    "slug": "specification-ithkuil-range",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Specified that the statement applies to New Ithkuil words."
+  },
+  "illocution-tab-details": {
+    "slug": "illocution-tab-details",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Added detailed explanations for the ASSERTIVE, DIRECTIVE, DECLARATIVE, VERIFICATIVE, ADMONITIVE, and HORTATIVE tabs."
+  },
+  "covid-example-correction": {
+    "slug": "covid-example-correction",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the example formative in the POTENTIATIVE tab."
+  },
+  "wairttu-glottal-stop": {
+    "slug": "wairttu-glottal-stop",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Restored the glottal stop in the wairttuʼzwu example."
+  },
+  "case-frame-example-revision": {
+    "slug": "case-frame-example-revision",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Revised the case-frame example formative and its Illocution/Validation marking."
   }
 }
