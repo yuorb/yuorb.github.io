@@ -161,15 +161,33 @@ async function executeConversion(lang: BCP47Lang) {
   }
 }
 
+let applyLanguageBusy = false;
+let applyLanguageTimer: ReturnType<typeof setTimeout> | null = null;
+
+function scheduleApplyLanguage(lang: BCP47Lang, delay = 100) {
+  if (applyLanguageTimer) clearTimeout(applyLanguageTimer);
+  applyLanguageTimer = setTimeout(() => {
+    applyLanguageTimer = null;
+    applyLanguage(lang);
+  }, delay);
+}
+
 async function applyLanguage(lang: BCP47Lang) {
   if (!isZhPage.value || typeof window === 'undefined') return;
+  if (applyLanguageBusy) return;
+  applyLanguageBusy = true;
 
-  if (document.startViewTransition) {
-    document.startViewTransition(async () => {
+  try {
+    if (document.startViewTransition) {
+      const transition = document.startViewTransition(async () => {
+        await executeConversion(lang);
+      });
+      await transition.finished.catch(() => {});
+    } else {
       await executeConversion(lang);
-    });
-  } else {
-    await executeConversion(lang);
+    }
+  } finally {
+    applyLanguageBusy = false;
   }
 }
 
@@ -224,7 +242,7 @@ watch(
   () => {
     if (isZhPage.value) {
       nextTick(() => {
-        setTimeout(() => applyLanguage(currentLang.value), 100);
+        scheduleApplyLanguage(currentLang.value);
       });
     } else {
       stopObserver();
@@ -241,7 +259,7 @@ function selectVariant(lang: BCP47Lang) {
     window.localStorage.setItem('site_lang_bcp47', lang);
   }
 
-  applyLanguage(lang);
+  scheduleApplyLanguage(lang, 0);
 }
 
 onMounted(() => {
@@ -253,7 +271,7 @@ onMounted(() => {
 
     if (isZhPage.value) {
       nextTick(() => {
-        setTimeout(() => applyLanguage(currentLang.value), 100);
+        scheduleApplyLanguage(currentLang.value, 100);
       });
     }
   }
