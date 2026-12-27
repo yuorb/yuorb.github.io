@@ -55,6 +55,7 @@ dl.gloss {
 .left { text-align: left; font-family: var(--basefonts); }
 .right { text-align: right; font-family: var(--basefonts); }
 .gray { color: var(--text-gray); } .blue { color: var(--text-blue); } caption { margin-bottom: 10px; }
+.fig-zoom { cursor: zoom-in; }
 
 a[data-copy] { cursor: pointer; }
 .custom-copy-toast {

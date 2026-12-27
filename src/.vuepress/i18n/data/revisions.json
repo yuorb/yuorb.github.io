@@ -110,5 +110,96 @@
     "author": "lcd",
     "date": "2026-12-27",
     "note": "Revised the case-frame example formative and its Illocution/Validation marking."
+  },
+  "adjunct-type-count": {
+    "slug": "adjunct-type-count",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the adjunct type count from seven to six."
+  },
+  "mood-case-scope-removal": {
+    "slug": "mood-case-scope-removal",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Removed the obsolete Mood/Case-Scope entry from the adjunct type list."
+  },
+  "concatenated-formative": {
+    "slug": "concatenated-formative",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the term for the concatenated element to formative."
+  },
+  "non-root-consonant-forms": {
+    "slug": "non-root-consonant-forms",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Clarified the permitted non-root consonant forms and glottal-stop combinations."
+  },
+  "steihaikra-correction": {
+    "slug": "steihaikra-correction",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the vowel in the stei’haikra example form."
+  },
+  "ejgi-hloftom-correction": {
+    "slug": "ejgi-hloftom-correction",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the consonant in the ëjgi’hloftôm example form."
+  },
+  "adjunct-concatenation-terms": {
+    "slug": "adjunct-concatenation-terms",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Clarified concatenated forms as a pair or chain."
+  },
+  "parent-stem-formative": {
+    "slug": "parent-stem-formative",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Clarified the parent stems/formatives relationship in concatenated scope."
+  },
+  "expectation-scope-removal": {
+    "slug": "expectation-scope-removal",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Removed the obsolete Expectation item from the scope list."
+  },
+  "affixual-adjunct-scope": {
+    "slug": "affixual-adjunct-scope",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Specified the affixual adjunct for marking case-scope."
+  },
+  "bias-adjunct-scope": {
+    "slug": "bias-adjunct-scope",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Specified sentence-initial scope for bias adjuncts."
+  },
+  "satiative-consonant": {
+    "slug": "satiative-consonant",
+    "role": "revisor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Corrected the SATIATIVE consonant form to vļ."
+  },
+  "cs-root-specification-context": {
+    "slug": "cs-root-specification-context",
+    "role": "editor",
+    "author": "lcd",
+    "date": "2026-12-27",
+    "note": "Updated the Specialized Cs-root category from Specification to Context."
   }
 }
