@@ -1,6 +1,7 @@
 {
   "name": "yuorb",
   "version": "3.0.0",
+  "packageManager": "pnpm@11.22.0",
   "description": "A New Ithkuil multilingual S·T·I (Signification, Translation, Interpretation) project",
   "license": "MIT",
   "type": "module",
