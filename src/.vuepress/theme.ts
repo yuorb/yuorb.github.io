@@ -103,6 +103,10 @@ export default hopeTheme({
 
   plugins: {
 
+    // 升级适配（D2）：rc.33 ScrollRestoration 与 active-header-links 集成下，滚动重写 hash 会把
+    // 非标题锚点（如脚注 #footnote1）拉回上一标题，故禁用滚动 hash 同步；TOC 点击/路由 hash 高亮不受影响。
+    activeHeaderLinks: false,
+
     icon: {
       assets: ["fontawesome-with-brands", "fontawesome"],
       type: "fontawesome",
@@ -113,7 +117,7 @@ export default hopeTheme({
     docsearch: {
       appId: "Q8IC2K1VXW",
       apiKey: "f254e5608a1e396f9bde071de83c5284",
-      indexName: "yuorbio",
+      indices: ["yuorbio"],
       locales: {
         "/": {
           placeholder: "搜索文档",
@@ -292,7 +296,6 @@ export default hopeTheme({
       components: [
         "Badge",
         "CodePen",
-        "Share",
         "SiteInfo",
         "StackBlitz",
         "VPCard",

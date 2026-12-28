@@ -25,33 +25,6 @@ export default defineUserConfig({
         include: ['mermaid'],
       },
       plugins: [
-        // Mermaid 组件在 dev 首次挂载时，动态图类型可能尚未注册完成，
-        // 首次 render 会返回空的 <g></g>（build 产物正常）。
-        // 仅 dev 下对空 SVG 最多重试 12 次（每次 500ms），覆盖首次依赖优化/冷启动。
-        {
-          name: 'mermaid-dev-empty-svg-retry',
-          apply: 'serve',
-          enforce: 'pre',
-          transform(code: string, id: string) {
-            if (!id.replace(/\\/g, '/').split('?')[0].endsWith('/@vuepress/plugin-markdown-chart/dist/client/components/Mermaid.js')) {
-              return null
-            }
-
-            const marker = 'x.value=(await e.render(h,b.value)).svg'
-            if (!code.includes(marker)) {
-              this.warn('Mermaid dev retry patch skipped: component marker not found (plugin version changed?)')
-              return null
-            }
-
-            return code.replace(
-              marker,
-              [
-                'x.value=(await e.render(h,b.value)).svg;',
-                'for(let __mermaidTry=0;__mermaidTry<12&&x.value.includes(`<g></g>`);__mermaidTry++){await new Promise(__mermaidResolve=>setTimeout(__mermaidResolve,500));x.value=(await e.render(h,b.value)).svg}',
-              ].join(''),
-            )
-          },
-        },
         // FontAwesome 7 的图标子模块是 CommonJS（仅导出 definition），
         // 而 plugin-icon 的离线模式按 ESM 命名导出生成 `faXxx.js` 深导入。
         // 这里把深导入改回包根入口，让 Vite 正常解析命名导出。
