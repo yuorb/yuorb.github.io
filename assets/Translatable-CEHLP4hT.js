@@ -1,0 +1,1 @@
+import{C as e,Y as n}from"./app-NN_RAIEC.js";import{t}from"./useTranslatableRender-DDAMy2Nd.js";var r={name:`Translatable`,props:{id:{type:String,required:!0}},setup(r){let i=t(n(r,`id`));return()=>i.value===null?null:e(`p`,i.value)}};export{r as default};

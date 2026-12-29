@@ -1,1 +1,0 @@
-import{C as e,Y as n}from"./app-CjeEios7.js";import{t}from"./useTranslatableRender-C2Q0UZ_g.js";var r={name:`TranslatableInline`,props:{id:{type:String,required:!0}},setup(r){let i=t(n(r,`id`));return()=>i.value===null?null:e(`span`,i.value)}};export{r as default};

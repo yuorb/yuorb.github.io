@@ -1,0 +1,1 @@
+import{P as e,_ as t,j as n,rt as r}from"./app-NN_RAIEC.js";var i=r({default:()=>o}),a={class:`glend`},o=Object.assign({name:`GlossBlock`},{__name:`GlossBlock`,setup(r){return(r,i)=>(n(),t(`div`,a,[e(r.$slots,`default`)]))}});export{o as n,i as t};
