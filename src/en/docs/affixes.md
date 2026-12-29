@@ -1,5 +1,5 @@
 ---
-title: New Ithkuil VxCs 词缀文档汉化
+title: New Ithkuil VxCs Affixes
 ---
 
 本文件列出了该语言中可用的 `VxCs` 词缀。那些三个字母缩写后带星号（如 <Term code="DNG*" />）的词缀有相关的 `Cr` 词根。这些词缀按主题排列，如下所示。

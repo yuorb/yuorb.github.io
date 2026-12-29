@@ -4,22 +4,61 @@
     <dd v-if="gloss">
       <RichGloss :text="gloss" />
     </dd>
+    <dd v-if="resolvedSegments && resolvedSegments.length">
+      <RichGloss v-for="(seg, idx) in resolvedSegments" :key="idx" :text="seg.text" />
+    </dd>
     <dd v-if="gloss2">
       <RichGloss :text="gloss2" />
+    </dd>
+    <dd v-if="resolvedGloss2Segments && resolvedGloss2Segments.length">
+      <RichGloss v-for="(seg, idx) in resolvedGloss2Segments" :key="idx" :text="seg.text" />
     </dd>
   </dl>
 </template>
 
 <script setup>
-import { defineComponent, h } from 'vue';
+import { computed, defineComponent, h } from 'vue';
+import { usePageLang } from 'vuepress/client';
 import { createMarkdownIt, tokensToTree } from '../markdown/md-kernel.js';
+import { getTranslatableText } from '../composables/i18nStore.js';
+import { tokenizeHtmlTags } from '../utils/html-tags.js';
 import RevisionMark from './RevisionMark.vue';
 
 const props = defineProps({
   form: { type: String, default: '' },
   gloss: { type: String, default: '' },
   gloss2: { type: String, default: '' },
+  glossSegments: { type: [Array, String], default: null },
+  gloss2Segments: { type: [Array, String], default: null },
 });
+
+const pageLang = usePageLang();
+
+function normalizeSegments(value) {
+  if (value == null) return null;
+  let arr = value;
+  if (typeof value === 'string') {
+    try { arr = JSON.parse(value); } catch { return null; }
+  }
+  return Array.isArray(arr) ? arr : null;
+}
+
+function resolveSegments(value) {
+  const arr = normalizeSegments(value);
+  if (!arr) return null;
+  return arr
+    .map((seg) => {
+      if (seg && seg.type === 'translatable') {
+        const raw = getTranslatableText(seg.id, pageLang.value);
+        return { type: 'translatable', text: raw != null ? String(raw) : '' };
+      }
+      return { type: 'dnt', text: seg && seg.text != null ? String(seg.text) : '' };
+    })
+    .filter((seg) => seg.text !== '');
+}
+
+const resolvedSegments = computed(() => resolveSegments(props.glossSegments));
+const resolvedGloss2Segments = computed(() => resolveSegments(props.gloss2Segments));
 
 const md = createMarkdownIt({ mode: 'hydrate' });
 
@@ -71,8 +110,15 @@ function renderNodes(nodes) {
         }
         break;
       }
-      case 'html_inline':
+      case 'html_inline': {
+        // 仅将安全空元素标签还原为 VNode；其余 HTML 标签文本化丢弃，绝不注入 innerHTML
+        for (const tag of tokenizeHtmlTags(token.content || '')) {
+          if (tag.closing) continue;
+          if (tag.nameLower === 'wbr') out.push(h('wbr'));
+          else if (tag.nameLower === 'br') out.push(h('br'));
+        }
         break;
+      }
       default:
         if (node.children && node.children.length) out.push(...renderNodes(node.children));
         else if (token.content) out.push(token.content);

@@ -1,5 +1,22 @@
 <script>
 import { defineComponent, h, ref, onMounted, onBeforeUnmount, cloneVNode } from 'vue';
+import { usePageLang } from 'vuepress/client';
+import { getTranslatableText } from '../composables/i18nStore.js';
+
+function vnodeNodesToText(node, langValue) {
+  if (node == null || node === false) return '';
+  if (Array.isArray(node)) return node.map((n) => vnodeNodesToText(n, langValue)).join('');
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (typeof node === 'object') {
+    const props = node.props || {};
+    if (typeof props.id === 'string' && /^[a-z0-9]+-\d{4}$/i.test(props.id)) {
+      const resolved = getTranslatableText(props.id, langValue);
+      if (resolved != null) return String(resolved);
+    }
+    if (node.children != null) return vnodeNodesToText(node.children, langValue);
+  }
+  return '';
+}
 
 /**
  * CompareDeck —— 轻量纯展示对比卡组（03 章黄金样板）
@@ -22,6 +39,7 @@ export default defineComponent({
     const view = ref(props.defaultMode === 'flat' ? 'flat' : 'cards');
     const current = ref(0);
     const rootRef = ref(null);
+    const lang = usePageLang();
     let itemCount = 0;
 
     const collectItems = () => {
@@ -74,18 +92,27 @@ export default defineComponent({
       const active = n > 0 ? Math.min(Math.max(current.value, 0), n - 1) : 0;
       if (current.value !== active) current.value = active;
 
+      const labelSlot = slots.label ? slots.label() : null;
+      const leftSlot = slots['left-label'] ? slots['left-label']() : null;
+      const rightSlot = slots['right-label'] ? slots['right-label']() : null;
+      const labelText = vnodeNodesToText(labelSlot, lang.value) || props.label || '';
+      const leftLabelText = vnodeNodesToText(leftSlot, lang.value) || props.leftLabel || '';
+      const rightLabelText = vnodeNodesToText(rightSlot, lang.value) || props.rightLabel || '';
+      const titleText = labelText || [leftLabelText, rightLabelText].filter(Boolean).join(' ↔ ');
+      const arrowSymbol = (titleText || '').includes('→') ? '→' : '↔';
+
       const gridItems = rawItems.map((vnode, idx) => h('div', {
         class: ['compare-deck__slot', { 'is-current': idx === active }],
         'data-compare-index': idx,
       }, [
-        cloneVNode(vnode, { leftLabel: props.leftLabel, rightLabel: props.rightLabel }),
+        cloneVNode(vnode, { leftLabel: leftLabelText, rightLabel: rightLabelText }),
       ]));
 
-      const titleText = props.label || [props.leftLabel, props.rightLabel].filter(Boolean).join(' ↔ ');
-      const arrowSymbol = props.label && props.label.includes('→') ? '→' : '↔';
-
       const headerChildren = [];
-      if (titleText) headerChildren.push(h('span', { class: 'compare-deck__label' }, titleText));
+      if (titleText) {
+        const labelContent = labelSlot && labelSlot.length ? labelSlot : titleText;
+        headerChildren.push(h('span', { class: 'compare-deck__label' }, labelContent));
+      }
       headerChildren.push(h('div', { class: 'compare-deck__toolbar', role: 'group', 'aria-label': 'View mode' }, [
         h('button', {
           type: 'button',
@@ -150,13 +177,15 @@ export default defineComponent({
         indicator,
       ]) : null;
 
-      const colHeads = (props.leftLabel || props.rightLabel) ? h('div', { class: 'compare-deck__col-heads' }, [
-        h('span', { class: 'compare-deck__col-head compare-deck__col-head--left' }, props.leftLabel || ''),
+      const colHeads = (leftLabelText || rightLabelText || leftSlot || rightSlot) ? h('div', { class: 'compare-deck__col-heads' }, [
+        h('span', { class: 'compare-deck__col-head compare-deck__col-head--left' },
+          leftSlot && leftSlot.length ? leftSlot : leftLabelText),
         h('span', { class: 'compare-deck__col-head compare-deck__col-head--arrow', 'aria-hidden': 'true' }, arrowSymbol),
-        h('span', { class: 'compare-deck__col-head compare-deck__col-head--right' }, props.rightLabel || ''),
+        h('span', { class: 'compare-deck__col-head compare-deck__col-head--right' },
+          rightSlot && rightSlot.length ? rightSlot : rightLabelText),
       ]) : null;
 
-      const regionLabel = [props.label, props.leftLabel && props.rightLabel ? `${props.leftLabel} / ${props.rightLabel}` : '']
+      const regionLabel = [titleText, leftLabelText && rightLabelText ? `${leftLabelText} / ${rightLabelText}` : '']
         .filter(Boolean).join(' — ') || 'Comparison';
 
       return h('section', {

@@ -3,6 +3,8 @@ import { defineUserConfig } from "vuepress"
 import { getDirname, path } from 'vuepress/utils'
 import { registerComponentsPlugin } from '@vuepress/plugin-register-components'
 import { installNightKernel } from './markdown/md-kernel.js'
+import { crossDocLinkPlugin } from './utils/doc-links.js'
+import { docAttrsPlugin } from './plugins/doc-attrs/index';
 import { tableEnhancerPlugin } from './plugins/table-enhancer/index';
 import { mermaidConfigPlugin } from './plugins/mermaid-config/index';
 import { copyToastPlugin } from './plugins/copy-toast/index';
@@ -54,6 +56,8 @@ export default defineUserConfig({
     "!**/mirror/**",
     "!**/_slides/**",
     "!**/_fragments/**",
+    // D1 FM Shim 架构：语言中立核心骨架目录不直接生成页面（仅由各语言 shim @include）
+    "!**/_core/**",
   ],
   head: [
     ['link', { rel: 'icon', href: '/logo.png' }],
@@ -108,8 +112,10 @@ export default defineUserConfig({
       name: 'night-md-kernel',
       extendsMarkdown(md: any) {
         installNightKernel(md, { mode: 'vuepress' });
+        md.use(crossDocLinkPlugin());
       },
     },
+    docAttrsPlugin(),
     tableEnhancerPlugin(),
     mermaidConfigPlugin(),
     copyToastPlugin(),

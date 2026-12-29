@@ -1,6 +1,11 @@
 import { computed, h } from 'vue';
 import { usePageLang } from 'vuepress/client';
 import { createMarkdownIt, tokensToTree } from '../markdown/md-kernel.js';
+import { getTranslatableText, normalizeLangValue } from './i18nStore.js';
+import { rewriteCrossDocHrefForLang } from '../utils/doc-links.js';
+import { tokenizeHtmlNodes } from '../utils/html-tags.js';
+import { isSafeHref } from '../utils/safe-href.js';
+import { normalizePublicAssetUrl } from '../utils/public-asset.js';
 import Term from '../components/Term.vue';
 import Affix from '../components/Affix.vue';
 import Root from '../components/Root.vue';
@@ -13,60 +18,6 @@ import GlossBlock from '../components/GlossBlock.vue';
 
 // 共享解析内核（breaks:false / 显式指令 / replaceParentheses 均已内置）
 const md = createMarkdownIt({ mode: 'hydrate' });
-
-// 支持任意文件名/子目录的字典（不再限制 NN.json），排除 _meta
-const CHAPTER_DICTS = import.meta.glob(
-  [
-    '../i18n/en/**/*.json',
-    '../i18n/zh/**/*.json',
-    '../i18n/ja/**/*.json',
-    '../i18n/fr/**/*.json',
-    '../i18n/es/**/*.json',
-    '../i18n/DNT/**/*.json',
-  ],
-  { eager: true }
-);
-
-/**
- * DNT（Do-Not-Translate）= 纯组件 / 空串 / 纯单字符，与语言无关。
- *   i18n/DNT/NN.json    → 公共底座
- *   i18n/DNT/<loc>.json → 某语言覆盖层（可选）
- * 合并顺序：DNT 底座 → 该语言主字典（主字典覆盖底座）。
- */
-const dntBase = {};
-const dntOverride = {};
-const i18nDict = {};
-const localeFiles = [];
-
-for (const [rawPath, mod] of Object.entries(CHAPTER_DICTS)) {
-  const filePath = rawPath.replace(/\\/g, '/');
-  if (filePath.includes('/_meta/')) continue;
-  const data = mod.default || mod;
-  if (!data || typeof data !== 'object') continue;
-
-  const dntMatch = /\/i18n\/DNT\/([^/]+)\.json$/.exec(filePath);
-  if (dntMatch) {
-    const name = dntMatch[1];
-    if (name === 'NN' || /^\d{2}$/.test(name)) {
-      Object.assign(dntBase, data);
-    } else {
-      if (!dntOverride[name]) dntOverride[name] = {};
-      Object.assign(dntOverride[name], data);
-    }
-    continue;
-  }
-
-  const localeMatch = /\/i18n\/([^/]+)\/(.+)\.json$/.exec(filePath);
-  if (!localeMatch || localeMatch[1] === 'DNT') continue;
-  localeFiles.push({ locale: localeMatch[1], data });
-}
-
-for (const { locale, data } of localeFiles) {
-  if (!i18nDict[locale]) i18nDict[locale] = { ...dntBase, ...(dntOverride[locale] || {}) };
-  for (const [k, v] of Object.entries(data)) {
-    if (typeof v === 'string') i18nDict[locale][k] = v;
-  }
-}
 
 const COMPONENT_MAP = {
   Term,
@@ -86,41 +37,11 @@ const HTML_TAGS = new Set([
   'code', 'br', 'wbr', 'abbr', 'sup', 'sub', 'small', 'mark', 's', 'u', 'a',
 ]);
 
-const VOID_TAGS = new Set(['br', 'wbr', 'img', 'hr', 'input', 'meta', 'link', 'col', 'area', 'base', 'embed', 'source', 'track']);
-
-function parseTagAttrs(raw) {
-  const props = {};
-  const re = /([A-Za-z_:][-A-Za-z0-9_:.]*)\s*(?:=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g;
-  let m;
-  while ((m = re.exec(raw || ''))) {
-    const name = m[1];
-    // 禁止从字典值注入事件处理器 / 内联样式
-    if (/^(?:on|style$)/i.test(name)) continue;
-    props[name] = m[2] ?? m[3] ?? m[4] ?? '';
-  }
-  return props;
-}
-
-function parseHtmlTag(raw) {
-  if (/^<!--/.test(raw)) return { type: 'comment' };
-  const m = /^<\s*(\/?)\s*([A-Za-z][A-Za-z0-9-]*)/.exec(raw);
-  if (!m) return null;
-  const closing = m[1] === '/';
-  const name = m[2];
-  if (closing) return { type: 'close', name };
-  if (/^<!/.test(raw)) return { type: 'comment' };
-  const selfClosing = /\/\s*>$/.test(raw) || VOID_TAGS.has(name.toLowerCase());
-  const attrsRaw = raw
-    .replace(/^<\s*[A-Za-z][A-Za-z0-9-]*/, '')
-    .replace(/\/?\s*>$/, '')
-    .trim();
-  return { type: selfClosing ? 'self' : 'open', name, attrs: parseTagAttrs(attrsRaw) };
-}
-
 function sanitizeHtmlProps(attrs) {
   const out = {};
   for (const [k, v] of Object.entries(attrs || {})) {
     if (/^(?:class|id|title|role|lang|dir|href|alt|datetime)$/i.test(k) || /^(?:data|aria)-/i.test(k)) {
+      if (k.toLowerCase() === 'href' && !isSafeHref(v)) continue;
       out[k] = v;
     }
   }
@@ -140,7 +61,7 @@ function tokenAttrs(token) {
   return out;
 }
 
-function renderNodes(nodes) {
+function renderNodes(nodes, langShort = 'en') {
   const rootFrame = { name: null, tag: null, component: null, props: null, children: [] };
   const stack = [rootFrame];
 
@@ -182,6 +103,22 @@ function renderNodes(nodes) {
     const lower = name.toLowerCase();
     if (HTML_TAGS.has(lower)) {
       const props = sanitizeHtmlProps(attrs || {});
+      if (props.href) {
+        const nextHref = rewriteCrossDocHrefForLang(props.href, langShort);
+        if (nextHref) props.href = nextHref;
+      }
+      if (props['data-label-id']) {
+        const labelValue = getTranslatableText(props['data-label-id'], langShort);
+        if (labelValue != null) props['data-label'] = labelValue;
+      }
+      if (props['data-sub-id']) {
+        const subValue = getTranslatableText(props['data-sub-id'], langShort);
+        if (subValue != null) props['data-sub'] = subValue;
+      }
+      if (lower === 'img' && props['data-alt-id']) {
+        const altValue = getTranslatableText(props['data-alt-id'], langShort);
+        if (altValue != null) props.alt = altValue;
+      }
       if (selfClosing) {
         append(h(lower, props));
         return;
@@ -205,19 +142,19 @@ function renderNodes(nodes) {
   };
 
   const appendHtmlInline = (html) => {
-    const tagRe = /<[^>]*>/g;
     let last = 0;
-    let m;
-    while ((m = tagRe.exec(html))) {
-      if (m.index > last) append(html.slice(last, m.index));
-      const raw = m[0];
-      const parsed = parseHtmlTag(raw);
-      if (parsed) {
-        if (parsed.type === 'open') openTag(parsed.name, parsed.attrs, false);
-        else if (parsed.type === 'self') openTag(parsed.name, parsed.attrs, true);
-        else if (parsed.type === 'close') closeTag(parsed.name);
+    for (const node of tokenizeHtmlNodes(html)) {
+      if (node.start > last) append(html.slice(last, node.start));
+      if (node.type === 'tag') {
+        const attrs = {};
+        for (const attr of node.attrs || []) {
+          if (/^(?:on|style$)/i.test(attr.name)) continue;
+          attrs[attr.name] = attr.value == null ? '' : attr.value;
+        }
+        if (node.closing) closeTag(node.name);
+        else openTag(node.name, attrs, node.selfClosing);
       }
-      last = m.index + raw.length;
+      last = node.end;
     }
     if (last < html.length) append(html.slice(last));
   };
@@ -231,8 +168,11 @@ function renderNodes(nodes) {
         return h(Term, { code: attrs.code || '' });
       case 'br':
         return h('br');
-      case 'orig':
-        return h(Orig, { label: attrs.label || '' }, { default: () => children });
+      case 'orig': {
+        const labelId = attrs['data-label-id'];
+        const resolvedLabel = labelId ? (getTranslatableText(labelId, langShort) || '') : (attrs.label || '');
+        return h(Orig, { label: resolvedLabel }, { default: () => children });
+      }
       case 'q':
         return h('q', children);
       case 'i':
@@ -267,31 +207,36 @@ function renderNodes(nodes) {
       case 'html_inline':
         return null; // 在 renderNodes 中成对处理
       case 'strong':
-        return h('strong', tokenAttrs(token), renderNodes(node.children));
+        return h('strong', tokenAttrs(token), renderNodes(node.children, langShort));
       case 'em':
-        return h('em', tokenAttrs(token), renderNodes(node.children));
+        return h('em', tokenAttrs(token), renderNodes(node.children, langShort));
       case 's':
-        return h('s', tokenAttrs(token), renderNodes(node.children));
+        return h('s', tokenAttrs(token), renderNodes(node.children, langShort));
       case 'link': {
         const attrs = tokenAttrs(token);
-        const props = { href: attrs.href || '' };
+        const rawHref = attrs.href || '';
+        const rewrittenHref = rewriteCrossDocHrefForLang(rawHref, langShort);
+        const props = { href: rewrittenHref || rawHref };
         if (attrs.title) props.title = attrs.title;
-        return h('a', props, renderNodes(node.children));
+        return h('a', props, renderNodes(node.children, langShort));
       }
-      case 'image':
+      case 'image': {
+        const rawSrc = token.attrGet ? token.attrGet('src') || '' : '';
+        const src = langShort === 'zh' ? rawSrc : normalizePublicAssetUrl(rawSrc);
         return h('img', {
-          src: token.attrGet ? token.attrGet('src') || '' : '',
+          src,
           alt: token.content || '',
           title: token.attrGet ? token.attrGet('title') || undefined : undefined,
         });
+      }
       case 'directive':
-        return renderDirective(token, renderNodes(node.children));
+        return renderDirective(token, renderNodes(node.children, langShort));
       case 'directive_error':
         return token.content || '';
       default:
         if (node.children && node.children.length) {
           // inline / paragraph / heading / container 等统一扁平化到内联 VNode
-          return renderNodes(node.children);
+          return renderNodes(node.children, langShort);
         }
         if (token.content) return token.content;
         return null;
@@ -314,15 +259,8 @@ export function useTranslatableRender(idRef) {
   const lang = usePageLang();
 
   const rendered = computed(() => {
-    const short = String(lang.value || 'en').toLowerCase().replace(/-.*$/, '');
-    let text = null;
-    for (const l of [short, 'en']) {
-      const dict = i18nDict[l];
-      if (dict && Object.prototype.hasOwnProperty.call(dict, idRef.value)) {
-        text = dict[idRef.value];
-        break;
-      }
-    }
+    const short = normalizeLangValue(lang.value);
+    const text = getTranslatableText(idRef.value, short);
     if (text === null) {
       if (typeof console !== 'undefined') {
         console.warn(`[Translatable] 字典缺失 id="${idRef.value}" @ ${lang.value}`);
@@ -333,7 +271,7 @@ export function useTranslatableRender(idRef) {
     try {
       const tokens = md.parse(String(text), {});
       const tree = tokensToTree(tokens);
-      const vnodes = renderNodes(tree.children);
+      const vnodes = renderNodes(tree.children, short);
       return vnodes.length ? vnodes : [''];
     } catch (e) {
       console.error('[Translatable] 渲染失败', idRef.value, text, e);

@@ -13,6 +13,7 @@
 
 <script setup>
 import { computed } from 'vue';
+import { usePageLang } from 'vuepress/client';
 
 import en from '../data/diagrams/formative-scope.en.svg?raw';
 import zh from '../data/diagrams/formative-scope.zh.svg?raw';
@@ -20,12 +21,21 @@ import ja from '../data/diagrams/formative-scope.ja.svg?raw';
 import { CAPTIONS } from '../data/diagrams/formative-scope.mjs';
 
 const props = defineProps({
-  // 显式传 locale，避免依赖页面语言 API 的版本差异
-  locale: { type: String, default: 'en' },
+  // 语言中立默认：不传 locale 时自动读取当前页面语言；显式传入仍优先（兼容旧文档）。
+  locale: { type: String, default: '' },
 });
 
 const SVG = { en, zh, ja };
+const pageLang = usePageLang();
 
-const markup = computed(() => SVG[props.locale] ?? SVG.en);
-const caption = computed(() => CAPTIONS[props.locale] ?? CAPTIONS.en);
+const resolvedLocale = computed(() => {
+  const explicit = String(props.locale || '').trim().toLowerCase();
+  if (explicit && SVG[explicit]) return explicit;
+  const page = String(pageLang.value || 'en').toLowerCase().split('-')[0];
+  if (SVG[page]) return page;
+  return 'en';
+});
+
+const markup = computed(() => SVG[resolvedLocale.value] ?? SVG.en);
+const caption = computed(() => CAPTIONS[resolvedLocale.value] ?? CAPTIONS.en);
 </script>
