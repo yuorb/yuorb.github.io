@@ -19,6 +19,8 @@ To use Yuorb, simply browse the website and explore the different resources that
 ## Contributing
 Yuorb is an open source project, and contributions are welcome. If you would like to contribute to the project, please visit the GitHub repository at https://github.com/yuorb/yuorb.github.io.
 
+Before editing grammar pages, please read [CONTRIBUTING.md](./CONTRIBUTING.md): English content lives in the language-neutral `src/_core/docs/` skeleton, while `src/en/docs/` contains minimal `@include` shims (GitHub Preview hides their include comments) and `src/.vuepress/i18n/en/` holds the translation dictionaries.
+
 ## License
 * **Website Source Code:** Released under the [MIT License](./LICENSE).
 * **Original Community Content:** Independent tutorials, tools, and guides authored by Yuorb contributors are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org).
