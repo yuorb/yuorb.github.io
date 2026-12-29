@@ -1,0 +1,1 @@
+import{C as e,Y as n}from"./app-CjeEios7.js";import{t}from"./useTranslatableRender-C2Q0UZ_g.js";var r={name:`Translatable`,props:{id:{type:String,required:!0}},setup(r){let i=t(n(r,`id`));return()=>i.value===null?null:e(`p`,i.value)}};export{r as default};

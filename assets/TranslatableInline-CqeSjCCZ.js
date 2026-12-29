@@ -1,1 +1,0 @@
-import{at as e,x as t}from"./runtime-core.esm-bundler-EMqXkrmQ.js";import{t as n}from"./useTranslatableRender-BRlp1NOG.js";var r={name:`TranslatableInline`,props:{id:{type:String,required:!0}},setup(r){let i=n(e(r,`id`));return()=>i.value===null?null:t(`span`,i.value)}};export{r as default};
